@@ -1,0 +1,21 @@
+{
+  "query": "menyenangi",
+  "date": "2026-11-22",
+  "rows_screened": 100,
+  "pages": 10,
+  "criterion": "KWIC windows with akan in left or right context; manually inspect whether it follows menyenangi as an outer Y marker, not a separate/modal verb.",
+  "akan_candidates": [
+    {
+      "query": "menyenangi",
+      "sample_page": 8,
+      "locator": "24155-0-F",
+      "rank_displayed": "80",
+      "left_kwic": "Katanya, sekiranya seseorang itu memahami dan",
+      "match": "menyenangi",
+      "right_kwic": "bidang tugas yang dilakukan, dia akan berusaha untuk …",
+      "source_metadata": "Norainon Othman. UM terbit buku Kod Etika Akademik. Mutakhir, 1998",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=24155-0-F"
+    }
+  ],
+  "limitation": "Bounded displayed written-corpus batch; not a frequency denominator or random sample."
+}

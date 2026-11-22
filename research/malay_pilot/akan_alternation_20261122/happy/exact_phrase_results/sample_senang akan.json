@@ -1,0 +1,126 @@
+{
+  "query": "senang akan",
+  "date": "2026-11-19",
+  "portal": "https://sbmb.dbp.gov.my/korpusdbp/Search2.aspx",
+  "coverage": "bounded displayed concordance sample; KWIC screening only until separately reviewed",
+  "frequency_limitation": "sample order may vary; displayed count is not a total frequency denominator",
+  "rows_screened": 10,
+  "pages": [
+    {
+      "page": 1,
+      "unique_new_rows": 10
+    }
+  ],
+  "rows": [
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "118184-0-F",
+      "rank_displayed": "1",
+      "left_kwic": "Susah dan",
+      "match": "senang",
+      "right_kwic": "akan dilalui bersama-sama permata hatinya itu.",
+      "source_metadata": "PUTRAERY USSIN. Bukit Syahdu. Sastera, 2015",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=118184-0-F"
+    },
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "97903-1-F",
+      "rank_displayed": "2",
+      "left_kwic": "Nahidah akan senang,",
+      "match": "akan",
+      "right_kwic": "dapat duit banyak, akan dapat hadiah dari tiap-tiap …",
+      "source_metadata": "A. SAMAD SAID. SALINA. Sastera, 1995",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97903-1-F"
+    },
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "119716-1-F",
+      "rank_displayed": "3",
+      "left_kwic": "… semangat dalam kalangan orang Melayu yang tidak senang",
+      "match": "akan",
+      "right_kwic": "sentimen dan kegiatan orang Arab dan Jawi Peranakan.",
+      "source_metadata": "ANINAH JANANG. Dewan Masyarakat November 2021. Umum, 2021",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119716-1-F"
+    },
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "56739-0-F",
+      "rank_displayed": "4",
+      "left_kwic": "… cepat dan berbahaya, membayangkan betapa pihak luar kurang",
+      "match": "senang",
+      "right_kwic": "akan kejayaan ini.",
+      "source_metadata": "Izudinshah. Iktibar daripada kemelut ekonomi. Surat Pembaca, 1998",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=56739-0-F"
+    },
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "116999-1-F",
+      "rank_displayed": "5",
+      "left_kwic": "Penyelia tentera Wei Guan amat senang",
+      "match": "akan",
+      "right_kwic": "rencana Hu Yuan, lantas mengaturkan tenteranya dan diperintahkan …",
+      "source_metadata": "YUEN BOON CHAN/WOO TACK LOK. HIKAYAT 3 NEGARA JILID IV. Sastera, 2012",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=116999-1-F"
+    },
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "119319-1-F",
+      "rank_displayed": "6",
+      "left_kwic": "",
+      "match": "Akan",
+      "right_kwic": "tetapi, dia tentu tidak mampu untuk melakukan penentangan …",
+      "source_metadata": "HASAN BASERI BUDIMAN. Alahai Peah Menon. Umum, 2020",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119319-1-F"
+    },
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "119321-1-F",
+      "rank_displayed": "7",
+      "left_kwic": "… saya, “Emak katalah sendiri pada pak, kan senang?”",
+      "match": "Akan",
+      "right_kwic": "tetapi, emak hanya menjuihkan mulut dan merungut mengatakan …",
+      "source_metadata": "AZIZI HAJI ABDULLAH. Kuras-Kuras Kreatif. Pengalaman, 2020",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119321-1-F"
+    },
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "119532-1-F",
+      "rank_displayed": "8",
+      "left_kwic": "… yang kaya akan membantu yang miskin, yang senang",
+      "match": "akan",
+      "right_kwic": "membantu yang susah, yang berilmu akan membantu yang …",
+      "source_metadata": "SITI ZUBAIDAH SEKAK. Dewan Tamadun Islam September 2022. Umum, 2022",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119532-1-F"
+    },
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "97755-1-F",
+      "rank_displayed": "9",
+      "left_kwic": "Diberi makan oleh Panglima Senang",
+      "match": "akan",
+      "right_kwic": "baginda dan Encik Amat.",
+      "source_metadata": "HIKAYAT SIAK. Sastera, 1992",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97755-1-F"
+    },
+    {
+      "query": "senang akan",
+      "sample_page": 1,
+      "locator": "98212-0-F",
+      "rank_displayed": "10",
+      "left_kwic": "Dia mahu hidup anaknya",
+      "match": "senang.",
+      "right_kwic": "",
+      "source_metadata": "JAIS SAHOK. NGONCONG. Sastera, 2002",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=98212-0-F"
+    }
+  ]
+}

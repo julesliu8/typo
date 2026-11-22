@@ -1,0 +1,38 @@
+{
+  "query": "menyenangi akan",
+  "date": "2026-11-19",
+  "portal": "https://sbmb.dbp.gov.my/korpusdbp/Search2.aspx",
+  "coverage": "bounded displayed concordance sample; KWIC screening only until separately reviewed",
+  "frequency_limitation": "sample order may vary; displayed count is not a total frequency denominator",
+  "rows_screened": 2,
+  "pages": [
+    {
+      "page": 1,
+      "unique_new_rows": 2
+    }
+  ],
+  "rows": [
+    {
+      "query": "menyenangi akan",
+      "sample_page": 1,
+      "locator": "119211-1-F",
+      "rank_displayed": "1",
+      "left_kwic": "Sesungguhnya aku tidak menyenangi",
+      "match": "akan",
+      "right_kwic": "sikap nenek, yang suka melampiaskan kemarahannya terhadap ayah …",
+      "source_metadata": "SUNITA SAHIDIN. Melakar Sinar. Sosial, 2019",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119211-1-F"
+    },
+    {
+      "query": "menyenangi akan",
+      "sample_page": 1,
+      "locator": "119211-0-F",
+      "rank_displayed": "2",
+      "left_kwic": "Sesungguhnya aku tidak",
+      "match": "menyenangi",
+      "right_kwic": "akan sikap nenek, yang suka melampiaskan kemarahannya terhadap …",
+      "source_metadata": "SUNITA SAHIDIN. Melakar Sinar. Sosial, 2019",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119211-0-F"
+    }
+  ]
+}

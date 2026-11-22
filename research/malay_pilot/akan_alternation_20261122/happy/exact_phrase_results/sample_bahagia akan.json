@@ -1,0 +1,126 @@
+{
+  "query": "bahagia akan",
+  "date": "2026-11-19",
+  "portal": "https://sbmb.dbp.gov.my/korpusdbp/Search2.aspx",
+  "coverage": "bounded displayed concordance sample; KWIC screening only until separately reviewed",
+  "frequency_limitation": "sample order may vary; displayed count is not a total frequency denominator",
+  "rows_screened": 10,
+  "pages": [
+    {
+      "page": 1,
+      "unique_new_rows": 10
+    }
+  ],
+  "rows": [
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "1068-0-F",
+      "rank_displayed": "1",
+      "left_kwic": "… bila masyarakat tidak Islami, maka masa depan yang",
+      "match": "bahagia",
+      "right_kwic": "akan terasa suram.",
+      "source_metadata": "Mohd Anwar Patho Rohman. Mengisi Ramadan dengan kegiatan pendidikan. Agama, 2000",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=1068-0-F"
+    },
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "62253-0-F",
+      "rank_displayed": "2",
+      "left_kwic": "Untuk meningkat kesedaran masyarakat, sidang media Untukmu Mencipta",
+      "match": "Bahagia",
+      "right_kwic": "akan dibuat bagi setiap program dijalankan di seluruh …",
+      "source_metadata": "Suraiya Mohd Nor. Eurofine anjur program Untukmu Mencipta Bahagia. Wanita, 2000",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=62253-0-F"
+    },
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "119323-0-F",
+      "rank_displayed": "3",
+      "left_kwic": "Dan",
+      "match": "bahagia",
+      "right_kwic": "akan datang juga, cuma lambat atau cepat saja, …",
+      "source_metadata": "DAHIRI SAINI. Melanau Aku Tidak Pernah Menolak Takdirnya. Keluarga, 2020",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119323-0-F"
+    },
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "119490-1-F",
+      "rank_displayed": "4",
+      "left_kwic": "Bahagia",
+      "match": "akan",
+      "right_kwic": "tiba pada waktu untuknya atas kehendak takdir-Nya tiada …",
+      "source_metadata": "A. AZIZ DERAMAN. Melorek Kenangan. Sastera, 2021",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119490-1-F"
+    },
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "119222-0-F",
+      "rank_displayed": "5",
+      "left_kwic": "Ketenangan dan",
+      "match": "bahagia",
+      "right_kwic": "akan tumbuh seperti butir cahaya yang mengerlip pada …",
+      "source_metadata": "RODIAH HAJI SAID. NEGERI PARI-PARI. Sastera, 2019",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119222-0-F"
+    },
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "97030-0-F",
+      "rank_displayed": "6",
+      "left_kwic": "Keluarga",
+      "match": "bahagia",
+      "right_kwic": "akan menjadikan rumah bagaikan yang indah.",
+      "source_metadata": "AMRI ABDUL GHAFFAR & RASHIDAH A. RAHMAN. BAHASA MALAYSIA TAHUN 5 SEKOLAH JENIS KEBANGSAAN (CINA/TAMIL). Pendidikan, 1999",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97030-0-F"
+    },
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "85751-0-F",
+      "rank_displayed": "7",
+      "left_kwic": "… iman dan akhlak dalam keluarga kerana keluarga yang",
+      "match": "bahagia",
+      "right_kwic": "akan memastikan pertumbuhan invidivu yang berakhlak.",
+      "source_metadata": "TLDM anjur seminar Curahan Kasih. Polis dan Tentera, 1997",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=85751-0-F"
+    },
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "117051-1-F",
+      "rank_displayed": "8",
+      "left_kwic": "Kota Ramadan; di dalamnya ada taman bahagia;",
+      "match": "akan",
+      "right_kwic": "terhenti segala seksa pada bulan gembira.",
+      "source_metadata": "JEMAT GANI. Sekuntum Cinta Seharum Mesra. Sastera, 2014",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=117051-1-F"
+    },
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "117051-0-F",
+      "rank_displayed": "9",
+      "left_kwic": "Kota Ramadan; di dalamnya ada taman",
+      "match": "bahagia",
+      "right_kwic": "; akan terhenti segala seksa pada bulan gembira.",
+      "source_metadata": "JEMAT GANI. Sekuntum Cinta Seharum Mesra. Sastera, 2014",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=117051-0-F"
+    },
+    {
+      "query": "bahagia akan",
+      "sample_page": 1,
+      "locator": "119490-0-F",
+      "rank_displayed": "10",
+      "left_kwic": "",
+      "match": "Bahagia",
+      "right_kwic": "akan tiba pada waktu untuknya atas kehendak takdir-Nya …",
+      "source_metadata": "A. AZIZ DERAMAN. Melorek Kenangan. Sastera, 2021",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119490-0-F"
+    }
+  ]
+}

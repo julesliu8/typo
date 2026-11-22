@@ -632,9 +632,9 @@ MATRIX_ROWS = [
         "本批未检得 O", "本批未检得 W", "本批未检得 W",
         "本批未检得 H", "本批未检得 H"]},
     {"frame": "F4 E-Ø／Y-AKAN", "cells": [
-        "MY34", "本批未检得 L；suka 检索失败", "候 MY36（叙事书面语）",
-        "本批未检得 O", "MY11、12；MY05仅 Y 侧", "本批未检得 W",
-        "本批未检得 H", "本批未检得 H"]},
+        "MY34；suka akan 实体：118383-0-F、119253-52-F", "候 menyenangi akan sikap：119211-0-F（派生词、否定读法）", "MY36；sayang akan/cinta akan/mencintai akan/menyayangi akan/mengasihi akan 皆见；详见补查记录",
+        "本轮 LOVE 词形精确短语首页未发现清晰事件 NP 例", "MY11、12；MY05仅 Y 侧", "本批未检得 W",
+        "Y侧候选 118128-0-F（E 关系化）；完整 E-Ø 实体例未见", "gembira akan pertemuan/hasrat；senang akan kejayaan；seronok akan kekalahan（E 未表达，Y侧）；puas／berpuas hati 的满意义另列；详见补查记录"]},
     {"frame": "F5 E-Ø／Y-DENGAN", "cells": [
         "候线索 [49306-0-F](../../research/malay_pilot/gap_audit_20261119/like/positive_snapshots/gemar_49306-0-F.txt)；E 在存在／关系结构中", "候 MY35（事件与实体并列）",
         "本批未检得 O", "本批未检得 O", "本批未检得 W", "本批未检得 W",
@@ -659,6 +659,22 @@ AUDIT_GROUPS = {
     "H": {"domain": "HAPPY", "queries": {"gembira": 100, "senang": 100,
           "bahagia": 100, "seronok": 100}, "reviewed_kwic": 400,
           "note": "One bare-NP surface lead for gembira (prestasi) is event/state, not an ordinary entity."},
+    "AKAN_followup": {
+        "audit_date": "2026-11-22",
+        "LIKE": {"query": "suka", "kwic_rows_screened": 100,
+                 "clear_akan_np_locators": ["118383-0-F", "119253-52-F"]},
+        "LOVE": {"exact_phrase_queries": ["cinta akan", "sayang akan", "mencintai akan", "menyayangi akan", "mengasihi akan"],
+                 "first_page_rows_each": 10, "rows_opened": 50,
+                 "clear_predicate_akan_np": 5},
+        "HAPPY_adjacent": {"exact_phrase_first_pages": {
+                 "gembira akan": 10, "bahagia akan": 10, "senang akan": 10,
+                 "seronok akan": 2, "menyenangi akan": 2,
+                 "puas akan": 10, "berpuas hati akan": 10},
+                 "rows_opened": 54,
+                 "note": "Exact phrase pages, not frequency samples; puas/berpuas hati are satisfaction readings, senang/menyenangi have negative or preference overlaps, and duplicate locators were deduplicated."},
+        "evidence_file": "akan_alternation_20261122/README.md",
+        "scope_limit": "Phrase-page results are bounded and non-random. akan before a verb/clause is not counted as a Y marker."
+    },
 }
 
 
@@ -683,7 +699,7 @@ def main():
 
     introduction = '''# 马来语心理谓词：实体／事件构式的例句与标注
 
-更新日期：2026-11-21。参照日语《八节点试采：例句与构式》及《实体／事件互补构式：第二轮》的组织方式，按“原文—逐词 gloss—译文—来源—E/Y 标记—读法与限制”逐例呈现。现有 **39 条编号记录**：原28条加本轮11条 Korpus DBP 例句。新增覆盖 LIKE 的 AKAN／DENGAN、LOVE 活动与 AKAN 人物对象、WANT 裸实体与事件 NP，以及 HAPPY 裸状态候选和人物 DENGAN 候选。材料仍是辞典、参考资料与书面出版物，不是自然会话采样。MY01–MY19 对应 MY-PRPM-01–19；MY20–24、MY29–39 对应 MY-KORPUS-01–16；MY25–26 对应 MY-PRPM-INDEX-01–02；MY27–28 对应 MY-PRPM-20–21。编号不因分节排序而更换。
+更新日期：2026-11-22。参照日语《八节点试采：例句与构式》及《实体／事件互补构式：第二轮》的组织方式，按“原文—逐词 gloss—译文—来源—E/Y 标记—读法与限制”逐例呈现。现有 **39 条编号记录**：原28条加11条 Korpus DBP 例句；另有一轮不重编号的精确 `AKAN` 补查。补查显示 `AKAN` 不限于 WANT，也见于 LIKE、LOVE 及 HAPPY 相邻谓词；不能由此推成与 Ø／其他介词自由交替。材料仍是辞典、参考资料与书面出版物，不是自然会话采样。MY01–MY19 对应 MY-PRPM-01–19；MY20–24、MY29–39 对应 MY-KORPUS-01–16；MY25–26 对应 MY-PRPM-INDEX-01–02；MY27–28 对应 MY-PRPM-20–21。编号不因分节排序而更换。
 
 本稿以马来西亚 DBP 的参考资料与公开书面语料检索为证据，未混入砂拉越马来语或印尼语；不作口语频率结论。新增例句分别支持一些先前空缺的表面组合；语义候选保留 B 标记。另对 LIKE、LOVE、WANT、HAPPY 词形的限量 concordance 批次作了人工 KWIC 筛查。批次未检得只表示这批书面材料未找到合格例，不足以说明该构式在马来语中罕见或不存在。
 
@@ -717,16 +733,16 @@ MY03 恢复 `sayang benar Zalina ...`，补回旧稿删去的 benar 并保留原
 
 |词项／表达|实体内容 NP|事件／状态内容 NP|VP／从句及限制|
 |---|---|---|---|
-|suka|人物 PADA（MY02；LIKE/LOVE 重叠）|词汇事件 NP-Ø（MY18；评价一次举措）|VP memakan daging（MY01），与事件 NP 分开；没有证明所有读法同框架。|
+|suka|PADA（MY02）、AKAN（新增例见补查记录）；人物／食品对象|词汇事件 NP-Ø（MY18；评价一次举措）|VP memakan daging（MY01），与事件 NP 分开；不能据不同情境推为自由换格。|
 |menyukai|作品、食品 NP-Ø（MY09–10）|perbuatan 行为 NP-Ø（MY24，负面评价读法）|同词形已有两侧形式证据，但同义条件尚未控制。|
 |menggemari|作品 NP-Ø（MY16；较强偏好）|比赛／赛事 NP-Ø（MY29，活动或比赛类型待细分）|不自动归人际 LOVE。|
-|sayang|人物 KEPADA（MY03）|尚未取得与 sayang 人际爱义一致的事件 NP|人物亲爱义；不是省略 E 的例子。|
-|cinta|人物 PADA（MY04）|当前样本未见稳定的裸 cinta＋事件 NP|与派生 mencintai 分开。|
-|mencintai／menyayangi 的爱义|人物 NP-Ø（MY14–15）|运动活动类型（MY30）；目标活动的热爱义可与广义 LOVE 重叠，不等于人际爱情|menyayangi 的后悔义 MY19 另列，不能补 LOVE–事件。|
+|sayang|人物 KEPADA（MY03）；补查另见 AKAN|尚未取得与 sayang 人际爱义一致的事件 NP|人物亲爱义；不是省略 E 的例子。|
+|cinta|人物 PADA（MY04）；补查另见 AKAN|当前样本未见稳定的裸 cinta＋事件 NP|与派生 mencintai 分开；`cinta akan` 也有 longing 义，逐例区分。|
+|mencintai／menyayangi 的爱义|人物 NP-Ø（MY14–15）；补查另见 AKAN|运动活动类型（MY30）；目标活动的热爱义可与广义 LOVE 重叠，不等于人际爱情|AKAN 补查另含 `mengasihi` 人物例；不同词形仍分开。`menyayangi` 的后悔义 MY19 另列，不能补 LOVE–事件。|
 |hendak|衣服 AKAN（MY11）|40条 hendak KWIC 审查未见确定事件 NP；第5页因 HTTP 500 未取得|不能据此推出与 mahu、ingin 完全同义或断言其事件 NP 罕见。|
 |ingin|食品 AKAN（MY05、MY12）|100条 ingin KWIC 批次未确认外层事件 NP；VP bertemu（MY07）另列|MY05 只有片段；MY12 显现 E。|
 |mengingini／menginginkan|孩子（mengingini，MY39）及工作室实体（menginginkan，MY32）|战争（MY31）、领导变化（MY38）；MY06 另为安适生活 STATE 候选|派生词各自保留；不把 ~ 的并列词目当成两个独立样本或自由交替最小对。|
-|gembira|限量样本未见可确认的普通实体 Y；senang 的人物对象候选见 MY37|DENGAN＋kehadiran（MY20）、ATAS＋kejayaan（MY21）、状态 keadaan（MY22）、裸 prestasi（MY33，状态候选）|MY08 原因从句保留；MY23 在关系从句内且只佐证 Y-DENGAN。|
+|gembira|AKAN＋barisan pelapis 有 Y 侧候选（E 关系化，补查定位 118128-0-F）；senang 人物对象 MY37 仍是语义重叠|DENGAN＋kehadiran（MY20）、ATAS＋kejayaan（MY21）、裸 prestasi（MY33，状态候选）、AKAN＋pertemuan（补查定位 97633-1-F）|MY08 原因从句保留；MY23 在关系从句内且只佐证 Y-DENGAN。精确短语检索见补查记录。|
 |berpuas hati|普通实体 Y 未检得|DENGAN＋任命方式 NP（MY13）|SATISFACTION 相邻意义；Y 中心语为 cara ‘方式’，不能径填 HAPPY–事件。|
 |menyenangi|氛围 NP-Ø（MY17）；teater NP-Ø（MY27，内容待判）|本批未确认合格事件类型|LIKE／ENJOY／舒适读法需核，不能从词根 senang 推为纯 HAPPY。|
 |seronok|本批未确认清楚的独立实体对象|adegan（场景，seronok 100批次）及 permainan（游戏／玩耍，歧义）只作待判线索；keputusan（MY26）仍为标题片段|仍区分快乐来源、活动与名词目标；MY26 标题不证明普通句裸 NP 配价。|
@@ -794,9 +810,11 @@ MY03 恢复 `sayang benar Zalina ...`，补回旧稿删去的 benar 并保留原
 
 {{MATRIX_TABLE}}
 
-当前 **suka 的两侧材料不是语义控制过的最小对**：人物情感用 pada（MY02），对一次举措的否定评价用裸事件 NP（MY18）。不能据此得出“实体一定 pada、事件一定裸 NP”，也不能把这两句当作同义自由换介词。派生词与裸词、实体与状态、词义与构式实现都须分别比较。
+目前 `suka` 至少见 PADA（MY02）、裸 NP（MY18）和 AKAN（补查例为食品与人物）；各例的语境／读法未控制，不能据此主张可自由换格。派生词与裸词、实体与状态、词义与构式实现都须分别比较。
 
 MY23 的 HAPPY＋事件 NP 可确认，E却在关系化位置；它证明Y-DENGAN的实现，不能独自确立显现E-Ø的整套框架。完整独立主句的对照仍以MY20等为起点。MY25–26只有标题，不按完整句正例进入矩阵。
+
+2026-11-22 的精确词串补查又找到多个 `AKAN`＋NP 用例：`suka`、五个 LOVE 词形，以及 `gembira`、`senang`、`seronok`、`menyenangi` 和满意表达。检索范围、例句及词义限制见[AKAN 补查记录](../../research/malay_pilot/akan_alternation_20261122/README.md)。这些分布说明 AKAN 不专属 WANT；它们不能单独证明与 Ø 或其他标记自由交替。
 
 表中“本批未检得”只报告指定词形和本次已审 KWIC 批次的结果，不等于不合语法或全语言罕见；带“候”的单元有实际例句或近邻，但语义类型、完整 E/Y 或文体条件仍有限制。格位审查索引及逐格说明见 [逐格审查记录](../../research/malay_pilot/gap_audit_20261119/matrix_audit.json)。
 
@@ -819,8 +837,9 @@ MY23 的 HAPPY＋事件 NP 可确认，E却在关系化位置；它证明Y-DENGA
 |LOVE 活动 NP|MY30 `mencintai badminton` 是完整活动类型例；MY36 `mengasihi akan` 是另一派生词形与书面语体|区分人际爱情与热爱体育／工作／信念等对象；裸词与派生形式分开比较。|
 |WANT 的实体／事件两侧|MY31、38 事件／变化，MY32、39 实体；MY06 仍是并列恢复词目的生活状态候选|分别核验各个词形的义项、文体与事件名词性质；VP 不并作 NP。|
 |HAPPY 实体|MY37 的人物对象是 `senang`＋DENGAN，LIKE／舒适／高兴读法重叠；400条 HAPPY 词形样本未确认可分类的独立实体例|需要取得完整语境并由母语判断 `senang` 是否为目标 HAPPY 义；当前不能称实体构式罕见。|
-|HAPPY 事件框架|MY20、21、22、33 和 MY23 的关系化 E，分别有 DENGAN、ATAS 与裸 NP 表面证据|区分事件、结果与状态；再检验介词条件与语体，不从不同名词推出自由换格。|
-|mahu、senang hati 与相邻词|mahu 有100条审查但未增入完整目标例；senang 的两条人物／树木例及 seronok 游戏／场景例留作语义候选|继续核完整上下文、目标读法及当地语体；不把候选自动并入 WANT／HAPPY 核心节点。|
+|HAPPY 及相邻谓词的 AKAN|精确词串找到 gembira／senang／seronok／menyenangi 的 `akan` 补语；puas／berpuas hati 另有满意义|区分 HAPPY、偏好、反感与满足；这些例证明相应词形可见 AKAN，不证明所有词同义或与 DENGAN／Ø 自由换格。|
+|bahagia 与 AKAN|指定精确查询首页10条中没有清晰的 `bahagia + akan + Y NP`；多为未来助动词或 `bahagia` 作主语|只记本次未检得，不据此断言不合语法或罕见。|
+|mahu、senang hati 与相邻词|mahu 有100条审查但未增入完整目标例；senang／seronok及 puas 的目标读法和满意义需要分别判断|继续核完整上下文与当地语体；不把语义相邻词自动并入 WANT／HAPPY 核心。|
 |来源与语义解释|DBP 辞典及双语参考例已核|继续取得 Chung 2022／Goddard 2001 的目标正文，核对 NSM 或语义情境证据；辞典分义可支持采集，不能代替母语者检验。|
 
 马来语现阶段已有可比较的局部材料。是否加入核心样本，应依据目标义项、实体／事件两侧、完整 E/Y 框架及 Mouton 正文使用要求分别验收；不以能否取得一个大语料库作为唯一门槛。
@@ -831,24 +850,30 @@ MY23 的 HAPPY＋事件 NP 可确认，E却在关系化位置；它证明Y-DENGA
 - [来源与访问状态](../../research/malay_pilot/corpus_sources.json)、[网页快照清单及哈希](../../research/malay_pilot/source_snapshot_manifest.json)、[勘误](../../research/malay_pilot/source_corrections.json)。
 - [2026-11-19补充来源快照](../../research/malay_pilot/supplement_snapshot_manifest_20261119.json)：Korpus DBP、报纸索引、senang 词条；[补充采集说明](../../research/malay_pilot/supplement_20261119.md)记录可复核路径与未纳入线索。
 - [2026-11-19逐格抽样审查](../../research/malay_pilot/gap_audit_20261119/)：LIKE、LOVE、WANT、HAPPY 各词形的限量 KWIC、候选完整句和未完成检索记录；[矩阵审查摘要](../../research/malay_pilot/gap_audit_20261119/matrix_audit.json)。
+- [2026-11-22 AKAN 补查](../../research/malay_pilot/akan_alternation_20261122/README.md)：精确短语查询、完整句和 `AKAN` 与 Ø／其他介词交替的结论边界。
 - [资料初查与语料资源评估](马来语心理谓词_资料初查与语料可行性.md)保留语料库及待读书目；[采集目录说明](../../research/malay_pilot/README.md)说明数据职责。
 
 缩略语：1SG 第一人称单数；1PL.EXCL 第一人称复数排除式；2SG 第二人称单数；3SG／3PL 第三人称单／复数；DEM 指示词；HON 尊称；LOC 处所；NEG 否定；NP 名词短语；PASS 被动（仅见MY28嵌入内容）；PFV 已然／完成；PL 复数标记；PN 人名；POSS 领有；PROG 正在进行；PROSP 前瞻；REDUP 重叠；REL 关系修饰连接；VP 动词短语。PADA／KEPADA／AKAN／DENGAN／ATAS 只记对应表形，不预设格。
 '''.replace("{{MATRIX_TABLE}}", "\n".join(matrix_md)))
     DOC.write_text("\n".join(parts))
     audit = {
-        "date": "2026-11-21", "audit_date": "2026-11-19",
+        "date": "2026-11-22", "audit_date": "2026-11-19",
         "portal": "https://sbmb.dbp.gov.my/korpusdbp/Search2.aspx",
         "matrix_columns": MATRIX_COLUMNS,
         "matrix_rows": MATRIX_ROWS,
         "audit_groups": AUDIT_GROUPS,
+        "akan_alternation_followup": {
+            "file": "akan_alternation_20261122/README.md",
+            "date": "2026-11-22",
+            "scope": "Exact phrase first-page searches plus one 100-row suka KWIC batch; detailed contexts and duplicates in the linked audit files."
+        },
         "scope_limit": "These are bounded displayed written-corpus KWIC batches, not random samples or frequency denominators. No non-hit establishes rarity or ungrammaticality.",
         "complete_sentence_examples": [r["id"] for r in RECORDS if r["source_id"] == "dbp_korpus"],
     }
     (HERE / "gap_audit_20261119" / "matrix_audit.json").write_text(
         json.dumps(audit, ensure_ascii=False, indent=2) + "\n")
     (HERE / "validation.json").write_text(json.dumps({
-        "date": "2026-11-21", "examples": len(RECORDS),
+        "date": "2026-11-22", "examples": len(RECORDS),
         "matrix_question_cells": sum("?" in cell for row in MATRIX_ROWS for cell in row["cells"]),
         "matrix_cells": sum(len(row["cells"]) for row in MATRIX_ROWS),
         "gap_audit_file": "gap_audit_20261119/matrix_audit.json",

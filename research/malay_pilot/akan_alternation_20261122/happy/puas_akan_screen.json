@@ -1,0 +1,48 @@
+{
+  "query": "puas",
+  "date": "2026-11-22",
+  "rows_screened": 100,
+  "pages": 10,
+  "criterion": "KWIC windows with akan in left or right context; manually inspect whether it is an outer Y marker for puas, not an auxiliary/modal or embedded preposition.",
+  "akan_candidates": [
+    {
+      "query": "puas",
+      "sample_page": 6,
+      "locator": "16017-1-F",
+      "rank_displayed": "57",
+      "left_kwic": "… kuih dinaikkan dan tidak ada pihak yang tidak",
+      "match": "puas",
+      "right_kwic": "hati dia akan untung berganda kerana gula dan …",
+      "source_metadata": "Ahmad Zaini Kamaruzzaman. Usahawan kecil, besar susun strategi kaut untung. Ekonomi, 1998",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=16017-1-F"
+    },
+    {
+      "query": "puas",
+      "sample_page": 10,
+      "locator": "13761-1-F",
+      "rank_displayed": "94",
+      "left_kwic": "\"Penswastaan",
+      "match": "Puas",
+      "right_kwic": "yang kini syarikat milik kerajaan Selangor akan tetap …",
+      "source_metadata": "Badrila Jamlus; Norliza Abdullah. Swasta Puas, JBAS disegerakan. Ekonomi, 2004",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=13761-1-F"
+    }
+  ],
+  "full_contexts": [
+    {
+      "locator": "16017-1-F",
+      "sentence": "Bagaimanapun, katanya, jika harga kuih dinaikkan dan tidak ada pihak yang tidak puas hati dia akan untung berganda kerana gula dan tepung dibeli pada harga lama.",
+      "html_file": "puas_16017_1_F.html",
+      "text_file": "puas_16017_1_F.txt",
+      "html_sha256": "cd300f57bfa6a3c6d6490b7a5c900d6f773088bfce7a208816c444aa52cbafec"
+    },
+    {
+      "locator": "13761-1-F",
+      "sentence": "\"Penswastaan Puas yang kini syarikat milik kerajaan Selangor akan tetap dilaksanakan kerana pengurusan airnya ketika ini tidak mapan serta bersepadu dan jika masalah ini tidak diselesaikan segera, situasi akan bertambah buruk.",
+      "html_file": "puas_13761_1_F.html",
+      "text_file": "puas_13761_1_F.txt",
+      "html_sha256": "2bb7bccd965af2f59a9fb1ff922347a5e8f698bca89cccc10943afa4f31620a4"
+    }
+  ],
+  "limitation": "Bounded displayed written-corpus batch; not a frequency denominator or random sample."
+}

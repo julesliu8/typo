@@ -4,7 +4,7 @@
 
 ## 当前材料
 
-2026-11-21 合计39条编号记录：此前28条加11条 Korpus DBP 完整句例，覆盖 LIKE、LOVE、WANT 的实体与事件 NP，也新增 HAPPY 裸状态候选和人物对象候选。辞典、正文、标题分开，不作自然会话频率统计。逐例给来源原文、词目恢复及缩写展开、分词与 gloss、项目中译、E/Y、内容类型、句法实现及判断限制。
+2026-11-22 合计39条编号记录：此前28条加11条 Korpus DBP 完整句例，覆盖 LIKE、LOVE、WANT 的实体与事件 NP，也新增 HAPPY 裸状态候选和人物对象候选；另有不重编号的 `AKAN` 精确词串补查。辞典、正文、标题分开，不作自然会话频率统计。逐例给来源原文、词目恢复及缩写展开、分词与 gloss、项目中译、E/Y、内容类型、句法实现及判断限制。
 
 已见 LIKE／LOVE 的实体 NP、WANT 裸实体与事件 NP、`suka`＋词汇事件 NP，以及 `mencintai`＋活动 NP 候选。HAPPY 裸 `prestasi` 是状态候选，`senang dengan` 人物例仍有 LIKE／舒适／高兴的重叠。满意的方式 NP、氛围 NP、VP、原因从句及后悔义分开记录。最终 `comparison_eligible` 与 `semantic_node_final` 保留空值；主文矩阵给出逐格样本状态，不是最终0/1表。
 
@@ -21,6 +21,7 @@
 |[source_snapshot_manifest.json](source_snapshot_manifest.json)、[本轮清单](supplement_snapshot_manifest_20261119.json)|采集 URL、日期及网页 SHA256|
 |[本轮采集说明](supplement_20261119.md)|11月19日的9条新增材料及11月21日的11条例句追补|
 |[逐格审查与原始 KWIC 批次](gap_audit_20261119/)|LIKE、LOVE、WANT、HAPPY 的查询词、批次大小、人工筛查、完整句线索及受阻记录；[矩阵摘要](gap_audit_20261119/matrix_audit.json)|
+|[AKAN 标记补查](akan_alternation_20261122/README.md)|`suka` 及 LOVE／HAPPY 相邻谓词的精确短语检索；含完整句、词典线索、重复／误命中判定和与 Ø／其他标记交替的限制|
 |[source_corrections.json](source_corrections.json)|初查转录、词目恢复与版次的勘误|
 |[history](history/)|复核前的8条JSON／CSV，仅供追溯|
 |[build_materials.py](build_materials.py)|当前39条人工核实规格、主文及矩阵状态模板|

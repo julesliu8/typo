@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-21",
+  "date": "2026-11-22",
   "audit_date": "2026-11-19",
   "portal": "https://sbmb.dbp.gov.my/korpusdbp/Search2.aspx",
   "matrix_columns": [
@@ -56,14 +56,14 @@
     {
       "frame": "F4 E-Ø／Y-AKAN",
       "cells": [
-        "MY34",
-        "本批未检得 L；suka 检索失败",
-        "候 MY36（叙事书面语）",
-        "本批未检得 O",
+        "MY34；suka akan 实体：118383-0-F、119253-52-F",
+        "候 menyenangi akan sikap：119211-0-F（派生词、否定读法）",
+        "MY36；sayang akan/cinta akan/mencintai akan/menyayangi akan/mengasihi akan 皆见；详见补查记录",
+        "本轮 LOVE 词形精确短语首页未发现清晰事件 NP 例",
         "MY11、12；MY05仅 Y 侧",
         "本批未检得 W",
-        "本批未检得 H",
-        "本批未检得 H"
+        "Y侧候选 118128-0-F（E 关系化）；完整 E-Ø 实体例未见",
+        "gembira akan pertemuan/hasrat；senang akan kejayaan；seronok akan kekalahan（E 未表达，Y侧）；puas／berpuas hati 的满意义另列；详见补查记录"
       ]
     },
     {
@@ -148,7 +148,50 @@
       },
       "reviewed_kwic": 400,
       "note": "One bare-NP surface lead for gembira (prestasi) is event/state, not an ordinary entity."
+    },
+    "AKAN_followup": {
+      "audit_date": "2026-11-22",
+      "LIKE": {
+        "query": "suka",
+        "kwic_rows_screened": 100,
+        "clear_akan_np_locators": [
+          "118383-0-F",
+          "119253-52-F"
+        ]
+      },
+      "LOVE": {
+        "exact_phrase_queries": [
+          "cinta akan",
+          "sayang akan",
+          "mencintai akan",
+          "menyayangi akan",
+          "mengasihi akan"
+        ],
+        "first_page_rows_each": 10,
+        "rows_opened": 50,
+        "clear_predicate_akan_np": 5
+      },
+      "HAPPY_adjacent": {
+        "exact_phrase_first_pages": {
+          "gembira akan": 10,
+          "bahagia akan": 10,
+          "senang akan": 10,
+          "seronok akan": 2,
+          "menyenangi akan": 2,
+          "puas akan": 10,
+          "berpuas hati akan": 10
+        },
+        "rows_opened": 54,
+        "note": "Exact phrase pages, not frequency samples; puas/berpuas hati are satisfaction readings, senang/menyenangi have negative or preference overlaps, and duplicate locators were deduplicated."
+      },
+      "evidence_file": "akan_alternation_20261122/README.md",
+      "scope_limit": "Phrase-page results are bounded and non-random. akan before a verb/clause is not counted as a Y marker."
     }
+  },
+  "akan_alternation_followup": {
+    "file": "akan_alternation_20261122/README.md",
+    "date": "2026-11-22",
+    "scope": "Exact phrase first-page searches plus one 100-row suka KWIC batch; detailed contexts and duplicates in the linked audit files."
   },
   "scope_limit": "These are bounded displayed written-corpus KWIC batches, not random samples or frequency denominators. No non-hit establishes rarity or ungrammaticality.",
   "complete_sentence_examples": [

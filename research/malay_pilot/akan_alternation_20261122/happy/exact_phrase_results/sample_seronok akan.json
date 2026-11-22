@@ -1,0 +1,38 @@
+{
+  "query": "seronok akan",
+  "date": "2026-11-19",
+  "portal": "https://sbmb.dbp.gov.my/korpusdbp/Search2.aspx",
+  "coverage": "bounded displayed concordance sample; KWIC screening only until separately reviewed",
+  "frequency_limitation": "sample order may vary; displayed count is not a total frequency denominator",
+  "rows_screened": 2,
+  "pages": [
+    {
+      "page": 1,
+      "unique_new_rows": 2
+    }
+  ],
+  "rows": [
+    {
+      "query": "seronok akan",
+      "sample_page": 1,
+      "locator": "117153-0-F",
+      "rank_displayed": "1",
+      "left_kwic": "Berasa",
+      "match": "seronok",
+      "right_kwic": "akan kekalahan Kerunti.",
+      "source_metadata": "FARIDAH ABDUL HAMID. DEASOKA KISAH YANG TERPENDAM. Sastera, 2016",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=117153-0-F"
+    },
+    {
+      "query": "seronok akan",
+      "sample_page": 1,
+      "locator": "117153-1-F",
+      "rank_displayed": "2",
+      "left_kwic": "Berasa seronok",
+      "match": "akan",
+      "right_kwic": "kekalahan Kerunti.",
+      "source_metadata": "FARIDAH ABDUL HAMID. DEASOKA KISAH YANG TERPENDAM. Sastera, 2016",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=117153-1-F"
+    }
+  ]
+}

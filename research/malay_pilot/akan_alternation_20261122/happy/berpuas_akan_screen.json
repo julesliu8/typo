@@ -1,0 +1,30 @@
+{
+  "query": "berpuas",
+  "date": "2026-11-22",
+  "rows_screened": 100,
+  "pages": 10,
+  "criterion": "KWIC windows with akan in left or right context; manually inspect whether it follows berpuas hati as an outer Y marker, not a separate/modal verb.",
+  "akan_candidates": [
+    {
+      "query": "berpuas",
+      "sample_page": 1,
+      "locator": "97168-0-F",
+      "rank_displayed": "1",
+      "left_kwic": "Salah satu daripadanya ialah, Perikatan tidak",
+      "match": "berpuas",
+      "right_kwic": "hati dengan konsesi British bahawa ahli yang akan …",
+      "source_metadata": "R.S. MILNE DAN DIANE K. MAUZY. POLITIK DAN KERAJAAN DI MALAYSIA. Politik, 1982",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97168-0-F"
+    }
+  ],
+  "full_contexts": [
+    {
+      "locator": "97168-0-F",
+      "sentence": "Salah satu daripadanya ialah, Perikatan tidak berpuas hati dengan konsesi British bahawa ahli yang akan dipilih untuk menjadi wakil dalam Majlis Perundangan harus membentuk majoriti dalam Majlis (52 daripada 98); ahli yang bukan dipilih, selain daripada Speaker terdiri dari tiga orang ahli ex-officio (Ketua Setiausaha, Peguam Negara dan Setiausaha Kewangan), sembilan orang Menteri Besar bagi sembilan buah Negeri Melayu dan seorang wakil dari setiap Negeri Selat (Melaka dan Pulau Pinang) serta tiga puluh dua orang ahli yang dilantik.",
+      "html_file": "berpuas_97168_0_F.html",
+      "text_file": "berpuas_97168_0_F.txt",
+      "html_sha256": "2daa0b72bab23e7b03633251969baa61e4edc41b5890c1fc9d845e5169600df7"
+    }
+  ],
+  "limitation": "Bounded displayed written-corpus batch; not a frequency denominator or random sample."
+}

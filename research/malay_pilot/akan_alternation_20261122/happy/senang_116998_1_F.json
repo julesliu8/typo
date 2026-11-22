@@ -1,0 +1,10 @@
+{
+  "query": "senang",
+  "locator": "116998-1-F",
+  "source_metadata": "AZRIANI AB. RAHMAN, MOHD ISMAIL IBRAHIM. GADISKU BACALAH. Wanita, 2011",
+  "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=116998-1-F",
+  "sentence": "Sebenarnya, teman yang benar-benar setia memang sukar dicari kerana teman semasa senang akan sentiasa bersama gadis hanya semasa senang.",
+  "html_sha256": "4a48d3501b9f44a16ddbdf2f204c69d25727ef811ed89670ed48f8e7bedc3d6c",
+  "text_sha256": "e336e8e71215f4aebcd3aaa418c2262b1e7909c682f46c5c67a05185ef9ce66c",
+  "interpretation": "Exclude: senang means an easy/prosperous time in semasa senang; akan is a future/modal adverb modifying sentiasa bersama, not a Y marker selected by senang."
+}
