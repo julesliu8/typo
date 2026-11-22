@@ -1,0 +1,126 @@
+{
+  "query": "gemar",
+  "date": "2026-11-19",
+  "portal": "https://sbmb.dbp.gov.my/korpusdbp/Search2.aspx",
+  "coverage": "bounded displayed concordance sample; KWIC screening only until separately reviewed",
+  "frequency_limitation": "sample order may vary; displayed count is not a total frequency denominator",
+  "rows_screened": 10,
+  "pages": [
+    {
+      "page": 1,
+      "unique_new_rows": 10
+    }
+  ],
+  "rows": [
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "95902-0-F",
+      "rank_displayed": "1",
+      "left_kwic": "LUMRAH manusia",
+      "match": "gemar",
+      "right_kwic": "melihat kepada yang cantik menawan.",
+      "source_metadata": "Dove lancar kempen kecantikan sebenar. Wanita, 2005",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=95902-0-F"
+    },
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "119232-4-F",
+      "rank_displayed": "2",
+      "left_kwic": "Orang yang",
+      "match": "gemar",
+      "right_kwic": "akan warna ini merupakan seorang yang sensitif dan …",
+      "source_metadata": "ROHAIDAH KAMARUDDIN. Ekstralinguistik Ilmu dan Amalan dalam Menguasai Bahasa Asing. Bahasa, 2018",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119232-4-F"
+    },
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "97908-2-F",
+      "rank_displayed": "3",
+      "left_kwic": "\"Banyak kalau ada Si Kamal hemmm bukan main",
+      "match": "gemar",
+      "right_kwic": "dia dengan kuih bingka pulut ni sambung ibu.",
+      "source_metadata": "KHADIJAH HASHIM. SEGELUK AIR. Sastera, 1974",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97908-2-F"
+    },
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "54579-0-F",
+      "rank_displayed": "4",
+      "left_kwic": "… cukup disenangi mereka, khususnya Christensen yang sememangnya kurang",
+      "match": "gemar",
+      "right_kwic": "bermain dalam suhu panas.",
+      "source_metadata": "Norbakti Alias. Rosman-Kim Her harapkan tuah lagi. Sukan, 1998",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=54579-0-F"
+    },
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "118276-2-F",
+      "rank_displayed": "5",
+      "left_kwic": "… mengembang di sudut halaman dikutip cucu perempuan yang",
+      "match": "gemar",
+      "right_kwic": "bermain pondok-pondok.",
+      "source_metadata": "ALINA IDRIS. Coklat Buat Mak Da. Sastera, 2017",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=118276-2-F"
+    },
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "97692-1-F",
+      "rank_displayed": "6",
+      "left_kwic": "… tahu bahawa ada kaum guru yang tidak berapa",
+      "match": "gemar",
+      "right_kwic": "membaca.",
+      "source_metadata": "A. KADIR AHMAD. DI BAWAH PANAHAN MATAHARI. Sastera, 1995",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97692-1-F"
+    },
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "118758-0-F",
+      "rank_displayed": "7",
+      "left_kwic": "… yang negatif bahawa ibu bapa kelas menengah tidak",
+      "match": "gemar",
+      "right_kwic": "untuk berkongsi input dan maklumat dengan golongan miskin.",
+      "source_metadata": "SURESH KUMAR N VELLYMALAY 2018. Menzahirkan Anak Bijak Bestari. Pendidikan, 2018",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=118758-0-F"
+    },
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "119054-6-F",
+      "rank_displayed": "8",
+      "left_kwic": "Sebagai seorang anak autistik, dia",
+      "match": "gemar",
+      "right_kwic": "melakukan sesuatu dengan berulang-ulang dan boleh memberi tumpuan …",
+      "source_metadata": "RAIHANI MOHD. SAAID. Opereta. Sastera dan Budaya, 2018",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119054-6-F"
+    },
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "97398-0-F",
+      "rank_displayed": "9",
+      "left_kwic": "… kerana bersesuaian dengan sifat semula jadi kanak-kanak yang",
+      "match": "gemar",
+      "right_kwic": "bercerita dan berlakon secara olok-olok.",
+      "source_metadata": "DEWAN BAHASA APRIL 1988. 1988",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97398-0-F"
+    },
+    {
+      "query": "gemar",
+      "sample_page": 1,
+      "locator": "119354-0-F",
+      "rank_displayed": "10",
+      "left_kwic": "Dia sudah mula",
+      "match": "gemar",
+      "right_kwic": "memakai kemeja Camel dan seluar jean, bertopi kelemek …",
+      "source_metadata": "AZIZI HAJI ABDULLAH. Daerah Beta. Alam Sekitar, 2021",
+      "popup_url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119354-0-F"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bartee2000",
+    "authors": [
+      "Ellen Bartee",
+      "Nyima Droma"
+    ],
+    "year": 2000,
+    "title": "A Beginning Textbook of Lhasa Tibetan",
+    "publisher": "National Press for Tibetan Studies",
+    "edition": "2000修订再版；版权页记1999初版Summer Institute of Linguistics",
+    "isbn": "7-80057-430-X/G.19",
+    "mouton": false,
+    "pdf_file": "bartee_lhasa.pdf",
+    "pdf_pages": 274,
+    "print_pdf_mapping": "正文印刷页+2=PDF页；前言vii=PDF9",
+    "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Sino-Tibetan/Tibetan%2C%20A%20Beginning%20Textbook%20of%20Lhasa%20%28Bartee%20%26%20Nyima%20Droma%29.pdf",
+    "sha256": "81d5078006cd4c087e289e60a765eb2ff2813f1947b865a2588b0f9994082080",
+    "reading_status": "标题／版权／前言与本报告所引目标页已看图核读",
+    "variety_evidence": "前言PDF9：Central dialect，特别是Lhasa及周围；目标是Lhasa variety",
+    "access_record": "bartee_small_ranges_source.json"
+  },
+  {
+    "id": "zeisler2004",
+    "author": "Bettina Zeisler",
+    "title": "Relative Tense and Aspectual Values in Tibetan Languages",
+    "year": 2004,
+    "publisher": "Mouton de Gruyter",
+    "doi": "10.1515/9783110908183",
+    "mouton": true,
+    "reading_status": "仅核书目，现代拉萨章469–525目标原页未读"
+  },
+  {
+    "id": "yukawa2017",
+    "author": "Yasutoshi Yukawa",
+    "year": 2017,
+    "title": "Lhasa Tibetan predicates",
+    "pages": "187–224",
+    "doi": "10.1515/9783110473742-007",
+    "mouton": true,
+    "reading_status": "SOAS手稿地址已定位，直连及7897均403；未读正文"
+  },
+  {
+    "id": "tournadre2003",
+    "authors": [
+      "Nicolas Tournadre",
+      "Sangda Dorje"
+    ],
+    "translator": "Charles Ramble",
+    "year": 2003,
+    "title": "Manual of Standard Tibetan: Language and Civilization",
+    "publisher": "Snow Lion Publications",
+    "isbn": "1-55939-189-8",
+    "mouton": false,
+    "pdf_file": "tournadre2003.pdf",
+    "pdf_pages": 543,
+    "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Sino-Tibetan/Tibetan%2C%20Manual%20of%20Standard%20%28Tournadre%20%26%20Sangda%20Dorje%29.pdf",
+    "sha256": "3f417d7ca48cda5796905d10c63cf94d7b9ce4060e253985252f02902dbfdcbe",
+    "access_record": "tournadre_small_ranges_source.json",
+    "reading_status": "标题、版权、语言范围、所引例页、格框架分析页及目标词表已看图核读",
+    "variety": "标准中央口语及其书写形式；以拉萨地区为基础，作者明确不等同严格拉萨城市方言（pp25–26/PDF24–25）",
+    "print_pdf_mapping": "非固定偏移，逐例存印刷页和PDF页；不据文件页数宣称原书无缺页",
+    "scope_warning": "TB16–19为标准口语补充，不自动混入Bartee拉萨子库作同方言格交替证据"
+  }
+]

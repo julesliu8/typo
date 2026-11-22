@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-18",
+  "destination": "/Users/jessicac/Documents/FU!DAN!!/学习/typology/research/tibetan_pilot",
+  "source_host": "codex-windows-native",
+  "source_path": "D:\\Users\\jim\\Documents\\FUDAN\\project\\typology",
+  "archive_sha256": "f47cadfa32d6b2372154488df82f938a26b0bcf18f88a7af15cf1fbdb4c60759",
+  "archive_bytes": 83027774,
+  "excluded_from_copy": [
+    "download_parts/",
+    "manual_download_parts/",
+    "__pycache__/"
+  ],
+  "source_changed": false,
+  "pdfs": [
+    {
+      "file": "bartee_lhasa.pdf",
+      "bytes": 6906524,
+      "sha256": "81d5078006cd4c087e289e60a765eb2ff2813f1947b865a2588b0f9994082080"
+    },
+    {
+      "file": "tournadre2003.pdf",
+      "bytes": 57941097,
+      "sha256": "3f417d7ca48cda5796905d10c63cf94d7b9ce4060e253985252f02902dbfdcbe"
+    }
+  ],
+  "note": "源端分片与原工作树未清理；本机不复制下载分片，不将Windows维护记录中的分片存在状态误认为本机状态。",
+  "git_fetch": "通过7897读取远端，HEAD与origin/main差异0/0；本轮文件尚未提交推送"
+}

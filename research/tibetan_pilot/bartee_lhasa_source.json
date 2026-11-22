@@ -1,0 +1,15 @@
+{
+  "name": "bartee_lhasa",
+  "requested_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Sino-Tibetan/Tibetan%2C%20A%20Beginning%20Textbook%20of%20Lhasa%20%28Bartee%20%26%20Nyima%20Droma%29.pdf",
+  "attempts": [
+    {
+      "proxy": null,
+      "error": "ConnectionError: HTTPSConnectionPool(host='theswissbay.ch', port=443): Read timed out."
+    },
+    {
+      "proxy": "http://127.0.0.1:7897",
+      "error": "ChunkedEncodingError: ('Connection broken: IncompleteRead(3000012 bytes read, 3906512 more expected)', IncompleteRead(3000012 bytes read, 3906512 more expected))"
+    }
+  ],
+  "success": false
+}

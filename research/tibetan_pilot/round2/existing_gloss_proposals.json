@@ -1,0 +1,776 @@
+{
+  "title": "TB01–TB19 已有藏语例句的逐词分段与 gloss 复核建议",
+  "scope": "仅为 gloss／分词层建议；不改变原转写、来源英译、E/Y 识别、comparison_eligible 或 final_semantic_node。TB01–TB15 与 TB16–TB19 按来源语种层分开。",
+  "conventions": [
+    "空格分隔对齐词位；下划线把藏文以多个音节书写的词汇单位连接；连字符显示可分析的黏附边界。",
+    "点连接一个词位对应的多个 gloss 特征；同样数量的连字符保留在 form 与 gloss 两行。",
+    "LA、R、RANG、YANG、YOD、YOG、RED、BYUNG 是有意保留的中性形式标签；未据此自动指派语义角色、时态、人称一致或最终格分析。",
+    "英文释义为项目逐词分析；应与来源完整英译和中文译文并列，不把本 gloss 冒充来源原有 gloss。",
+    "所有原 Wylie 保留另字段；分段仅显示分析边界，未增加未显现的藏语词。"
+  ],
+  "abbreviations": {
+    "1SG": "第一人称单数",
+    "2SG.HON": "第二人称单数敬语",
+    "3SG": "第三人称单数；不编码性别",
+    "LA": "la 格形式（其具体功能依构式判断）",
+    "R": "-r 格形式（其具体功能依构式判断）",
+    "ERG": "gis 的作格形式标签；不直接等于施事",
+    "NEG": "否定",
+    "NEG.EXIST": "否定存在形式 med",
+    "NMLZ": "名物化成分",
+    "DEM": "指示词",
+    "COND": "条件连接成分",
+    "IPFV": "未完成体结构中的 kyi（本轮暂定）",
+    "RANG": "rang，程度／限制功能待进一步界定",
+    "YANG": "yang，原译语境 So；功能待进一步细化",
+    "YOD": "yod，存在／助动形式",
+    "YOG": "yog，保留 TB12 页上拼写的助动形式",
+    "RED": "red，系词／助动形式",
+    "BYUNG": "byung，来源讨论的自我性助动形式"
+  },
+  "records": [
+    {
+      "id": "TB01",
+      "source_id": "bartee2000",
+      "print_page": 81,
+      "pdf_page": 83,
+      "page_image": "page_images/pdf_083.png",
+      "original_wylie": "nga mog mog dgos",
+      "segmentation": "nga mog_mog dgos",
+      "gloss": "1SG dumpling want",
+      "token_pairs": [
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "mog_mog",
+          "gloss": "dumpling"
+        },
+        {
+          "form": "dgos",
+          "gloss": "want"
+        }
+      ],
+      "notes": "mog mog 合作词汇单位“饺子”；E 和 Y 均无显性格标记，不补 la；实体不改释为吃的事件。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB02",
+      "source_id": "bartee2000",
+      "print_page": 81,
+      "pdf_page": 83,
+      "page_image": "page_images/pdf_083.png",
+      "original_wylie": "khyed rang la ga re dgos",
+      "segmentation": "khyed_rang la ga_re dgos",
+      "gloss": "2SG.HON LA what want",
+      "token_pairs": [
+        {
+          "form": "khyed_rang",
+          "gloss": "2SG.HON"
+        },
+        {
+          "form": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "ga_re",
+          "gloss": "what"
+        },
+        {
+          "form": "dgos",
+          "gloss": "want"
+        }
+      ],
+      "notes": "khyed rang 和 ga re 各作一个多音节词汇单位；la 独立显现。疑问代词的内容未确定，gloss 不把它归为实体或事件。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB03",
+      "source_id": "bartee2000",
+      "print_page": 81,
+      "pdf_page": 83,
+      "page_image": "page_images/pdf_083.png",
+      "original_wylie": "khong la chang dgos red",
+      "segmentation": "khong la chang dgos red",
+      "gloss": "3SG LA barley.beer want RED",
+      "token_pairs": [
+        {
+          "form": "khong",
+          "gloss": "3SG"
+        },
+        {
+          "form": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "chang",
+          "gloss": "barley.beer"
+        },
+        {
+          "form": "dgos",
+          "gloss": "want"
+        },
+        {
+          "form": "red",
+          "gloss": "RED"
+        }
+      ],
+      "notes": "red 保留形式标签，不据此添加人称一致；chang 译“青稞酒”，与原译 beer 对应。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB04",
+      "source_id": "bartee2000",
+      "print_page": 131,
+      "pdf_page": 133,
+      "page_image": "page_images/pdf_133.png",
+      "original_wylie": "nga thug pa dgos yod",
+      "segmentation": "nga thug_pa dgos yod",
+      "gloss": "1SG noodle.soup want YOD",
+      "token_pairs": [
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "thug_pa",
+          "gloss": "noodle.soup"
+        },
+        {
+          "form": "dgos",
+          "gloss": "want"
+        },
+        {
+          "form": "yod",
+          "gloss": "YOD"
+        }
+      ],
+      "notes": "thug pa 为词汇化食物名，其中 pa 不作名物化；yod 保留形式标签。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB05",
+      "source_id": "bartee2000",
+      "print_page": 131,
+      "pdf_page": 133,
+      "page_image": "page_images/pdf_133.png",
+      "original_wylie": "khong la chang dkar yol gang dgos red",
+      "segmentation": "khong la chang dkar_yol gang dgos red",
+      "gloss": "3SG LA barley.beer porcelain.cup full want RED",
+      "token_pairs": [
+        {
+          "form": "khong",
+          "gloss": "3SG"
+        },
+        {
+          "form": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "chang",
+          "gloss": "barley.beer"
+        },
+        {
+          "form": "dkar_yol",
+          "gloss": "porcelain.cup"
+        },
+        {
+          "form": "gang",
+          "gloss": "full"
+        },
+        {
+          "form": "dgos",
+          "gloss": "want"
+        },
+        {
+          "form": "red",
+          "gloss": "RED"
+        }
+      ],
+      "notes": "dkar yol 为容器词；gang 为“满”，与容器组合给出“满满一杯／碗”的数量读法，不凭英文 a 添加未显现的数词。容器结构在 Y 内部。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB06",
+      "source_id": "bartee2000",
+      "print_page": 131,
+      "pdf_page": 133,
+      "page_image": "page_images/pdf_133.png",
+      "original_wylie": "nga sha ma dgos",
+      "segmentation": "nga sha ma dgos",
+      "gloss": "1SG meat NEG want",
+      "token_pairs": [
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "sha",
+          "gloss": "meat"
+        },
+        {
+          "form": "ma",
+          "gloss": "NEG"
+        },
+        {
+          "form": "dgos",
+          "gloss": "want"
+        }
+      ],
+      "notes": "ma 保留独立否定词；肉为实体 Y。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB07",
+      "source_id": "bartee2000",
+      "print_page": 131,
+      "pdf_page": 133,
+      "page_image": "page_images/pdf_133.png",
+      "original_wylie": "khyed rang ga re dgos yod",
+      "segmentation": "khyed_rang ga_re dgos yod",
+      "gloss": "2SG.HON what want YOD",
+      "token_pairs": [
+        {
+          "form": "khyed_rang",
+          "gloss": "2SG.HON"
+        },
+        {
+          "form": "ga_re",
+          "gloss": "what"
+        },
+        {
+          "form": "dgos",
+          "gloss": "want"
+        },
+        {
+          "form": "yod",
+          "gloss": "YOD"
+        }
+      ],
+      "notes": "本句 E 后无 la，不能为对齐 TB02 而补入；疑问 Y 的内容未定。TB02 与本句还有末尾结构差异，不由 gloss 宣称自由交替。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB08",
+      "source_id": "bartee2000",
+      "print_page": 82,
+      "pdf_page": 84,
+      "page_image": "page_images/pdf_084.png",
+      "original_wylie": "yong nga / nga mog mog la dga' po zhe drags yod",
+      "segmentation": "yong_nga nga mog_mog la dga'_po zhe_drags yod",
+      "gloss": "sure 1SG dumpling LA fond very YOD",
+      "token_pairs": [
+        {
+          "form": "yong_nga",
+          "gloss": "sure"
+        },
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "mog_mog",
+          "gloss": "dumpling"
+        },
+        {
+          "form": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "dga'_po",
+          "gloss": "fond"
+        },
+        {
+          "form": "zhe_drags",
+          "gloss": "very"
+        },
+        {
+          "form": "yod",
+          "gloss": "YOD"
+        }
+      ],
+      "notes": "yong nga 作为来源译为 Sure 的答语单位整体标注，不将其中 nga 当作另一个体验者。原文句界另存于 original_wylie 的斜线。dga’ po、zhe drags 为词汇单位；la 跟在实体 Y 后。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB09",
+      "source_id": "bartee2000",
+      "print_page": 87,
+      "pdf_page": 89,
+      "page_image": "page_images/pdf_089.png",
+      "original_wylie": "nga si pan la dga' po rang med",
+      "segmentation": "nga si_pan la dga'_po rang med",
+      "gloss": "1SG hot.pepper LA fond RANG NEG.EXIST",
+      "token_pairs": [
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "si_pan",
+          "gloss": "hot.pepper"
+        },
+        {
+          "form": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "dga'_po",
+          "gloss": "fond"
+        },
+        {
+          "form": "rang",
+          "gloss": "RANG"
+        },
+        {
+          "form": "med",
+          "gloss": "NEG.EXIST"
+        }
+      ],
+      "notes": "保留原页 si pan 拼写。rang 先用形式标签；其程度／限制作用未在本轮强行归为固定范畴。med 是否定存在形式，整句按来源译“不太喜欢”。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB10",
+      "source_id": "bartee2000",
+      "print_page": 87,
+      "pdf_page": 89,
+      "page_image": "page_images/pdf_089.png",
+      "original_wylie": "nga si pan la dga' po yod",
+      "segmentation": "nga si_pan la dga'_po yod",
+      "gloss": "1SG hot.pepper LA fond YOD",
+      "token_pairs": [
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "si_pan",
+          "gloss": "hot.pepper"
+        },
+        {
+          "form": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "dga'_po",
+          "gloss": "fond"
+        },
+        {
+          "form": "yod",
+          "gloss": "YOD"
+        }
+      ],
+      "notes": "si pan、dga’ po 各作为词汇单位；Y 后 la 显现。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB11",
+      "source_id": "bartee2000",
+      "print_page": 136,
+      "pdf_page": 138,
+      "page_image": "page_images/pdf_138.png",
+      "original_wylie": "ga re red zer na nga bod la dga' po yod",
+      "segmentation": "ga_re red zer na nga bod la dga'_po yod",
+      "gloss": "what RED say COND 1SG Tibet LA fond YOD",
+      "token_pairs": [
+        {
+          "form": "ga_re",
+          "gloss": "what"
+        },
+        {
+          "form": "red",
+          "gloss": "RED"
+        },
+        {
+          "form": "zer",
+          "gloss": "say"
+        },
+        {
+          "form": "na",
+          "gloss": "COND"
+        },
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "bod",
+          "gloss": "Tibet"
+        },
+        {
+          "form": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "dga'_po",
+          "gloss": "fond"
+        },
+        {
+          "form": "yod",
+          "gloss": "YOD"
+        }
+      ],
+      "notes": "ga re red zer na 是引出原因的公式，逐词为“what RED say COND”，整个公式在语境中对应 Because；不将整个公式压成一个词后仍称逐词 gloss。bod 是地方实体，原因回答的句际作用不改变其类型。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB12",
+      "source_id": "bartee2000",
+      "print_page": 144,
+      "pdf_page": 146,
+      "page_image": "page_images/pdf_146.png",
+      "original_wylie": "khong gis ngar dga' po byed kyi yog red",
+      "segmentation": "khong gis nga-r dga'_po byed kyi yog red",
+      "gloss": "3SG ERG 1SG-R fond do IPFV YOG RED",
+      "token_pairs": [
+        {
+          "form": "khong",
+          "gloss": "3SG"
+        },
+        {
+          "form": "gis",
+          "gloss": "ERG"
+        },
+        {
+          "form": "nga-r",
+          "gloss": "1SG-R"
+        },
+        {
+          "form": "dga'_po",
+          "gloss": "fond"
+        },
+        {
+          "form": "byed",
+          "gloss": "do"
+        },
+        {
+          "form": "kyi",
+          "gloss": "IPFV"
+        },
+        {
+          "form": "yog",
+          "gloss": "YOG"
+        },
+        {
+          "form": "red",
+          "gloss": "RED"
+        }
+      ],
+      "notes": "将 ngar 切为 nga-r，明确表面 -r；gis 独立标为 ERG，仅为格形式名称，不据此自动认定语义施事。yog 保留原印，未静默改为 yod。kyi 暂按未完成体结构中的连接成分标 IPFV；byed 译 do。此例含 byed，行为义边界需单独保留，不能自动当作静态 dga’ po 的格交替或使役。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB13",
+      "source_id": "bartee2000",
+      "print_page": 82,
+      "pdf_page": 84,
+      "page_image": "page_images/pdf_084.png",
+      "original_wylie": "nga 'gro dgos yod",
+      "segmentation": "nga 'gro dgos yod",
+      "gloss": "1SG go need YOD",
+      "token_pairs": [
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "'gro",
+          "gloss": "go"
+        },
+        {
+          "form": "dgos",
+          "gloss": "need"
+        },
+        {
+          "form": "yod",
+          "gloss": "YOD"
+        }
+      ],
+      "notes": "来源将此 dgos 用法列为 need/should；保留 VP 背景例，不凭英文 need 补出事件名词短语。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB14",
+      "source_id": "bartee2000",
+      "print_page": 81,
+      "pdf_page": 83,
+      "page_image": "page_images/pdf_083.png",
+      "original_wylie": "chu grang mo 'thung dgos med",
+      "segmentation": "chu grang_mo 'thung dgos med",
+      "gloss": "water cold drink need NEG.EXIST",
+      "token_pairs": [
+        {
+          "form": "chu",
+          "gloss": "water"
+        },
+        {
+          "form": "grang_mo",
+          "gloss": "cold"
+        },
+        {
+          "form": "'thung",
+          "gloss": "drink"
+        },
+        {
+          "form": "dgos",
+          "gloss": "need"
+        },
+        {
+          "form": "med",
+          "gloss": "NEG.EXIST"
+        }
+      ],
+      "notes": "chu 和修饰语 grang mo 分列；water 是喝的内部对象，不能据此把它填入 dgos 的外层实体 Y。藏文无显现 E，不补第一人称代词。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB15",
+      "source_id": "bartee2000",
+      "print_page": 131,
+      "pdf_page": 133,
+      "page_image": "page_images/pdf_133.png",
+      "original_wylie": "khong kha lag za dgos red",
+      "segmentation": "khong kha_lag za dgos red",
+      "gloss": "3SG food eat need RED",
+      "token_pairs": [
+        {
+          "form": "khong",
+          "gloss": "3SG"
+        },
+        {
+          "form": "kha_lag",
+          "gloss": "food"
+        },
+        {
+          "form": "za",
+          "gloss": "eat"
+        },
+        {
+          "form": "dgos",
+          "gloss": "need"
+        },
+        {
+          "form": "red",
+          "gloss": "RED"
+        }
+      ],
+      "notes": "kha lag 为“食物”词汇单位；其与 za“吃”的关系在嵌入 VP 内。khong 本身不编码男女，she 仅保留在来源英译。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB16",
+      "source_id": "tournadre2003",
+      "print_page": 93,
+      "pdf_page": 92,
+      "page_image": "manual_page_images/pdf_092.png",
+      "original_wylie": "nga dga' po byung",
+      "segmentation": "nga dga'_po byung",
+      "gloss": "1SG happy BYUNG",
+      "token_pairs": [
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "dga'_po",
+          "gloss": "happy"
+        },
+        {
+          "form": "byung",
+          "gloss": "BYUNG"
+        }
+      ],
+      "notes": "byung 保留形式标签；来源在自我性助动词语境讨论，不直接 gloss 为人称一致或一般过去。无显现 Y，不补刺激实体。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB17",
+      "source_id": "tournadre2003",
+      "print_page": 282,
+      "pdf_page": 269,
+      "page_image": "manual_page_images/pdf_269.png",
+      "original_wylie": "ang dang po thob pa der dga' po byung",
+      "segmentation": "ang dang_po thob pa de-r dga'_po byung",
+      "gloss": "rank first obtain NMLZ DEM-R happy BYUNG",
+      "token_pairs": [
+        {
+          "form": "ang",
+          "gloss": "rank"
+        },
+        {
+          "form": "dang_po",
+          "gloss": "first"
+        },
+        {
+          "form": "thob",
+          "gloss": "obtain"
+        },
+        {
+          "form": "pa",
+          "gloss": "NMLZ"
+        },
+        {
+          "form": "de-r",
+          "gloss": "DEM-R"
+        },
+        {
+          "form": "dga'_po",
+          "gloss": "happy"
+        },
+        {
+          "form": "byung",
+          "gloss": "BYUNG"
+        }
+      ],
+      "notes": "thob pa 的 pa 明示为名物化，de-r 切出外层 -r；不把 -r 丢进未分析的 der。获得者 she 与体验者 me 来自英译，藏文未独立显现这两个代词，不补写。英译 made me happy 不等于藏文带使役形态。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。",
+      "superseded_by": "source_corrections.json"
+    },
+    {
+      "id": "TB18",
+      "source_id": "tournadre2003",
+      "print_page": 321,
+      "pdf_page": 305,
+      "page_image": "manual_page_images/pdf_305.png",
+      "original_wylie": "yang 'brog mor sems pa shor ba 'dra",
+      "segmentation": "yang 'brog_mo-r sems_pa shor ba 'dra",
+      "gloss": "YANG nomad.woman-R mind lose NMLZ seem",
+      "token_pairs": [
+        {
+          "form": "yang",
+          "gloss": "YANG"
+        },
+        {
+          "form": "'brog_mo-r",
+          "gloss": "nomad.woman-R"
+        },
+        {
+          "form": "sems_pa",
+          "gloss": "mind"
+        },
+        {
+          "form": "shor",
+          "gloss": "lose"
+        },
+        {
+          "form": "ba",
+          "gloss": "NMLZ"
+        },
+        {
+          "form": "'dra",
+          "gloss": "seem"
+        }
+      ],
+      "notes": "yang 用形式标签保留，来源语境译 So；词汇义“又／再”不可机械套入该语境。将 ’brog mor 还原分段为 ’brog_mo-r；sems pa 是“心／心意”的词汇名词，pa 不另切名物化。shor 后 ba 属末尾 ba ’dra 推断结构，不名物化外层实体 Y。变化义与静态 LOVE 仍需分别处理。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    },
+    {
+      "id": "TB19",
+      "source_id": "tournadre2003",
+      "print_page": 292,
+      "pdf_page": 279,
+      "page_image": "manual_page_images/pdf_279.png",
+      "original_wylie": "nga gangs ti ser 'gro 'dod yod",
+      "segmentation": "nga gangs_ti_se-r 'gro 'dod yod",
+      "gloss": "1SG Kailash-R go want YOD",
+      "token_pairs": [
+        {
+          "form": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "gangs_ti_se-r",
+          "gloss": "Kailash-R"
+        },
+        {
+          "form": "'gro",
+          "gloss": "go"
+        },
+        {
+          "form": "'dod",
+          "gloss": "want"
+        },
+        {
+          "form": "yod",
+          "gloss": "YOD"
+        }
+      ],
+      "notes": "gangs ti se-r 切出地名后的 -r，其作用域为嵌入 ’gro 的去向；这不是矩阵 ’dod 的外层 Y 格。’gro ’dod 为 VP 欲求用法，没有 pa 事件名物化。",
+      "page_image_rechecked_this_round": true,
+      "page_image_check_note": "本轮已查看项目所存原页图，核对例句词形和可见边界；gloss 仍为项目分析，并非来源原有逐词注释。"
+    }
+  ],
+  "validation": {
+    "record_count": 19,
+    "expected_ids": [
+      "TB01",
+      "TB02",
+      "TB03",
+      "TB04",
+      "TB05",
+      "TB06",
+      "TB07",
+      "TB08",
+      "TB09",
+      "TB10",
+      "TB11",
+      "TB12",
+      "TB13",
+      "TB14",
+      "TB15",
+      "TB16",
+      "TB17",
+      "TB18",
+      "TB19"
+    ],
+    "all_ids_present": true,
+    "all_token_counts_aligned": true,
+    "all_hyphen_counts_aligned": true,
+    "all_page_images_rechecked_this_round": true,
+    "source_image_checked_ids": [
+      "TB01",
+      "TB02",
+      "TB03",
+      "TB04",
+      "TB05",
+      "TB06",
+      "TB07",
+      "TB08",
+      "TB09",
+      "TB10",
+      "TB11",
+      "TB12",
+      "TB13",
+      "TB14",
+      "TB15",
+      "TB16",
+      "TB17",
+      "TB18",
+      "TB19"
+    ],
+    "known_subsequent_corrections": [
+      "TB17:初次审核误判一致；原页有nga，本轮补回。"
+    ]
+  },
+  "status_note": "历史审核建议；TB17的原页漏转后来由主整理复看发现，以source_corrections.json和all_examples_with_gloss.json为准。"
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MY-PRPM-03",
+    "date": "2026-11-18",
+    "old": "Zalina sayang kepada suaminya",
+    "source_excerpt": "~ benar Zalina kpd suaminya",
+    "corrected": "sayang benar Zalina kepada suaminya",
+    "reason": "The initial version omitted benar and changed the source's predicate-first order. Restore the headword and expand kpd without reordering.",
+    "source": "source_pages/prpm_sayang.html"
+  },
+  {
+    "id": "MY-PRPM-06",
+    "date": "2026-11-18",
+    "old": "semua manusia mengingini kesenangan hidup",
+    "source_excerpt": "semua manusia ~ kesenangan hidup",
+    "corrected": [
+      "semua manusia mengingini kesenangan hidup",
+      "semua manusia menginginkan kesenangan hidup"
+    ],
+    "reason": "The Dewan derived-form heading lists mengingini and menginginkan together. Preserve both headword restoration possibilities instead of presenting a uniquely specified word form or a tested free alternation.",
+    "source": "source_pages/prpm_ingin.html"
+  },
+  {
+    "id": "MY-PRPM-07",
+    "date": "2026-11-18",
+    "old": "Kamus Pelajar Edisi Kedua",
+    "corrected": "Kamus Dewan Edisi Keempat",
+    "reason": "The quoted ingin bertemu example is in the Dewan entry, not the Pelajar entry.",
+    "source": "source_pages/prpm_ingin.html"
+  },
+  {
+    "id": "MY-PRPM-01",
+    "date": "2026-11-18",
+    "old_gloss": "eat.TR",
+    "corrected_gloss": "eat",
+    "reason": "Use a lexical gloss for memakan; the initial blanket TR gloss should not preempt the grammatical analysis of meN-.",
+    "source": "source_pages/prpm_suka.html"
+  },
+  {
+    "scope": "All initial records",
+    "date": "2026-11-18",
+    "reason": "Add verbatim dictionary excerpts, named senses, explicit tilde restoration and abbreviation expansion, aligned segmentation, separate content/realization fields, and local source snapshots. These enrich the record structure without upgrading dictionary evidence to corpus evidence.",
+    "prior_data": "history/examples_before_review_20261118.json"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "source": "Bartee拉萨",
+    "lexeme": "dgos（WANT）",
+    "entity": "E-Ø／la；Y-NP-Ø（TB01、03–06）",
+    "event_np": "? 尚无可靠例",
+    "event_vp": "E-Ø；V dgos（TB25）",
+    "limit": "TB02、07疑问内容未定；TB13–15为NEED/SHOULD背景"
+  },
+  {
+    "source": "Bartee拉萨",
+    "lexeme": "dga’ po（LIKE）",
+    "entity": "E-Ø；Y-NP-la（TB08–11、22）",
+    "event_np": "E-Ø；[V-yag]-la（TB20–21）",
+    "event_vp": "—",
+    "limit": "两类内容的E-Ø/Y-la相同；不证明所有助动词、时体及否定形式相同"
+  },
+  {
+    "source": "Bartee拉萨",
+    "lexeme": "dga’ po byed",
+    "entity": "E-gis；Y-NP-r（TB12）",
+    "event_np": "?",
+    "event_vp": "—",
+    "limit": "行为表达边界，不能当静态dga’ po的自由格交替"
+  },
+  {
+    "source": "Tournadre标准口语",
+    "lexeme": "dgos（WANT）",
+    "entity": "E-r；Y-NP-Ø（TB23）",
+    "event_np": "?",
+    "event_vp": "未补到同源WANT事件例",
+    "limit": "作者主谓词框架DAT/ABS；无助动词WANT与有助动词NEED有倾向差异"
+  },
+  {
+    "source": "Tournadre标准口语",
+    "lexeme": "’dod（WANT）",
+    "entity": "? 来源将其列为情态辅助",
+    "event_np": "?",
+    "event_vp": "E-Ø；V ’dod yod（TB19）",
+    "limit": "Kailash-r是嵌入“去”的方向标记"
+  },
+  {
+    "source": "Tournadre标准口语",
+    "lexeme": "dga’ po byung（HAPPY）",
+    "entity": "?",
+    "event_np": "E-Ø；[V-pa de]-r（TB17）",
+    "event_vp": "—",
+    "limit": "TB16显现E-Ø但无Y；TB17同样显现E-Ø，因果/题元地位仍待核"
+  },
+  {
+    "source": "Tournadre标准口语",
+    "lexeme": "sems pa shor（爱上）",
+    "entity": "E省略；Y-NP-r（TB18）",
+    "event_np": "?",
+    "event_vp": "—",
+    "limit": "变化义及推断结构，与静态LOVE分别保存"
+  },
+  {
+    "source": "Tournadre标准口语",
+    "lexeme": "dga’（人际LOVE语境）",
+    "entity": "关系化人物中心语（TB24）；Y格不可恢复",
+    "event_np": "?",
+    "event_vp": "—",
+    "limit": "仅关系结构背景，不作为已补齐的外层NP格框架"
+  },
+  {
+    "source": "Tournadre词表",
+    "lexeme": "’dod pa khengs（满意）",
+    "entity": "?",
+    "event_np": "?",
+    "event_vp": "?",
+    "limit": "仅词表，未获完整句，不能从英文satisfied造例"
+  },
+  {
+    "source": "Tournadre词表",
+    "lexeme": "skyid po；’dod chags lang",
+    "entity": "?",
+    "event_np": "?",
+    "event_vp": "?",
+    "limit": "分别为pleasant/happy、feel desire；仅词表，无E/Y句例"
+  }
+]

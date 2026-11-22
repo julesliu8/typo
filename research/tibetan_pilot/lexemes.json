@@ -1,0 +1,97 @@
+[
+  {
+    "lexeme": "dgos",
+    "script": "དགོས་",
+    "families": [
+      "WANT",
+      "NEED/SHOULD"
+    ],
+    "source": "bartee2000 pp81,131",
+    "notes": "带名词欲求与辅助情态分开，E有la／零分布待核",
+    "final_semantic_node": null
+  },
+  {
+    "lexeme": "dga' po",
+    "script": "དགའ་པོ་",
+    "families": [
+      "LIKE",
+      "HAPPY lexical gloss"
+    ],
+    "source": "bartee2000 p83 vocabulary25, p87 examples",
+    "notes": "本轮句例支持喜欢；词表写happy不等于已取得独立喜悦句",
+    "final_semantic_node": null
+  },
+  {
+    "lexeme": "dga' po byed",
+    "script": "དགའ་པོ་བྱེད་",
+    "families": [
+      "LIKE_BEHAVIOUR_BOUNDARY"
+    ],
+    "source": "bartee2000 p144 I.B.4",
+    "notes": "E-ERG／Y-r；行为与状态关系待核，分构式记录",
+    "final_semantic_node": null
+  },
+  {
+    "lexeme": "dga' po byung",
+    "script": "དགའ་པོ་བྱུང་",
+    "families": [
+      "HAPPY"
+    ],
+    "source": "tournadre2003 pp93,282/PDF92,269",
+    "notes": "已有独立高兴句与事件名物化刺激候选；E有省略者",
+    "final_semantic_node": null
+  },
+  {
+    "lexeme": "sems pa shor",
+    "script": "སེམས་པ་ཤོར་",
+    "families": [
+      "FALL_IN_LOVE"
+    ],
+    "source": "tournadre2003 pp321–323/PDF305–307",
+    "notes": "实际句TB18；词表分析inv.,AD；变化义不直接归并静态LOVE",
+    "final_semantic_node": null
+  },
+  {
+    "lexeme": "'dod",
+    "script": "འདོད་",
+    "families": [
+      "WANT"
+    ],
+    "source": "tournadre2003 p292/PDF279",
+    "notes": "来源明确仅作情态辅助动词；已存VP背景TB19",
+    "final_semantic_node": null
+  },
+  {
+    "lexeme": "'dod pa khengs",
+    "script": "འདོད་པ་ཁེངས་",
+    "families": [
+      "SATISFACTION_LEXICAL_ONLY"
+    ],
+    "source": "tournadre2003 p540/PDF522，藏英词表",
+    "source_gloss": "(v.inv.) to be satisfied",
+    "notes": "仅词表，尚无完整句／E或Y框架；不造句。英藏p516/PDF498另列口语／书面形式，暂不据该条目合并其变体。",
+    "final_semantic_node": null
+  },
+  {
+    "lexeme": "skyid po",
+    "script": "སྐྱིད་པོ་",
+    "families": [
+      "HAPPY_LEXICAL_ONLY"
+    ],
+    "source": "tournadre2003 p139/PDF135",
+    "source_gloss": "(adj.) pleasant, happy",
+    "notes": "仅词项；舒适／愉快与心理喜悦的具体用法未验收",
+    "final_semantic_node": null
+  },
+  {
+    "lexeme": "'dod chags lang",
+    "script": "འདོད་ཆགས་ལང་",
+    "families": [
+      "DESIRE_LEXICAL_ONLY"
+    ],
+    "source": "tournadre2003 p323/PDF307",
+    "source_gloss": "(v.) [inv., AD] to feel desire",
+    "notes": "只有词表框架标注，不当完整欲求句；情欲／一般想要待分",
+    "final_semantic_node": null
+  }
+]

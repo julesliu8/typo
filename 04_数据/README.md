@@ -4,6 +4,8 @@
 
 |数据|位置|用途／限制|
 |---|---|---|
+|藏语第二轮逐词语料|[合并25条](../research/tibetan_pilot/round2/all_examples_with_gloss.json)、[新增6条](../research/tibetan_pilot/round2/examples.json)、[逐例CSV](../research/tibetan_pilot/round2/藏语逐例语料表.csv)|本机已存原PDF／页图；TB17据图补回nga，首轮原文件保留；所有最终节点及准入仍为null|
+|藏语实体事件与形式分组|[对照表CSV](../research/tibetan_pilot/round2/实体事件对照表.csv)、[NP候选18条](../research/tibetan_pilot/round2/current_np_form_candidates.json)、[背景7条](../research/tibetan_pilot/round2/background_examples.json)、[Excel](../outputs/01a1de2d-43be-7951-ba62-602845f1c9cf/藏语心理谓词_实体事件对照与逐例gloss.xlsx)|LIKE事件NP补齐；VP单列，来源变体分开；NP候选不等于已语义验收|
 |阿姆哈拉语当前比较范围|[current_comparison_examples.json](../research/amharic_pilot/current_comparison_examples.json)|第一轮27条证据中19条NP形式（8实体、11事件）；HAPPY_ENTITY等仍未知，最终语义节点为空|
 |阿姆哈拉语全部与范围外记录|[examples.json](../research/amharic_pilot/examples.json)、[background_and_excluded_examples.json](../research/amharic_pilot/background_and_excluded_examples.json)|全部27条；8条代词索引、派生词、感受内容、非名物化分句及NEED等背景／范围外材料|
 |阿姆哈拉语形式与来源|[frame_groups.json](../research/amharic_pilot/frame_groups.json)、[sources.json](../research/amharic_pilot/sources.json)、[coverage.json](../research/amharic_pilot/coverage.json)|Y表面标记分组；多数E NP省略，不能当完整E/Y共享构式；Mouton部分正文已用、目标外部Y框架待补|

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "dbp_prpm",
+    "name": "Pusat Rujukan Persuratan Melayu (PRPM), Dewan Bahasa dan Pustaka",
+    "kind": "Official dictionary and language-reference portal; not a balanced corpus export in this check",
+    "variety": "Malaysian Standard Malay entries, with separate regional glossaries and other reference collections",
+    "access": "Dictionary entries are accessible. On 2026-11-19 the Artikel Akhbar category (d=274052) was verified to return newspaper headline metadata. The index does not include article body text; count its records as headline fragments only.",
+    "license": "DBP copyright notice appears on the site; no open license for bulk reuse was identified. Use short attributed examples only.",
+    "url": "https://prpm.dbp.gov.my/",
+    "sample_searches": [
+      "https://prpm.dbp.gov.my/Cari1?keyword=suka",
+      "https://prpm.dbp.gov.my/Cari1?keyword=sayang",
+      "https://prpm.dbp.gov.my/Cari1?keyword=cinta",
+      "https://prpm.dbp.gov.my/Cari1?keyword=mahu",
+      "https://prpm.dbp.gov.my/Cari1?keyword=hendak",
+      "https://prpm.dbp.gov.my/Cari1?keyword=ingin",
+      "https://prpm.dbp.gov.my/Cari1?keyword=gembira",
+      "https://prpm.dbp.gov.my/Cari1?keyword=senang"
+    ],
+    "use": "Candidate senses and dictionary construction examples; not frequency or conversational evidence"
+  },
+  {
+    "id": "dbp_korpus_portal",
+    "name": "Korpus DBP public concordance",
+    "kind": "Searchable published written Malay corpus portal",
+    "variety": "Malay; corpus composition and register not verified",
+    "access": "2026-11-19: Search2.aspx works with cookies. Submit one search token; results include author, title, category, year; full-sentence popup uses Popups/KataView2.aspx?loc=docid-hitnum-F. Query order varies and 100 displayed hits are not a total-frequency count. Some fresh sessions redirect repeatedly; starting at Search2.aspx without the cookie-detection query flag worked.",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Search2.aspx",
+    "status": "Verified accessible for individual concordance queries; five attributed sentence excerpts in MY20–24.",
+    "use": "Written evidence for local construction analysis; not spontaneous conversation or balanced frequency evidence. No stable export/persistent concordance link identified.",
+    "last_verified": "2026-11-19"
+  },
+  {
+    "id": "chung_2022_emotion_terms",
+    "name": "Siaw-Fong Chung 2022, Emotion terms in Malay: Patterns in meN-, meN-i, meN-kan, and -kan-only forms",
+    "kind": "Corpus-based lexical study",
+    "variety": "Malaysian Malay",
+    "collection": {
+      "lexemes": 25,
+      "method": "Corpus data are used to investigate the derivational forms meN-, meN-i, meN-kan, and -kan-only; the abstract summarizes four morphological argument patterns involving affectees, experiencers, stimuli, and events."
+    },
+    "citation": "Chung, Siaw-Fong. 2022. Emotion terms in Malay. Language and Linguistics 23(2): 147-190.",
+    "doi": "https://doi.org/10.1075/lali.00102.chu",
+    "license": "CC BY-NC 4.0 per Crossref metadata",
+    "access": "Abstract and metadata are accessible; publisher full-text endpoint returned 403 in this pass. The 25-item list and example sentences are not yet checked.",
+    "use": "High-priority source for Malay emotion lexemes and derivational argument structure; its morphological frame types must be mapped to the project's ENTITY/EVENT criteria from the full text."
+  },
+  {
+    "id": "chong_2012_malay_conversation",
+    "name": "Chong, Xiao, Tan, Chng & Li 2012, Collection and annotation of Malay conversational speech corpus",
+    "kind": "Reported spontaneous conversational speech collection",
+    "variety": "Malay; exact standard/region variety not verified",
+    "collection": {
+      "planned_hours": 50,
+      "reported_recorded_and_transcribed_hours_at_publication": 20,
+      "method": "Near-field and telephone conversational recordings; described as spontaneous speech with speaker-separated tracks and disfluency annotation"
+    },
+    "citation": "Chong, Tze Yuang, Xiong Xiao, Tien-Ping Tan, Eng Siong Chng & Haizhou Li. 2012. Collection and annotation of Malay conversational speech corpus. 2012 International Conference on Speech Database and Assessments, pp. 30-35.",
+    "doi": "https://doi.org/10.1109/icsda.2012.6422473",
+    "repository_record": "https://hdl.handle.net/10220/12670",
+    "access": "Publication and repository record verified; no downloadable corpus or full transcript was found. Treat as a reported corpus, not locally searchable data.",
+    "use": "Best conversational lead; pursue author/repository access and verify the variety before use."
+  },
+  {
+    "id": "mass_2009",
+    "name": "MASS: A Malay language LVCSR corpus resource",
+    "kind": "Read speech corpus",
+    "variety": "Broadcast/news Malay; exact standardization details not verified",
+    "collection": {
+      "speakers": 90,
+      "reported_audio_hours": 70,
+      "reported_transcribed_hours": 10,
+      "method": "Malay television news read aloud"
+    },
+    "citation": "Tan, Tien-Ping, Xiong Xiao, Enya Kong Tang, Eng Siong Chng & Haizhou Li. 2009. MASS: A Malay language LVCSR corpus resource. 2009 Oriental COCOSDA International Conference on Speech Database and Assessments, pp. 25-30.",
+    "doi": "https://doi.org/10.1109/icsda.2009.5278382",
+    "access": "Publication reports corpus statistics; an openly downloadable aligned transcript was not verified.",
+    "use": "Potential separate read-news register, not spontaneous conversation."
+  },
+  {
+    "id": "sarawak_malay_conversation",
+    "name": "Improving Speaker Diarization for Low-Resourced Sarawak Malay Language Conversational Speech Corpus",
+    "kind": "Regional conversational speech corpus lead",
+    "variety": "Sarawak Malay (regional variety; not merged with Standard Malay)",
+    "collection": {
+      "unlabeled_training_hours": 13,
+      "manually_labeled_test_hours": "1 hour 26 minutes",
+      "source": "Kalaka: Language Map Malaysia"
+    },
+    "citation": "Rahim, Mohd Zulhafiz, Sarah Samson Juan & Fitri Suraya Mohamad. 2023. Improving Speaker Diarization for Low-Resourced Sarawak Malay Language Conversational Speech Corpus. 2023 International Conference on Asian Language Processing, pp. 228-233.",
+    "doi": "https://doi.org/10.1109/IALP61005.2023.10337314",
+    "paper_record": "https://ir.unimas.my/id/eprint/43786/3/Improving%20Speaker%20Diarization.pdf",
+    "access": "The paper reports these data, but the corpus transcript, reuse permission, and standalone access route have not been verified.",
+    "use": "Potential separate Sarawak Malay pilot only, after source access and permission are checked."
+  },
+  {
+    "id": "malay_concordance_project",
+    "name": "Malay Concordance Project, Australian National University",
+    "kind": "Searchable historical text corpus",
+    "variety": "Premodern/Classical Malay texts",
+    "collection": {
+      "reported_words": "over 5.8 million"
+    },
+    "url": "https://mcp.anu.edu.au/",
+    "access": "Searchable online; text selection and citation conditions should be checked for each use.",
+    "use": "Useful for historical lexeme attestations, not modern conversational argument marking."
+  },
+  {
+    "id": "goddard_2001_hati",
+    "name": "Cliff Goddard 2001, Hati: A key word in the Malay vocabulary of emotion",
+    "kind": "Malay emotion semantics chapter in a Mouton volume",
+    "variety": "Malay (specific national/standard variety requires confirmation in the full chapter)",
+    "citation": "Goddard, Cliff. 2001. Hati: A key word in the Malay vocabulary of emotion. In Emotions in Crosslinguistic Perspective, pp. 167-196.",
+    "doi": "https://doi.org/10.1515/9783110880168.167",
+    "access": "Bibliographic metadata verified; OpenAlex classifies it as closed and no full text was found. A book preview available locally does not include this chapter.",
+    "use": "Important semantic/ethnolexical background, not an accessible grammar or eight-node dataset in this pass."
+  },
+  {
+    "id": "dbp_gerbang_kata",
+    "name": "Gerbang Kata (eKamus), Dewan Bahasa dan Pustaka",
+    "kind": "Official community vocabulary portal",
+    "url": "https://ekamus.dbp.gov.my/",
+    "variety": "Malay and regional/Sabah-Sarawak and Indigenous language contributions",
+    "access": "Vocabulary portal; not a documented balanced text corpus.",
+    "license": "DBP copyright notice; terms for reuse should be checked before reproducing content.",
+    "use": "Possible vocabulary cross-check, with regional labels retained."
+  }
+]

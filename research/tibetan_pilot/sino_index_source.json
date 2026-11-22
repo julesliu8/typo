@@ -1,0 +1,18 @@
+{
+  "name": "sino_index",
+  "requested_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Sino-Tibetan/",
+  "final_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Sino-Tibetan/",
+  "accessed_utc": "2026-11-17T15:29:32.601364+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 16963,
+  "sha256": "3a6b636daef99fb8b4924bc82d705115d3722c220b05595bbf9403f0dac0c2d4",
+  "file": "sino_index.html",
+  "attempts": [
+    {
+      "proxy": null,
+      "status": 200,
+      "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Sino-Tibetan/"
+    }
+  ]
+}

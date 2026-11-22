@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-18",
+  "records": 25,
+  "new_records": 6,
+  "np_form_candidates": 18,
+  "background": 7,
+  "by_source": {
+    "bartee2000": 19,
+    "tournadre2003": 6
+  },
+  "content_types": {
+    "ENTITY": 14,
+    "INTERROGATIVE_UNRESOLVED": 2,
+    "EVENT": 8,
+    "UNEXPRESSED": 1
+  },
+  "unique_ids": true,
+  "token_and_hyphen_alignment": true,
+  "all_page_images_present": true,
+  "original_19_files_preserved": true,
+  "source_field_corrections": [
+    "TB17:补回原页显现的nga；E改为ZERO"
+  ],
+  "all_final_nodes_and_eligibility_null": true,
+  "pdf_hashes": [
+    {
+      "file": "bartee_lhasa.pdf",
+      "bytes": 6906524,
+      "sha256": "81d5078006cd4c087e289e60a765eb2ff2813f1947b865a2588b0f9994082080"
+    },
+    {
+      "file": "tournadre2003.pdf",
+      "bytes": 57941097,
+      "sha256": "3f417d7ca48cda5796905d10c63cf94d7b9ce4060e253985252f02902dbfdcbe"
+    }
+  ]
+}

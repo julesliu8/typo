@@ -1,0 +1,18 @@
+{
+  "name": "zeisler_openalex",
+  "requested_url": "https://api.openalex.org/works/https://doi.org/10.1515/9783110908183",
+  "final_url": "https://api.openalex.org/works/https://doi.org/10.1515/9783110908183",
+  "accessed_utc": "2026-11-17T15:27:49.689586+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 11196,
+  "sha256": "eeb757435a33cdd91839a621c97021a0b6668228483312afe40cbcc88c7509d9",
+  "file": "zeisler_openalex.json",
+  "attempts": [
+    {
+      "proxy": null,
+      "status": 200,
+      "url": "https://api.openalex.org/works/https://doi.org/10.1515/9783110908183"
+    }
+  ]
+}

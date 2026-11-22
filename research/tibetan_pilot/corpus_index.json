@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-18",
+  "corpus_label": "藏语分来源工作集（拉萨教材／标准口语补充）",
+  "example_source": "examples.json",
+  "lexeme_source": "lexemes.json",
+  "status": "阅读分类，不是新的逐例准入或最终语义判定；以原例号关联，不复制原句",
+  "subcorpora": [
+    {
+      "source_id": "bartee2000",
+      "label": "Bartee拉萨教材子库",
+      "variety": "Lhasa Tibetan",
+      "example_ids": [
+        "TB01",
+        "TB02",
+        "TB03",
+        "TB04",
+        "TB05",
+        "TB06",
+        "TB07",
+        "TB08",
+        "TB09",
+        "TB10",
+        "TB11",
+        "TB12",
+        "TB13",
+        "TB14",
+        "TB15"
+      ],
+      "np_candidate_ids": [
+        "TB01",
+        "TB02",
+        "TB03",
+        "TB04",
+        "TB05",
+        "TB06",
+        "TB07",
+        "TB08",
+        "TB09",
+        "TB10",
+        "TB11",
+        "TB12"
+      ],
+      "background_ids": [
+        "TB13",
+        "TB14",
+        "TB15"
+      ]
+    },
+    {
+      "source_id": "tournadre2003",
+      "label": "Tournadre标准口语补充子库",
+      "variety": "Standard Spoken Tibetan (Lhasa-based Central Tibetan)",
+      "example_ids": [
+        "TB16",
+        "TB17",
+        "TB18",
+        "TB19"
+      ],
+      "np_candidate_ids": [
+        "TB17",
+        "TB18"
+      ],
+      "background_ids": [
+        "TB16",
+        "TB19"
+      ]
+    }
+  ],
+  "reading_groups": [
+    {
+      "id": "entity_np",
+      "label": "普通实体NP记录（形式候选）",
+      "example_ids": [
+        "TB01",
+        "TB03",
+        "TB04",
+        "TB05",
+        "TB06",
+        "TB08",
+        "TB09",
+        "TB10",
+        "TB11"
+      ]
+    },
+    {
+      "id": "interrogative_np",
+      "label": "疑问NP，内容未定",
+      "example_ids": [
+        "TB02",
+        "TB07"
+      ]
+    },
+    {
+      "id": "special_np",
+      "label": "义项或体验者实现需另核的NP记录",
+      "example_ids": [
+        "TB12",
+        "TB17",
+        "TB18"
+      ]
+    },
+    {
+      "id": "background",
+      "label": "VP或未显现Y的背景",
+      "example_ids": [
+        "TB13",
+        "TB14",
+        "TB15",
+        "TB16",
+        "TB19"
+      ]
+    }
+  ],
+  "lexemes_with_examples": [
+    {
+      "lexeme": "dgos",
+      "example_ids": [
+        "TB01",
+        "TB02",
+        "TB03",
+        "TB04",
+        "TB05",
+        "TB06",
+        "TB07",
+        "TB13",
+        "TB14",
+        "TB15"
+      ]
+    },
+    {
+      "lexeme": "dga' po",
+      "example_ids": [
+        "TB08",
+        "TB09",
+        "TB10",
+        "TB11"
+      ]
+    },
+    {
+      "lexeme": "dga' po byed",
+      "example_ids": [
+        "TB12"
+      ]
+    },
+    {
+      "lexeme": "dga' po byung",
+      "example_ids": [
+        "TB16",
+        "TB17"
+      ]
+    },
+    {
+      "lexeme": "sems pa shor",
+      "example_ids": [
+        "TB18"
+      ]
+    },
+    {
+      "lexeme": "'dod",
+      "example_ids": [
+        "TB19"
+      ]
+    }
+  ],
+  "lexical_only_entries": [
+    {
+      "lexeme": "'dod pa khengs",
+      "example_ids": []
+    },
+    {
+      "lexeme": "skyid po",
+      "example_ids": []
+    },
+    {
+      "lexeme": "'dod chags lang",
+      "example_ids": []
+    }
+  ],
+  "review_notes": {
+    "TB02": "疑问代词的实体／事件内容未定",
+    "TB07": "疑问代词的实体／事件内容未定",
+    "TB12": "行为表达与内在喜欢的关系待核；不当作静态句的自由格交替",
+    "TB13": "NEED／SHOULD情态VP，保留为背景",
+    "TB14": "NEED／SHOULD情态VP，内部宾语不当外层Y",
+    "TB15": "NEED／SHOULD情态VP，内部宾语不当外层Y",
+    "TB16": "喜悦用法有句例，但未显现刺激Y",
+    "TB17": "事件名物化NP；E省略；因果／题元地位待核",
+    "TB18": "E省略；爱上变化义、推断式与静态LOVE的关系待核",
+    "TB19": "欲求情态VP；嵌入地点-r不当WANT的外层Y格"
+  }
+}

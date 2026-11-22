@@ -1,0 +1,2518 @@
+[
+  {
+    "id": "MY-PRPM-01",
+    "display_id": "MY01",
+    "source_id": "dbp_prpm",
+    "entry": "suka",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "词目义4：gemar akan",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=suka",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "orang di sini tidak ~ memakan daging",
+    "malay": "orang di sini tidak suka memakan daging",
+    "segmented": "orang di sini tidak suka memakan daging",
+    "gloss": "person LOC here NEG like eat meat",
+    "tokens": [
+      {
+        "form": "orang",
+        "gloss": "person"
+      },
+      {
+        "form": "di",
+        "gloss": "LOC"
+      },
+      {
+        "form": "sini",
+        "gloss": "here"
+      },
+      {
+        "form": "tidak",
+        "gloss": "NEG"
+      },
+      {
+        "form": "suka",
+        "gloss": "like"
+      },
+      {
+        "form": "memakan",
+        "gloss": "eat"
+      },
+      {
+        "form": "daging",
+        "gloss": "meat"
+      }
+    ],
+    "translation_zh_project": "这里的人不喜欢吃肉。",
+    "experiencer": "orang di sini；显现，无显性标记",
+    "target": "memakan daging；动词补语；daging 是吃的对象",
+    "content_type": "EVENT",
+    "realization": "VP",
+    "flagging": "E-Ø；Y-VP",
+    "semantic_assessment": "LIKE–事件；语义可判，形式不在当前 NP 比较内。",
+    "analysis_note": "memakan 是动词形式，不能因为译成‘吃肉这件事’就把原句改记事件 NP。该例保留作形式边界；meN- 不在本稿一概标作 TR。",
+    "restoration_note": "将原例的 ~ 恢复为本条词目；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_suka.html",
+    "source_local_text": "source_text/prpm_suka.txt"
+  },
+  {
+    "id": "MY-PRPM-02",
+    "display_id": "MY02",
+    "source_id": "dbp_prpm",
+    "entry": "suka",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "词目义7：menaruh kasih / cinta / sayang",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=suka",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "dia tidak ~ pd budak-budak",
+    "malay": "dia tidak suka pada budak-budak",
+    "segmented": "dia tidak suka pada budak-budak",
+    "gloss": "3SG NEG like PADA child-REDUP",
+    "tokens": [
+      {
+        "form": "dia",
+        "gloss": "3SG"
+      },
+      {
+        "form": "tidak",
+        "gloss": "NEG"
+      },
+      {
+        "form": "suka",
+        "gloss": "like"
+      },
+      {
+        "form": "pada",
+        "gloss": "PADA"
+      },
+      {
+        "form": "budak-budak",
+        "gloss": "child-REDUP"
+      }
+    ],
+    "translation_zh_project": "他／她不喜欢孩子。",
+    "experiencer": "dia；显现，无显性标记",
+    "target": "budak-budak；人物实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-PADA",
+    "semantic_assessment": "人物情感可确认；LIKE／LOVE 覆盖重叠，具体节点暂定 B。",
+    "analysis_note": "本例的词典义项明说亲爱／关心。它可与普通偏好重叠，不由词典分义推出两个概念互斥，也不机械给 LIKE、LOVE 各填一个独立正例。",
+    "restoration_note": "~ 恢复为 suka；pd 展开为 pada；词序不改。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_suka.html",
+    "source_local_text": "source_text/prpm_suka.txt"
+  },
+  {
+    "id": "MY-PRPM-03",
+    "display_id": "MY03",
+    "source_id": "dbp_prpm",
+    "entry": "sayang",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "词目义1：mengasihi, mencintai",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=sayang",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "~ benar Zalina kpd suaminya",
+    "malay": "sayang benar Zalina kepada suaminya",
+    "segmented": "sayang benar Zalina kepada suami-nya",
+    "gloss": "love very Zalina KEPADA husband-3SG.POSS",
+    "tokens": [
+      {
+        "form": "sayang",
+        "gloss": "love"
+      },
+      {
+        "form": "benar",
+        "gloss": "very"
+      },
+      {
+        "form": "Zalina",
+        "gloss": "Zalina"
+      },
+      {
+        "form": "kepada",
+        "gloss": "KEPADA"
+      },
+      {
+        "form": "suami-nya",
+        "gloss": "husband-3SG.POSS"
+      }
+    ],
+    "translation_zh_project": "Zalina 很爱她的丈夫。",
+    "experiencer": "Zalina；显现，无显性标记，位于谓词之后",
+    "target": "suaminya；人物实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-KEPADA",
+    "semantic_assessment": "LOVE–实体，A；人物亲爱，具体情境由辞典给定。",
+    "analysis_note": "保留来源的谓词前置及程度词 benar。旧稿曾删去 benar 并将 Zalina 移到句首，已更正；中文正常语序不等于调整马来语证据。",
+    "restoration_note": "~ 恢复为 sayang；kpd 展开为 kepada；保留 sayang benar Zalina 的原词序。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_sayang.html",
+    "source_local_text": "source_text/prpm_sayang.txt"
+  },
+  {
+    "id": "MY-PRPM-04",
+    "display_id": "MY04",
+    "source_id": "dbp_prpm",
+    "entry": "cinta",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "词目义2：两人间的恋爱情感",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=cinta",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "barangkali kau masih ~ pd tunanganmu",
+    "malay": "barangkali kau masih cinta pada tunanganmu",
+    "segmented": "barangkali kau masih cinta pada tunangan-mu",
+    "gloss": "perhaps 2SG still love PADA fiance-2SG.POSS",
+    "tokens": [
+      {
+        "form": "barangkali",
+        "gloss": "perhaps"
+      },
+      {
+        "form": "kau",
+        "gloss": "2SG"
+      },
+      {
+        "form": "masih",
+        "gloss": "still"
+      },
+      {
+        "form": "cinta",
+        "gloss": "love"
+      },
+      {
+        "form": "pada",
+        "gloss": "PADA"
+      },
+      {
+        "form": "tunangan-mu",
+        "gloss": "fiance-2SG.POSS"
+      }
+    ],
+    "translation_zh_project": "也许你仍然爱着你的未婚夫／妻。",
+    "experiencer": "kau；显现，无显性标记",
+    "target": "tunanganmu；人物实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-PADA",
+    "semantic_assessment": "LOVE–实体，A。",
+    "analysis_note": "此处支持恋爱义 cinta 的人物对象。cinta 词条另有渴望、古语忧愁等义，不能据一个人物例把所有同形用法归入 LOVE。",
+    "restoration_note": "~ 恢复为 cinta；pd 展开为 pada；-mu 为第二人称领有者。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_cinta.html",
+    "source_local_text": "source_text/prpm_cinta.txt"
+  },
+  {
+    "id": "MY-PRPM-05",
+    "display_id": "MY05",
+    "source_id": "dbp_prpm",
+    "entry": "ingin",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "词目基本义，未编号",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=ingin",
+    "source_type": "dictionary illustration fragment",
+    "access_date": "2026-11-18",
+    "source_excerpt": "~ akan sate",
+    "malay": "ingin akan sate",
+    "segmented": "ingin akan sate",
+    "gloss": "want AKAN satay",
+    "tokens": [
+      {
+        "form": "ingin",
+        "gloss": "want"
+      },
+      {
+        "form": "akan",
+        "gloss": "AKAN"
+      },
+      {
+        "form": "sate",
+        "gloss": "satay"
+      }
+    ],
+    "translation_zh_project": "想要沙爹。",
+    "experiencer": "未表达；不是显现的零标记 E",
+    "target": "sate；食品实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E 未表达；Y-AKAN",
+    "semantic_assessment": "WANT–实体片段，A；完整 E/Y 框架不足。",
+    "analysis_note": "原文只是短语，不补造主语。沙爹按普通食品实体编码，不凭‘想吃’的中文习惯将其改成吃的事件。",
+    "restoration_note": "~ 恢复为 ingin；保留来源片段，没有添加体验者或动词 makan。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_ingin.html",
+    "source_local_text": "source_text/prpm_ingin.txt"
+  },
+  {
+    "id": "MY-PRPM-06",
+    "display_id": "MY06",
+    "source_id": "dbp_prpm",
+    "entry": "ingin",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "派生条 mengingini, menginginkan，义1",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=ingin",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "semua manusia ~ kesenangan hidup",
+    "malay": "semua manusia mengingini/menginginkan kesenangan hidup",
+    "segmented": "semua manusia mengingini/menginginkan kesenangan hidup",
+    "gloss": "all person desire comfort life",
+    "tokens": [
+      {
+        "form": "semua",
+        "gloss": "all"
+      },
+      {
+        "form": "manusia",
+        "gloss": "person"
+      },
+      {
+        "form": "mengingini/menginginkan",
+        "gloss": "desire"
+      },
+      {
+        "form": "kesenangan",
+        "gloss": "comfort"
+      },
+      {
+        "form": "hidup",
+        "gloss": "life"
+      }
+    ],
+    "translation_zh_project": "所有人都渴望生活安适。",
+    "experiencer": "semua manusia；显现，无显性标记",
+    "target": "kesenangan hidup；安适的生活状态，抽象名词短语",
+    "content_type": "STATE_CANDIDATE",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "WANT–状态候选，B；不是普通具体实体，也不是已验明的生产性事件名物化。",
+    "analysis_note": "Dewan 同列 mengingini、menginginkan 两个派生词，共用一个 ~ 引例。斜线表示本稿保留两种词目恢复选项，不是来源调查出的两句同义最小对照，也不证明两词形自由互换。旧稿仅恢复 mengingini，现保留来源的不确定性。",
+    "restoration_note": "~ 所属派生条同时列 mengingini、menginginkan，故列两种恢复选项；不能只选其一当唯一原句。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_ingin.html",
+    "source_local_text": "source_text/prpm_ingin.txt",
+    "restored_options": [
+      "semua manusia mengingini kesenangan hidup",
+      "semua manusia menginginkan kesenangan hidup"
+    ]
+  },
+  {
+    "id": "MY-PRPM-07",
+    "display_id": "MY07",
+    "source_id": "dbp_prpm",
+    "entry": "ingin",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "词目基本义，未编号",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=ingin",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "saya ~ bertemu dengannya apabila ia datang nanti",
+    "malay": "saya ingin bertemu dengannya apabila ia datang nanti",
+    "segmented": "saya ingin bertemu dengan-nya apabila ia datang nanti",
+    "gloss": "1SG want meet DENGAN-3SG when 3SG come later",
+    "tokens": [
+      {
+        "form": "saya",
+        "gloss": "1SG"
+      },
+      {
+        "form": "ingin",
+        "gloss": "want"
+      },
+      {
+        "form": "bertemu",
+        "gloss": "meet"
+      },
+      {
+        "form": "dengan-nya",
+        "gloss": "DENGAN-3SG"
+      },
+      {
+        "form": "apabila",
+        "gloss": "when"
+      },
+      {
+        "form": "ia",
+        "gloss": "3SG"
+      },
+      {
+        "form": "datang",
+        "gloss": "come"
+      },
+      {
+        "form": "nanti",
+        "gloss": "later"
+      }
+    ],
+    "translation_zh_project": "我想在他／她之后到来时与他／她见面。",
+    "experiencer": "saya；显现，无显性标记",
+    "target": "bertemu dengannya；动词补语",
+    "content_type": "EVENT",
+    "realization": "VP",
+    "flagging": "E-Ø；Y-VP",
+    "semantic_assessment": "WANT–事件；语义可判，形式不在当前 NP 比较内。",
+    "analysis_note": "dengan-nya 属于内层 bertemu ‘见面’的参与者关系，不是外层 ingin 的 Y 标记。来源为 Dewan 第四版，旧稿误标 Pelajar 第二版，现已更正。",
+    "restoration_note": "将原例的 ~ 恢复为本条词目；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_ingin.html",
+    "source_local_text": "source_text/prpm_ingin.txt"
+  },
+  {
+    "id": "MY-PRPM-08",
+    "display_id": "MY08",
+    "source_id": "dbp_prpm",
+    "entry": "gembira",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "词目基本义，未编号",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=gembira",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Dia sungguh ~ kerana anaknya akan pulang tidak lama lagi.",
+    "malay": "Dia sungguh gembira kerana anaknya akan pulang tidak lama lagi.",
+    "segmented": "Dia sungguh gembira kerana anak-nya akan pulang tidak lama lagi",
+    "gloss": "3SG very happy because child-3SG.POSS PROSP return not long still",
+    "tokens": [
+      {
+        "form": "Dia",
+        "gloss": "3SG"
+      },
+      {
+        "form": "sungguh",
+        "gloss": "very"
+      },
+      {
+        "form": "gembira",
+        "gloss": "happy"
+      },
+      {
+        "form": "kerana",
+        "gloss": "because"
+      },
+      {
+        "form": "anak-nya",
+        "gloss": "child-3SG.POSS"
+      },
+      {
+        "form": "akan",
+        "gloss": "PROSP"
+      },
+      {
+        "form": "pulang",
+        "gloss": "return"
+      },
+      {
+        "form": "tidak",
+        "gloss": "not"
+      },
+      {
+        "form": "lama",
+        "gloss": "long"
+      },
+      {
+        "form": "lagi",
+        "gloss": "still"
+      }
+    ],
+    "translation_zh_project": "孩子很快就要回来了，他／她非常高兴。",
+    "experiencer": "Dia；显现，无显性标记",
+    "target": "kerana anaknya akan pulang tidak lama lagi；原因从句",
+    "content_type": "EVENT",
+    "realization": "REASON_CLAUSE",
+    "flagging": "E-Ø；kerana 原因从句；没有外层 Y-NP",
+    "semantic_assessment": "HAPPY 的高兴读法，A；不据原因从句填 HAPPY–事件 NP。",
+    "analysis_note": "anak-nya 是回家事件的参与者，不是 gembira 的体验者。此例也不能用来证明 HAPPY–实体。akan 在这里是前瞻成分，与 MY05 的介词形式 akan 分开。",
+    "restoration_note": "将原例的 ~ 恢复为本条词目；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_gembira.html",
+    "source_local_text": "source_text/prpm_gembira.txt"
+  },
+  {
+    "id": "MY-PRPM-09",
+    "display_id": "MY09",
+    "source_id": "dbp_prpm",
+    "entry": "menyukai",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "义1：suka akan; menggemari; meminati",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=menyukai",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Kanak-kanak sangat ~ filem kartun.",
+    "malay": "Kanak-kanak sangat menyukai filem kartun.",
+    "segmented": "Kanak-kanak sangat menyukai filem kartun",
+    "gloss": "child-REDUP very like film cartoon",
+    "tokens": [
+      {
+        "form": "Kanak-kanak",
+        "gloss": "child-REDUP"
+      },
+      {
+        "form": "sangat",
+        "gloss": "very"
+      },
+      {
+        "form": "menyukai",
+        "gloss": "like"
+      },
+      {
+        "form": "filem",
+        "gloss": "film"
+      },
+      {
+        "form": "kartun",
+        "gloss": "cartoon"
+      }
+    ],
+    "translation_zh_project": "孩子们很喜欢动画片。",
+    "experiencer": "Kanak-kanak；显现，无显性标记",
+    "target": "filem kartun；作品类别实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LIKE–实体，A。",
+    "analysis_note": "动画片按作品对象编码，不追溯为观看动画的事件。menyukai 为独立记录的派生词形，不能据此把裸 suka 的所有对象都改记无介词。",
+    "restoration_note": "将原例的 ~ 恢复为本条词目；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_menyukai.html",
+    "source_local_text": "source_text/prpm_menyukai.txt"
+  },
+  {
+    "id": "MY-PRPM-10",
+    "display_id": "MY10",
+    "source_id": "dbp_prpm",
+    "entry": "menyukai",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "义2：gemar akan (makanan), menggemari",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=menyukai",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Minah tidak ~ kuih yg berbau minyak sapi atau mentega",
+    "malay": "Minah tidak menyukai kuih yang berbau minyak sapi atau mentega",
+    "segmented": "Minah tidak menyukai kuih yang berbau minyak sapi atau mentega",
+    "gloss": "Minah NEG like cake REL smell.of oil cow or butter",
+    "tokens": [
+      {
+        "form": "Minah",
+        "gloss": "Minah"
+      },
+      {
+        "form": "tidak",
+        "gloss": "NEG"
+      },
+      {
+        "form": "menyukai",
+        "gloss": "like"
+      },
+      {
+        "form": "kuih",
+        "gloss": "cake"
+      },
+      {
+        "form": "yang",
+        "gloss": "REL"
+      },
+      {
+        "form": "berbau",
+        "gloss": "smell.of"
+      },
+      {
+        "form": "minyak",
+        "gloss": "oil"
+      },
+      {
+        "form": "sapi",
+        "gloss": "cow"
+      },
+      {
+        "form": "atau",
+        "gloss": "or"
+      },
+      {
+        "form": "mentega",
+        "gloss": "butter"
+      }
+    ],
+    "translation_zh_project": "Minah 不喜欢带酥油或黄油气味的糕点。",
+    "experiencer": "Minah；显现，无显性标记",
+    "target": "kuih yang berbau minyak sapi atau mentega；糕点实体及其关系从句修饰",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LIKE–实体，A。",
+    "analysis_note": "Y 是整个糕点 NP；yang 后面描述糕点的气味，不使外层 Y 变成事件。minyak sapi 是酥油的词组，gloss 按其组成词分列。",
+    "restoration_note": "~ 恢复为 menyukai；yg 展开为 yang；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_menyukai.html",
+    "source_local_text": "source_text/prpm_menyukai.txt"
+  },
+  {
+    "id": "MY-PRPM-11",
+    "display_id": "MY11",
+    "source_id": "dbp_prpm",
+    "entry": "hendak",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "词目义1：想拥有／获得某物",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=hendak",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Budak itu ~ akan baju baru.",
+    "malay": "Budak itu hendak akan baju baru.",
+    "segmented": "Budak itu hendak akan baju baru",
+    "gloss": "child DEM want AKAN shirt new",
+    "tokens": [
+      {
+        "form": "Budak",
+        "gloss": "child"
+      },
+      {
+        "form": "itu",
+        "gloss": "DEM"
+      },
+      {
+        "form": "hendak",
+        "gloss": "want"
+      },
+      {
+        "form": "akan",
+        "gloss": "AKAN"
+      },
+      {
+        "form": "baju",
+        "gloss": "shirt"
+      },
+      {
+        "form": "baru",
+        "gloss": "new"
+      }
+    ],
+    "translation_zh_project": "那个孩子想要一件新衣服。",
+    "experiencer": "Budak itu；显现，无显性标记",
+    "target": "baju baru；衣物实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-AKAN",
+    "semantic_assessment": "WANT–实体，A。",
+    "analysis_note": "完整展示显现 E 与 akan 引出的实体 Y，可补充 MY05 的体验者缺失。它仍是辞典例，尚无语体与使用频率结论；不从该形式排除裸 NP 等其他实现。",
+    "restoration_note": "将原例的 ~ 恢复为本条词目；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_hendak.html",
+    "source_local_text": "source_text/prpm_hendak.txt"
+  },
+  {
+    "id": "MY-PRPM-12",
+    "display_id": "MY12",
+    "source_id": "dbp_prpm",
+    "entry": "ingin",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "词目基本义，未编号",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=ingin",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Kakak saya yg sedang hamil sangat ~ akan kedondong.",
+    "malay": "Kakak saya yang sedang hamil sangat ingin akan kedondong.",
+    "segmented": "Kakak saya yang sedang hamil sangat ingin akan kedondong",
+    "gloss": "elder.sister 1SG REL PROG pregnant very want AKAN ambarella",
+    "tokens": [
+      {
+        "form": "Kakak",
+        "gloss": "elder.sister"
+      },
+      {
+        "form": "saya",
+        "gloss": "1SG"
+      },
+      {
+        "form": "yang",
+        "gloss": "REL"
+      },
+      {
+        "form": "sedang",
+        "gloss": "PROG"
+      },
+      {
+        "form": "hamil",
+        "gloss": "pregnant"
+      },
+      {
+        "form": "sangat",
+        "gloss": "very"
+      },
+      {
+        "form": "ingin",
+        "gloss": "want"
+      },
+      {
+        "form": "akan",
+        "gloss": "AKAN"
+      },
+      {
+        "form": "kedondong",
+        "gloss": "ambarella"
+      }
+    ],
+    "translation_zh_project": "我那位正在怀孕的姐姐很想要 kedondong（一种热带水果）。",
+    "experiencer": "Kakak saya yang sedang hamil；显现，无显性标记",
+    "target": "kedondong；水果实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-AKAN",
+    "semantic_assessment": "WANT–实体，A；具体语境为渴望食品。",
+    "analysis_note": "怀孕是 E 的修饰信息，不是所欲事件。这个完整句支持 ingin＋实体 akan，和 MY05 同词项，但不证明想要与渴求等细分用法处处相同。",
+    "restoration_note": "~ 恢复为 ingin；yg 展开为 yang。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_ingin.html",
+    "source_local_text": "source_text/prpm_ingin.txt"
+  },
+  {
+    "id": "MY-PRPM-13",
+    "display_id": "MY13",
+    "source_id": "dbp_prpm",
+    "entry": "puas",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "派生条 berpuas：berasa puas",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=puas",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Mereka tidak ~ hati dgn cara pelantikan itu.",
+    "malay": "Mereka tidak berpuas hati dengan cara pelantikan itu.",
+    "segmented": "Mereka tidak berpuas hati dengan cara pelantikan itu",
+    "gloss": "3PL NEG be.satisfied heart DENGAN way appointment DEM",
+    "tokens": [
+      {
+        "form": "Mereka",
+        "gloss": "3PL"
+      },
+      {
+        "form": "tidak",
+        "gloss": "NEG"
+      },
+      {
+        "form": "berpuas",
+        "gloss": "be.satisfied"
+      },
+      {
+        "form": "hati",
+        "gloss": "heart"
+      },
+      {
+        "form": "dengan",
+        "gloss": "DENGAN"
+      },
+      {
+        "form": "cara",
+        "gloss": "way"
+      },
+      {
+        "form": "pelantikan",
+        "gloss": "appointment"
+      },
+      {
+        "form": "itu",
+        "gloss": "DEM"
+      }
+    ],
+    "translation_zh_project": "他们对那种任命方式不满意。",
+    "experiencer": "Mereka；显现，无显性标记",
+    "target": "cara pelantikan itu；任命方式 NP，包含事件名词 pelantikan",
+    "content_type": "EVENT_RELATED_MANNER",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-DENGAN",
+    "semantic_assessment": "SATISFACTION–事件相关方式 NP；相邻意义，是否并入 HAPPY 待判。",
+    "analysis_note": "hati 是 berpuas hati 表达内部成分，不是另一个体验者。Y 的中心语是 cara ‘方式’，不能省去它写成直接以任命事件为对象，也不能把满意无条件等同高兴。",
+    "restoration_note": "~ 恢复为本段派生词 berpuas，保留后续 hati；dgn 展开为 dengan。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_puas.html",
+    "source_local_text": "source_text/prpm_puas.txt",
+    "restored_headword": "berpuas"
+  },
+  {
+    "id": "MY-PRPM-14",
+    "display_id": "MY14",
+    "source_id": "dbp_prpm",
+    "entry": "mencintai",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "词目基本义：menaruh kasih sayang pd; mengasihi",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=mencintai",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Dia sangat ~ isterinya.",
+    "malay": "Dia sangat mencintai isterinya.",
+    "segmented": "Dia sangat mencintai isteri-nya",
+    "gloss": "3SG very love wife-3SG.POSS",
+    "tokens": [
+      {
+        "form": "Dia",
+        "gloss": "3SG"
+      },
+      {
+        "form": "sangat",
+        "gloss": "very"
+      },
+      {
+        "form": "mencintai",
+        "gloss": "love"
+      },
+      {
+        "form": "isteri-nya",
+        "gloss": "wife-3SG.POSS"
+      }
+    ],
+    "translation_zh_project": "他／她很爱自己的妻子。",
+    "experiencer": "Dia；显现，无显性标记",
+    "target": "isterinya；人物实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LOVE–实体，A。",
+    "analysis_note": "同裸 cinta 的 pada 例 MY04 保留词形区别。派生词 mencintai 的裸 NP 不构成 cinta+pada 可以自由删介词的证据。",
+    "restoration_note": "将原例的 ~ 恢复为本条词目；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_mencintai.html",
+    "source_local_text": "source_text/prpm_mencintai.txt"
+  },
+  {
+    "id": "MY-PRPM-15",
+    "display_id": "MY15",
+    "source_id": "dbp_prpm",
+    "entry": "menyayangi",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "词目义1：berasa sayang akan; mengasihi; mencintai",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=menyayangi",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Dia sangat ~ anak dan isterinya.",
+    "malay": "Dia sangat menyayangi anak dan isterinya.",
+    "segmented": "Dia sangat menyayangi anak dan isteri-nya",
+    "gloss": "3SG very love child and wife-3SG.POSS",
+    "tokens": [
+      {
+        "form": "Dia",
+        "gloss": "3SG"
+      },
+      {
+        "form": "sangat",
+        "gloss": "very"
+      },
+      {
+        "form": "menyayangi",
+        "gloss": "love"
+      },
+      {
+        "form": "anak",
+        "gloss": "child"
+      },
+      {
+        "form": "dan",
+        "gloss": "and"
+      },
+      {
+        "form": "isteri-nya",
+        "gloss": "wife-3SG.POSS"
+      }
+    ],
+    "translation_zh_project": "他／她很爱自己的孩子和妻子。",
+    "experiencer": "Dia；显现，无显性标记",
+    "target": "anak dan isterinya；并列人物 NP",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LOVE–实体，A。",
+    "analysis_note": "与 MY03 的 sayang kepada 分别记录；这是派生词形、不同句子的对照，不是同一词形的自由换格。相同 menyayangi 在 MY19 另有后悔义，不合并。",
+    "restoration_note": "将原例的 ~ 恢复为本条词目；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_menyayangi.html",
+    "source_local_text": "source_text/prpm_menyayangi.txt"
+  },
+  {
+    "id": "MY-PRPM-16",
+    "display_id": "MY16",
+    "source_id": "dbp_prpm",
+    "entry": "menggemari",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "词目基本义：berasa suka benar akan; menyukai",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=menggemari",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Mereka ~ syair Siti Zubaidah.",
+    "malay": "Mereka menggemari syair Siti Zubaidah.",
+    "segmented": "Mereka menggemari syair Siti Zubaidah",
+    "gloss": "3PL be.fond.of poem PN PN",
+    "tokens": [
+      {
+        "form": "Mereka",
+        "gloss": "3PL"
+      },
+      {
+        "form": "menggemari",
+        "gloss": "be.fond.of"
+      },
+      {
+        "form": "syair",
+        "gloss": "poem"
+      },
+      {
+        "form": "Siti",
+        "gloss": "PN"
+      },
+      {
+        "form": "Zubaidah",
+        "gloss": "PN"
+      }
+    ],
+    "translation_zh_project": "他们喜爱《Siti Zubaidah》叙事诗。",
+    "experiencer": "Mereka；显现，无显性标记",
+    "target": "syair Siti Zubaidah；诗歌作品实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LIKE／较强偏好–实体，A；不自动归为人际 LOVE。",
+    "analysis_note": "词典释义含 suka benar ‘很喜欢’，强度信息保留。作品实体不改写成读诗／诵诗活动；强烈偏好能否扩展 LOVE，须全语言统一定义。",
+    "restoration_note": "将原例的 ~ 恢复为本条词目；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_menggemari.html",
+    "source_local_text": "source_text/prpm_menggemari.txt"
+  },
+  {
+    "id": "MY-PRPM-17",
+    "display_id": "MY17",
+    "source_id": "dbp_prpm",
+    "entry": "menyenangi",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "词目基本义：berasa senang atau berasa suka akan; menyukai",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=menyenangi",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Para pelancong ~ suasana di situ.",
+    "malay": "Para pelancong menyenangi suasana di situ.",
+    "segmented": "Para pelancong menyenangi suasana di situ",
+    "gloss": "PL tourist like atmosphere LOC there",
+    "tokens": [
+      {
+        "form": "Para",
+        "gloss": "PL"
+      },
+      {
+        "form": "pelancong",
+        "gloss": "tourist"
+      },
+      {
+        "form": "menyenangi",
+        "gloss": "like"
+      },
+      {
+        "form": "suasana",
+        "gloss": "atmosphere"
+      },
+      {
+        "form": "di",
+        "gloss": "LOC"
+      },
+      {
+        "form": "situ",
+        "gloss": "there"
+      }
+    ],
+    "translation_zh_project": "游客们喜欢那里的氛围。",
+    "experiencer": "Para pelancong；显现，无显性标记",
+    "target": "suasana di situ；氛围／环境的抽象 NP，实体与状态内容暂不强判",
+    "content_type": "UNRESOLVED_ENTITY_STATE",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LIKE／ENJOY／感到舒适的邻近表达，B。",
+    "analysis_note": "来源将该形式释为感到 senang 或喜欢。仅此一句无法证明它与 suka 的偏好义完全同义；suasana 的名词形式可确认，内容分类和心理读法须分别判断。di situ 是 NP 内处所修饰，不是外层 Y 介词。",
+    "restoration_note": "将原例的 ~ 恢复为本条词目；其余词序保留。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_menyenangi.html",
+    "source_local_text": "source_text/prpm_menyenangi.txt"
+  },
+  {
+    "id": "MY-PRPM-18",
+    "display_id": "MY18",
+    "source_id": "dbp_prpm",
+    "entry": "suka",
+    "dictionary": "Peribahasa dan Ungkapan Inggeris - Melayu",
+    "sense": "条目622：Union is strength",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=suka",
+    "source_type": "published bilingual reference illustration; clause excerpt",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Kami suka makan ayam, tetapi kami tidak suka tindakan pembekal ayam menaikkan lagi harga bahan makanan.",
+    "malay": "kami tidak suka tindakan pembekal ayam menaikkan lagi harga bahan makanan",
+    "segmented": "kami tidak suka tindakan pembekal ayam menaikkan lagi harga bahan makanan",
+    "gloss": "1PL.EXCL NEG like action supplier chicken raise again price material food",
+    "tokens": [
+      {
+        "form": "kami",
+        "gloss": "1PL.EXCL"
+      },
+      {
+        "form": "tidak",
+        "gloss": "NEG"
+      },
+      {
+        "form": "suka",
+        "gloss": "like"
+      },
+      {
+        "form": "tindakan",
+        "gloss": "action"
+      },
+      {
+        "form": "pembekal",
+        "gloss": "supplier"
+      },
+      {
+        "form": "ayam",
+        "gloss": "chicken"
+      },
+      {
+        "form": "menaikkan",
+        "gloss": "raise"
+      },
+      {
+        "form": "lagi",
+        "gloss": "again"
+      },
+      {
+        "form": "harga",
+        "gloss": "price"
+      },
+      {
+        "form": "bahan",
+        "gloss": "material"
+      },
+      {
+        "form": "makanan",
+        "gloss": "food"
+      }
+    ],
+    "translation_zh_project": "我们不喜欢鸡肉供应商再次提高食品价格的举措。",
+    "experiencer": "kami；显现，无显性标记",
+    "target": "tindakan pembekal ayam menaikkan lagi harga bahan makanan；举措／行为的词汇事件 NP",
+    "content_type": "EVENT",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LIKE–事件候选：对一次举措不赞成／不中意；是否同于持续偏好，B。",
+    "analysis_note": "外层 Y 由词汇事件名词 tindakan 引领；这不是将整句通过专门标记名物化的例子。内部 pembekal ayam、menaikkan 和价格对象都属于举措内容，不是独立的外层心理论元。menaikkan 的使动意义在嵌入事件内部，目标 suka 本身没有心理使役形式；也不能由此推出 akan/pada/裸 NP 自由交替。",
+    "restoration_note": "来源中没有 ~。只分析第二个并列分句，句首 kami 依原并列句内小写；未添加主语。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_suka.html",
+    "source_local_text": "source_text/prpm_suka_peribahasa.txt",
+    "source_full_context": "Kami suka makan ayam, tetapi kami tidak suka tindakan pembekal ayam menaikkan lagi harga bahan makanan.",
+    "is_fragment": true
+  },
+  {
+    "id": "MY-PRPM-19",
+    "display_id": "MY19",
+    "source_id": "dbp_prpm",
+    "entry": "menyayangi",
+    "dictionary": "Kamus Pelajar Edisi Kedua",
+    "sense": "词目义2：berasa kesal terhadap sesuatu; menyesali",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=menyayangi",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-18",
+    "source_excerpt": "Apa gunanya ~ perkara yg telah berlaku?",
+    "malay": "Apa gunanya menyayangi perkara yang telah berlaku?",
+    "segmented": "Apa guna-nya menyayangi perkara yang telah berlaku",
+    "gloss": "what use-3SG.POSS regret matter REL PFV happen",
+    "tokens": [
+      {
+        "form": "Apa",
+        "gloss": "what"
+      },
+      {
+        "form": "guna-nya",
+        "gloss": "use-3SG.POSS"
+      },
+      {
+        "form": "menyayangi",
+        "gloss": "regret"
+      },
+      {
+        "form": "perkara",
+        "gloss": "matter"
+      },
+      {
+        "form": "yang",
+        "gloss": "REL"
+      },
+      {
+        "form": "telah",
+        "gloss": "PFV"
+      },
+      {
+        "form": "berlaku",
+        "gloss": "happen"
+      }
+    ],
+    "translation_zh_project": "后悔已经发生的事情有什么用？",
+    "experiencer": "后悔者未明说；gunanya 的 -nya 不是 E",
+    "target": "perkara yang telah berlaku；已经发生之事的事件相关 NP",
+    "content_type": "EVENT_RELATED",
+    "realization": "NP",
+    "flagging": "E 未表达；Y-NP-Ø；嵌于‘有什么用’问句",
+    "semantic_assessment": "REGRET，明确不属于本题 LIKE／LOVE／WANT／HAPPY 核心意义。",
+    "analysis_note": "这是与 MY15 同形异义的反例提示：看见 menyayangi＋事件相关 NP，不能据词根 sayang 的爱义填 LOVE–事件。保留为语义边界材料。",
+    "restoration_note": "~ 恢复为 menyayangi；yg 展开为 yang。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_menyayangi.html",
+    "source_local_text": "source_text/prpm_menyayangi.txt"
+  },
+  {
+    "id": "MY-KORPUS-01",
+    "display_id": "MY20",
+    "source_id": "dbp_korpus",
+    "entry": "gembira",
+    "dictionary": "Korpus DBP",
+    "sense": "Umum；Ghazali Ngah Azia, Kenangan Pahit Manis, 2021；loc 119446-2-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119446-2-F",
+    "source_type": "public concordance full-sentence excerpt",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Aslan begitu gembira dengan kehadiran Encik Farid.",
+    "malay": "Aslan begitu gembira dengan kehadiran Encik Farid.",
+    "segmented": "Aslan begitu gembira dengan kehadiran Encik Farid",
+    "gloss": "Aslan so happy DENGAN arrival Mr Farid",
+    "tokens": [
+      {
+        "form": "Aslan",
+        "gloss": "Aslan"
+      },
+      {
+        "form": "begitu",
+        "gloss": "so"
+      },
+      {
+        "form": "gembira",
+        "gloss": "happy"
+      },
+      {
+        "form": "dengan",
+        "gloss": "DENGAN"
+      },
+      {
+        "form": "kehadiran",
+        "gloss": "arrival"
+      },
+      {
+        "form": "Encik",
+        "gloss": "Mr"
+      },
+      {
+        "form": "Farid",
+        "gloss": "Farid"
+      }
+    ],
+    "translation_zh_project": "Aslan 因 Encik Farid 的到来／出现而高兴。",
+    "experiencer": "Aslan；显现，无显性标记",
+    "target": "kehadiran Encik Farid；ke-…-an 形式的到来／在场名词短语",
+    "content_type": "EVENT_STATE",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-DENGAN",
+    "semantic_assessment": "HAPPY–事件／状态候选，B；kehadiran 可指到来，也可指在场状态。",
+    "analysis_note": "这是 Korpus DBP 的完整句例，不是辞典例。kehadiran 是事件名词，但‘到来’与‘在场’读法有重叠；本句证实 gembira＋dengan＋名词短语，不单独决定内容应归事件还是状态。",
+    "restoration_note": "来源句照录；按 portal 的完整句选项读取。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/korpus_119446_2_F.html",
+    "source_local_text": "source_text/korpus_119446_2_F.txt",
+    "query": "gembira",
+    "locator": "119446-2-F",
+    "source_author": "Ghazali Ngah Azia",
+    "source_work": "Kenangan Pahit Manis",
+    "source_category": "Umum",
+    "source_year": 2021
+  },
+  {
+    "id": "MY-KORPUS-02",
+    "display_id": "MY21",
+    "source_id": "dbp_korpus",
+    "entry": "gembira",
+    "dictionary": "Korpus DBP",
+    "sense": "Sejarah；Malim Ghozali PK, Luka Nering, 2014；loc 119199-4-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119199-4-F",
+    "source_type": "public concordance sentence excerpt",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Tuanku sultan sangat gembira atas kejayaan Hang Tuah menyelamatkan kuda tersebut",
+    "malay": "Tuanku sultan sangat gembira atas kejayaan Hang Tuah menyelamatkan kuda tersebut",
+    "segmented": "Tuanku sultan sangat gembira atas kejayaan Hang Tuah menyelamatkan kuda tersebut",
+    "gloss": "HON sultan very happy ATAS success PN PN save horse DEM",
+    "tokens": [
+      {
+        "form": "Tuanku",
+        "gloss": "HON"
+      },
+      {
+        "form": "sultan",
+        "gloss": "sultan"
+      },
+      {
+        "form": "sangat",
+        "gloss": "very"
+      },
+      {
+        "form": "gembira",
+        "gloss": "happy"
+      },
+      {
+        "form": "atas",
+        "gloss": "ATAS"
+      },
+      {
+        "form": "kejayaan",
+        "gloss": "success"
+      },
+      {
+        "form": "Hang",
+        "gloss": "PN"
+      },
+      {
+        "form": "Tuah",
+        "gloss": "PN"
+      },
+      {
+        "form": "menyelamatkan",
+        "gloss": "save"
+      },
+      {
+        "form": "kuda",
+        "gloss": "horse"
+      },
+      {
+        "form": "tersebut",
+        "gloss": "DEM"
+      }
+    ],
+    "translation_zh_project": "Tuanku Sultan 因 Hang Tuah 成功救下那匹马而非常高兴。",
+    "experiencer": "Tuanku sultan；显现，无显性标记",
+    "target": "kejayaan Hang Tuah menyelamatkan kuda tersebut；以 kejayaan ‘成功’为中心的事件名词短语",
+    "content_type": "EVENT_RESULT",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-ATAS",
+    "semantic_assessment": "HAPPY–事件／结果名词短语，B；事件名词 kejayaan 后接其内容说明。",
+    "analysis_note": "分析对象是完整句的首个主句片段；原句随后还有 lalu menghadiahkan...。Y 的中心语 kejayaan 表明名词短语实现，后续成分说明成功事件。",
+    "restoration_note": "仅截取至 tersebut；原句后续分句保存在完整上下文。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/korpus_119199_4_F.html",
+    "source_local_text": "source_text/korpus_119199_4_F.txt",
+    "source_full_context": "Tuanku sultan sangat gembira atas kejayaan Hang Tuah menyelamatkan kuda tersebut, lalu menghadiahkan persalinan diraja kepada Hang Tuah.",
+    "query": "gembira",
+    "locator": "119199-4-F",
+    "source_author": "Malim Ghozali PK",
+    "source_work": "Luka Nering",
+    "source_category": "Sejarah",
+    "source_year": 2014
+  },
+  {
+    "id": "MY-KORPUS-03",
+    "display_id": "MY22",
+    "source_id": "dbp_korpus",
+    "entry": "gembira",
+    "dictionary": "Korpus DBP",
+    "sense": "Wanita；Zinitulniza Abdul Kadir, Koleksi Laponia dihasilkan dengan buatan tangan, 1994；loc 59344-0-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=59344-0-F",
+    "source_type": "public concordance sentence excerpt",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Saya gembira dengan keadaan itu",
+    "malay": "Saya gembira dengan keadaan itu",
+    "segmented": "Saya gembira dengan keadaan itu",
+    "gloss": "1SG happy DENGAN condition DEM",
+    "tokens": [
+      {
+        "form": "Saya",
+        "gloss": "1SG"
+      },
+      {
+        "form": "gembira",
+        "gloss": "happy"
+      },
+      {
+        "form": "dengan",
+        "gloss": "DENGAN"
+      },
+      {
+        "form": "keadaan",
+        "gloss": "condition"
+      },
+      {
+        "form": "itu",
+        "gloss": "DEM"
+      }
+    ],
+    "translation_zh_project": "我对那种状况感到高兴。",
+    "experiencer": "Saya；显现，无显性标记",
+    "target": "keadaan itu；状况／状态名词短语",
+    "content_type": "STATE",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-DENGAN",
+    "semantic_assessment": "HAPPY–状态名词短语，B；不改记为普通实体或事件名物化。",
+    "analysis_note": "完整句后接 kerana 原因从句；本例只编码 gembira 的 dengan＋keadaan itu。状态名词单列，不挪入实体／事件节点。",
+    "restoration_note": "保留原句首字母大写；只分析主句，完整上下文保存在来源快照。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/korpus_59344_0_F.html",
+    "source_local_text": "source_text/korpus_59344_0_F.txt",
+    "source_full_context": "\"Saya gembira dengan keadaan itu kerana ia bermakna bahawa sebahagian daripada matlamat kami berjaya dicapai.",
+    "query": "gembira",
+    "locator": "59344-0-F",
+    "source_author": "Zinitulniza Abdul Kadir",
+    "source_work": "Koleksi Laponia dihasilkan dengan buatan tangan",
+    "source_category": "Wanita",
+    "source_year": 1994
+  },
+  {
+    "id": "MY-KORPUS-04",
+    "display_id": "MY23",
+    "source_id": "dbp_korpus",
+    "entry": "gembira",
+    "dictionary": "Korpus DBP",
+    "sense": "Sastera dan Budaya；Hassan Omar, Pengajian Melayu perlu dipusatkan di Malaysia, 2004；loc 88856-0-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=88856-0-F",
+    "source_type": "public concordance sentence excerpt",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Prof Ungku Maimunah yang gembira dengan pelantikannya",
+    "malay": "Prof Ungku Maimunah yang gembira dengan pelantikannya",
+    "segmented": "Prof Ungku Maimunah yang gembira dengan pelantikan-nya",
+    "gloss": "Prof Ungku Maimunah REL happy DENGAN appointment-3SG.POSS",
+    "tokens": [
+      {
+        "form": "Prof",
+        "gloss": "Prof"
+      },
+      {
+        "form": "Ungku",
+        "gloss": "Ungku"
+      },
+      {
+        "form": "Maimunah",
+        "gloss": "Maimunah"
+      },
+      {
+        "form": "yang",
+        "gloss": "REL"
+      },
+      {
+        "form": "gembira",
+        "gloss": "happy"
+      },
+      {
+        "form": "dengan",
+        "gloss": "DENGAN"
+      },
+      {
+        "form": "pelantikan-nya",
+        "gloss": "appointment-3SG.POSS"
+      }
+    ],
+    "translation_zh_project": "对其受任一事感到高兴的 Ungku Maimunah 教授……",
+    "experiencer": "关系从句内E由先行词 Prof Ungku Maimunah 关联；不作为独立显现E",
+    "target": "pelantikannya；带第三人称领属的任命事件名词短语",
+    "content_type": "EVENT",
+    "realization": "NP",
+    "flagging": "E-REL（由先行词关联）；Y-DENGAN",
+    "semantic_assessment": "HAPPY–事件名词短语，A；本例位于名词修饰关系从句内部。",
+    "analysis_note": "先行词 Prof Ungku Maimunah 指定体验者，目标 gembira 在关系从句内。可确认 HAPPY 与 dengan＋pelantikan-nya 的事件关联，但先行词的表形不能直接充作该从句内独立显现 E 的格证据；本例在矩阵中只作 Y 侧旁证。",
+    "restoration_note": "截取目标关系从句片段；完整句见来源上下文。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/korpus_88856_0_F.html",
+    "source_local_text": "source_text/korpus_88856_0_F.txt",
+    "source_full_context": "Sementara itu, Prof Ungku Maimunah yang gembira dengan pelantikannya berjanji akan berusaha meningkatkan pengetahuan dan pemahaman masyarakat New Zealand mengenai tamadun Melayu.",
+    "query": "gembira",
+    "locator": "88856-0-F",
+    "source_author": "Hassan Omar",
+    "source_work": "Pengajian Melayu perlu dipusatkan di Malaysia",
+    "source_category": "Sastera dan Budaya",
+    "source_year": 2004
+  },
+  {
+    "id": "MY-KORPUS-05",
+    "display_id": "MY24",
+    "source_id": "dbp_korpus",
+    "entry": "menyukai",
+    "dictionary": "Korpus DBP",
+    "sense": "Agama；Mohd Shukri Hanapi, Panduan menghadapi berita fitnah, 2002；loc 1225-0-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=1225-0-F",
+    "source_type": "public concordance sentence excerpt",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Keenam, jika kamu tidak menyukai perbuatan orang yang memfitnah itu",
+    "malay": "Keenam, jika kamu tidak menyukai perbuatan orang yang memfitnah itu",
+    "segmented": "Keenam jika kamu tidak menyukai perbuatan orang yang memfitnah itu",
+    "gloss": "sixth if 2SG NEG like act person REL slander DEM",
+    "tokens": [
+      {
+        "form": "Keenam",
+        "gloss": "sixth"
+      },
+      {
+        "form": "jika",
+        "gloss": "if"
+      },
+      {
+        "form": "kamu",
+        "gloss": "2SG"
+      },
+      {
+        "form": "tidak",
+        "gloss": "NEG"
+      },
+      {
+        "form": "menyukai",
+        "gloss": "like"
+      },
+      {
+        "form": "perbuatan",
+        "gloss": "act"
+      },
+      {
+        "form": "orang",
+        "gloss": "person"
+      },
+      {
+        "form": "yang",
+        "gloss": "REL"
+      },
+      {
+        "form": "memfitnah",
+        "gloss": "slander"
+      },
+      {
+        "form": "itu",
+        "gloss": "DEM"
+      }
+    ],
+    "translation_zh_project": "第六，如果你不喜欢诽谤者的这种行为……",
+    "experiencer": "kamu；显现，无显性标记",
+    "target": "perbuatan orang yang memfitnah itu；以 perbuatan ‘行为’为中心的事件名词短语",
+    "content_type": "EVENT",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LIKE–事件候选，B；具体语境是负面评价／不赞成该行为。",
+    "analysis_note": "这是完整句的条件分句前半：后文劝告不要传播诽谤。直接宾语 perbuatan 是词汇事件名词；其反感／不赞成读法可能不同于 MY09–10 的日常偏好，不拼作无条件同义对照。",
+    "restoration_note": "截取至 itu；原句后续劝告保存在完整上下文。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/korpus_1225_0_F.html",
+    "source_local_text": "source_text/korpus_1225_0_F.txt",
+    "source_full_context": "Keenam, jika kamu tidak menyukai perbuatan orang yang memfitnah itu, maka jangan mengikuti cakapnya, iaitu jangan memberitahu sesiapapun segala fitnah yang disebarkan itu.",
+    "query": "menyukai",
+    "locator": "1225-0-F",
+    "source_author": "Mohd Shukri Hanapi",
+    "source_work": "Panduan menghadapi berita fitnah",
+    "source_category": "Agama",
+    "source_year": 2002
+  },
+  {
+    "id": "MY-PRPM-INDEX-01",
+    "display_id": "MY25",
+    "source_id": "dbp_prpm_index",
+    "entry": "gembira",
+    "dictionary": "DBP PRPM Artikel Akhbar index",
+    "sense": "Watan, 04.01.1995；作者未列；仅有标题元数据",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=gembira&d=274052",
+    "source_type": "newspaper article-index headline fragment",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Gembira dengan sijil khidmat cemerlang",
+    "malay": "Gembira dengan sijil khidmat cemerlang",
+    "segmented": "Gembira dengan sijil khidmat cemerlang",
+    "gloss": "happy DENGAN certificate service excellent",
+    "tokens": [
+      {
+        "form": "Gembira",
+        "gloss": "happy"
+      },
+      {
+        "form": "dengan",
+        "gloss": "DENGAN"
+      },
+      {
+        "form": "sijil",
+        "gloss": "certificate"
+      },
+      {
+        "form": "khidmat",
+        "gloss": "service"
+      },
+      {
+        "form": "cemerlang",
+        "gloss": "excellent"
+      }
+    ],
+    "translation_zh_project": "因优秀服务证书而高兴（标题片段；完整语境未取得）。",
+    "experiencer": "标题中未表达",
+    "target": "sijil khidmat cemerlang；证书／表彰实体候选",
+    "content_type": "ENTITY_CANDIDATE",
+    "realization": "HEADLINE_FRAGMENT",
+    "flagging": "E 未表达；Y-DENGAN",
+    "semantic_assessment": "HAPPY–实体候选，B；只有报纸标题索引，不能据此补完整句的体验者。",
+    "analysis_note": "PRPM 报纸索引列出标题、报纸及日期，但未提供正文。只作为来源明确的标题片段线索，不纳入主矩阵的完整句正例。",
+    "restoration_note": "按索引标题原样记录，无恢复或补写。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_article_index_gembira.html",
+    "source_local_text": "source_text/prpm_article_index_gembira.txt"
+  },
+  {
+    "id": "MY-PRPM-INDEX-02",
+    "display_id": "MY26",
+    "source_id": "dbp_prpm_index",
+    "entry": "seronok",
+    "dictionary": "DBP PRPM Artikel Akhbar index",
+    "sense": "Watan, 16.08.1990；标题引语归属 Prof Datuk Ismail Hussein，索引作者未列；仅有标题元数据",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=seronok&d=274052",
+    "source_type": "newspaper article-index headline fragment",
+    "access_date": "2026-11-19",
+    "source_excerpt": "\"Saya seronok keputusan Samad\"",
+    "malay": "\"Saya seronok keputusan Samad\"",
+    "segmented": "Saya seronok keputusan Samad",
+    "gloss": "1SG pleased decision Samad",
+    "tokens": [
+      {
+        "form": "Saya",
+        "gloss": "1SG"
+      },
+      {
+        "form": "seronok",
+        "gloss": "pleased"
+      },
+      {
+        "form": "keputusan",
+        "gloss": "decision"
+      },
+      {
+        "form": "Samad",
+        "gloss": "Samad"
+      }
+    ],
+    "translation_zh_project": "“我对 Samad 的决定／结果感到高兴／觉得愉快。”（标题引语；具体语境未取得。）",
+    "experiencer": "Saya；标题引语中显现，无显性标记",
+    "target": "keputusan Samad；决定／决定内容／结果，指称类型未定",
+    "content_type": "UNRESOLVED_EVENT_RESULT",
+    "realization": "HEADLINE_FRAGMENT",
+    "flagging": "标题引语内 E显现；表面未见Y介词；完整句是否有省略待核",
+    "semantic_assessment": "ENJOY／高兴＋名词目标候选，B；只有报纸标题索引，读法、内容类型及正文句法均待核。",
+    "analysis_note": "PRPM 报纸索引中的标题引语。记录词形 seronok 及其后名词目标的表面相邻关系，不据标题省略推定一般裸NP配价。keputusan 可指决定过程、决定内容或结果；也不凭本片段断言 seronok 等于 gembira 或一般 LIKE。",
+    "restoration_note": "保留索引标题引语；标题署名 Prof Datuk Ismail Hussein 不并入引语句。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_article_index_seronok.html",
+    "source_local_text": "source_text/prpm_article_index_seronok.txt",
+    "source_full_context": "\"Saya seronok keputusan Samad\" - Prof Datuk Ismail Hussein"
+  },
+  {
+    "id": "MY-PRPM-20",
+    "display_id": "MY27",
+    "source_id": "dbp_prpm",
+    "entry": "senang",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "派生词 menyenangi：义项‘berasa senang/gembira akan; suka akan’",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=senang",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-19",
+    "source_excerpt": "saya lebih ~ teater",
+    "malay": "saya lebih menyenangi teater",
+    "segmented": "saya lebih menyenangi teater",
+    "gloss": "1SG more like theatre",
+    "tokens": [
+      {
+        "form": "saya",
+        "gloss": "1SG"
+      },
+      {
+        "form": "lebih",
+        "gloss": "more"
+      },
+      {
+        "form": "menyenangi",
+        "gloss": "like"
+      },
+      {
+        "form": "teater",
+        "gloss": "theatre"
+      }
+    ],
+    "translation_zh_project": "我更喜欢戏剧／剧院。",
+    "experiencer": "saya；显现，无显性标记",
+    "target": "teater；戏剧艺术、演出活动或剧院，内容类型未定",
+    "content_type": "UNRESOLVED_ENTITY_ACTIVITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "menyenangi＋NP，A；teater 的实体／活动读法未定，不据此填 ENTITY 或 EVENT。",
+    "analysis_note": "此句来自 KD4 的 senang 词条派生项 menyenangi；与 MY17 的suasana 都是同一派生词后接裸名词短语，但名词内容不同。不能把 teater 自动解释成看戏活动。",
+    "restoration_note": "~ 恢复为词条派生项 menyenangi；保留原词序。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_senang.html",
+    "source_local_text": "source_text/prpm_senang.txt",
+    "restored_headword": "menyenangi"
+  },
+  {
+    "id": "MY-PRPM-21",
+    "display_id": "MY28",
+    "source_id": "dbp_prpm",
+    "entry": "puas",
+    "dictionary": "Kamus Dewan Edisi Keempat",
+    "sense": "义项2：berasa senang kerana sudah terpenuh hasrat hati；辞典引例",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=puas",
+    "source_type": "dictionary illustration",
+    "access_date": "2026-11-19",
+    "source_excerpt": "rakyat berasa ~ dgn apa yg dilaksanakan oleh kerajaan",
+    "malay": "rakyat berasa puas dengan apa yang dilaksanakan oleh kerajaan",
+    "segmented": "rakyat berasa puas dengan apa yang dilaksanakan oleh kerajaan",
+    "gloss": "people feel satisfied DENGAN what REL implement.PASS by government",
+    "tokens": [
+      {
+        "form": "rakyat",
+        "gloss": "people"
+      },
+      {
+        "form": "berasa",
+        "gloss": "feel"
+      },
+      {
+        "form": "puas",
+        "gloss": "satisfied"
+      },
+      {
+        "form": "dengan",
+        "gloss": "DENGAN"
+      },
+      {
+        "form": "apa",
+        "gloss": "what"
+      },
+      {
+        "form": "yang",
+        "gloss": "REL"
+      },
+      {
+        "form": "dilaksanakan",
+        "gloss": "implement.PASS"
+      },
+      {
+        "form": "oleh",
+        "gloss": "by"
+      },
+      {
+        "form": "kerajaan",
+        "gloss": "government"
+      }
+    ],
+    "translation_zh_project": "人民对政府所实施的内容感到满意。",
+    "experiencer": "rakyat；显现，无显性标记",
+    "target": "dengan apa yang dilaksanakan oleh kerajaan；apa 引导的 free relative，可指措施、政策或所实施内容，指称类型未定",
+    "content_type": "UNRESOLVED_CONTENT",
+    "realization": "FREE_RELATIVE",
+    "flagging": "E-Ø；Y-DENGAN＋free relative",
+    "semantic_assessment": "SATISFACTION 邻近意义＋free relative，指称类型待定；不是已验收的 HAPPY–事件名词短语正例。",
+    "analysis_note": "apa yang dilaksanakan oleh kerajaan 是 free relative，可能具有名词性分布；本项目尚未把它确认为词汇事件名词或生产性事件名物化。措施／政策／所实施内容的指称与事件解读分别待核。嵌入内容的被动不改变目标 puas 自身的非使役形式。",
+    "restoration_note": "~ 恢复为 puas；dgn 展开为 dengan，yg 展开为 yang。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_html": "source_pages/prpm_puas.html",
+    "source_local_text": "source_text/prpm_puas.txt"
+  },
+  {
+    "id": "MY-KORPUS-06",
+    "display_id": "MY29",
+    "source_id": "dbp_korpus",
+    "entry": "menggemari",
+    "query": "menggemari",
+    "locator": "91097-0-F",
+    "dictionary": "Korpus DBP",
+    "sense": "England, Jerman mulakan perang dingin. Sukan, 1999",
+    "source_author": "",
+    "source_work": "England, Jerman mulakan perang dingin",
+    "source_category": "Sukan",
+    "source_year": 1999,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=91097-0-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "\"Rakyat dan peminatnya juga pasti menggemari perlawanan England dan Jerman ini.\"",
+    "source_full_context": "\"Rakyat dan peminatnya juga pasti menggemari perlawanan England dan Jerman ini.\"",
+    "malay": "\"Rakyat dan peminatnya juga pasti menggemari perlawanan England dan Jerman ini.\"",
+    "segmented": "Rakyat dan peminat-nya juga pasti menggemari perlawanan England dan Jerman ini",
+    "gloss": "people and supporter-3SG.POSS also certainly like match England and Germany DEM",
+    "tokens": [
+      {
+        "form": "Rakyat",
+        "gloss": "people"
+      },
+      {
+        "form": "dan",
+        "gloss": "and"
+      },
+      {
+        "form": "peminat-nya",
+        "gloss": "supporter-3SG.POSS"
+      },
+      {
+        "form": "juga",
+        "gloss": "also"
+      },
+      {
+        "form": "pasti",
+        "gloss": "certainly"
+      },
+      {
+        "form": "menggemari",
+        "gloss": "like"
+      },
+      {
+        "form": "perlawanan",
+        "gloss": "match"
+      },
+      {
+        "form": "England",
+        "gloss": "England"
+      },
+      {
+        "form": "dan",
+        "gloss": "and"
+      },
+      {
+        "form": "Jerman",
+        "gloss": "Germany"
+      },
+      {
+        "form": "ini",
+        "gloss": "DEM"
+      }
+    ],
+    "translation_zh_project": "人民和他的／她的支持者肯定也喜欢英格兰与德国的这场比赛。",
+    "experiencer": "Rakyat dan peminatnya；显现，无显性标记",
+    "target": "perlawanan England dan Jerman ini；比赛事件 NP",
+    "content_type": "EVENT",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LIKE／较强偏好–事件候选，B；可能偏好某场赛事，也可能指比赛项目。",
+    "analysis_note": "完整语料句显示派生词 menggemari 可带裸事件名词短语。perlawanan 可指这场比赛，也可指赛事类型；不据此与诗歌作品 MY16 组成完全控制的同义最小对。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/like/positive_snapshots/menggemari_91097-0-F.txt",
+    "source_local_html": "gap_audit_20261119/like/positive_snapshots/menggemari_91097-0-F.html"
+  },
+  {
+    "id": "MY-KORPUS-07",
+    "display_id": "MY30",
+    "source_id": "dbp_korpus",
+    "entry": "mencintai",
+    "query": "mencintai",
+    "locator": "89587-0-F",
+    "dictionary": "Korpus DBP",
+    "sense": "Nor Afzan Mohamad Yusof. Badminton sebati di jiwa Rosmah. Sosial, 2005",
+    "source_author": "Nor Afzan Mohamad Yusof",
+    "source_work": "Badminton sebati di jiwa Rosmah",
+    "source_category": "Sosial",
+    "source_year": 2005,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=89587-0-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Lama kelamaan semakin baik dan sejak itu saya mulai mencintai badminton dan ia sebati dalam jiwa.",
+    "source_full_context": "Lama kelamaan semakin baik dan sejak itu saya mulai mencintai badminton dan ia sebati dalam jiwa.",
+    "malay": "Lama kelamaan semakin baik dan sejak itu saya mulai mencintai badminton dan ia sebati dalam jiwa.",
+    "segmented": "Lama kelamaan semakin baik dan sejak itu saya mulai mencintai badminton dan ia sebati dalam jiwa",
+    "gloss": "long over.time increasingly good and since DEM 1SG begin love badminton and 3SG integrated in soul",
+    "tokens": [
+      {
+        "form": "Lama",
+        "gloss": "long"
+      },
+      {
+        "form": "kelamaan",
+        "gloss": "over.time"
+      },
+      {
+        "form": "semakin",
+        "gloss": "increasingly"
+      },
+      {
+        "form": "baik",
+        "gloss": "good"
+      },
+      {
+        "form": "dan",
+        "gloss": "and"
+      },
+      {
+        "form": "sejak",
+        "gloss": "since"
+      },
+      {
+        "form": "itu",
+        "gloss": "DEM"
+      },
+      {
+        "form": "saya",
+        "gloss": "1SG"
+      },
+      {
+        "form": "mulai",
+        "gloss": "begin"
+      },
+      {
+        "form": "mencintai",
+        "gloss": "love"
+      },
+      {
+        "form": "badminton",
+        "gloss": "badminton"
+      },
+      {
+        "form": "dan",
+        "gloss": "and"
+      },
+      {
+        "form": "ia",
+        "gloss": "3SG"
+      },
+      {
+        "form": "sebati",
+        "gloss": "integrated"
+      },
+      {
+        "form": "dalam",
+        "gloss": "in"
+      },
+      {
+        "form": "jiwa",
+        "gloss": "soul"
+      }
+    ],
+    "translation_zh_project": "漸漸進步後，從那時起我開始熱愛羽毛球，它也融入了我的內心。",
+    "experiencer": "saya；显现，无显性标记",
+    "target": "badminton；运动／活动类型 NP",
+    "content_type": "ACTIVITY_TYPE",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "LOVE／热爱活动–事件类型候选，B；不是人际爱情义。",
+    "analysis_note": "目标从句有显现体验者 saya 和裸 NP badminton。这里 mencintai 表示热爱体育活动／项目；可补 LOVE 的扩展对象类型，不能因此把该词与人际爱义无差别合并。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/love/candidate_sentences.json",
+    "source_local_html": null,
+    "source_response_html_sha256": "4a56b0e533f988d7098415ca850c8bf519baae1197d78b593628634c68a4580a"
+  },
+  {
+    "id": "MY-KORPUS-08",
+    "display_id": "MY31",
+    "source_id": "dbp_korpus",
+    "entry": "mengingini",
+    "query": "mengingini",
+    "locator": "97367-0-F",
+    "dictionary": "Korpus DBP",
+    "sense": "Nigel Hawkes. PERLUMBAAN SENJATA NUKLEAR. Umum, 1989",
+    "source_author": "Nigel Hawkes",
+    "source_work": "PERLUMBAAN SENJATA NUKLEAR",
+    "source_category": "Umum",
+    "source_year": 1989,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97367-0-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "KEDUA-DUA pihak tidak mengingini perang nuklear atau berniat untuk memulakannya dengan sengaja.",
+    "source_full_context": "KEDUA-DUA pihak tidak mengingini perang nuklear atau berniat untuk memulakannya dengan sengaja.",
+    "malay": "KEDUA-DUA pihak tidak mengingini perang nuklear atau berniat untuk memulakannya dengan sengaja.",
+    "segmented": "KEDUA-DUA pihak tidak mengingini perang nuklear atau berniat untuk memulakan-nya dengan sengaja",
+    "gloss": "both party NEG desire war nuclear or intend to start-3SG with deliberately",
+    "tokens": [
+      {
+        "form": "KEDUA-DUA",
+        "gloss": "both"
+      },
+      {
+        "form": "pihak",
+        "gloss": "party"
+      },
+      {
+        "form": "tidak",
+        "gloss": "NEG"
+      },
+      {
+        "form": "mengingini",
+        "gloss": "desire"
+      },
+      {
+        "form": "perang",
+        "gloss": "war"
+      },
+      {
+        "form": "nuklear",
+        "gloss": "nuclear"
+      },
+      {
+        "form": "atau",
+        "gloss": "or"
+      },
+      {
+        "form": "berniat",
+        "gloss": "intend"
+      },
+      {
+        "form": "untuk",
+        "gloss": "to"
+      },
+      {
+        "form": "memulakan-nya",
+        "gloss": "start-3SG"
+      },
+      {
+        "form": "dengan",
+        "gloss": "with"
+      },
+      {
+        "form": "sengaja",
+        "gloss": "deliberately"
+      }
+    ],
+    "translation_zh_project": "双方都不想要核战争，也无意故意发动它。",
+    "experiencer": "KEDUA-DUA pihak；显现，无显性标记",
+    "target": "perang nuklear；战争事件 NP",
+    "content_type": "EVENT",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "WANT–事件，A（具体句义可判）。",
+    "analysis_note": "这是 mengingini 的完整主句正例，E 明确，裸名词 Y perang nuklear 指事件。后续与 berniat clause 并列，不把内部 memulakannya 的使动语义转记为目标 mengingini 的形态。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/want/positive_snapshots/mengingini_97367-0-F.txt",
+    "source_local_html": "gap_audit_20261119/want/positive_snapshots/mengingini_97367-0-F.html"
+  },
+  {
+    "id": "MY-KORPUS-09",
+    "display_id": "MY32",
+    "source_id": "dbp_korpus",
+    "entry": "menginginkan",
+    "query": "menginginkan",
+    "locator": "117242-0-F",
+    "dictionary": "Korpus DBP",
+    "sense": "WAN NOR AZRIQ. Dunia di dalam Dinding. Sastera, 2015",
+    "source_author": "WAN NOR AZRIQ",
+    "source_work": "Dunia di dalam Dinding",
+    "source_category": "Sastera",
+    "source_year": 2015,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=117242-0-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Betapa aku menginginkan makmal kerja aku sendiri.",
+    "source_full_context": "Betapa aku menginginkan makmal kerja aku sendiri.",
+    "malay": "Betapa aku menginginkan makmal kerja aku sendiri.",
+    "segmented": "Betapa aku menginginkan makmal kerja aku sendiri",
+    "gloss": "how 1SG desire laboratory work 1SG own",
+    "tokens": [
+      {
+        "form": "Betapa",
+        "gloss": "how"
+      },
+      {
+        "form": "aku",
+        "gloss": "1SG"
+      },
+      {
+        "form": "menginginkan",
+        "gloss": "desire"
+      },
+      {
+        "form": "makmal",
+        "gloss": "laboratory"
+      },
+      {
+        "form": "kerja",
+        "gloss": "work"
+      },
+      {
+        "form": "aku",
+        "gloss": "1SG"
+      },
+      {
+        "form": "sendiri",
+        "gloss": "own"
+      }
+    ],
+    "translation_zh_project": "我多么想要一间属于自己的工作室。",
+    "experiencer": "aku；显现，无显性标记",
+    "target": "makmal kerja aku sendiri；所欲实体 NP",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "WANT–实体，A。",
+    "analysis_note": "独立完整主句显示派生词 menginginkan 可带裸的实体 NP。这里 makmal kerja 是工作室／实验工作间，不凭使用目的改写成工作事件。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/want/positive_snapshots/menginginkan_117242-0-F.txt",
+    "source_local_html": "gap_audit_20261119/want/positive_snapshots/menginginkan_117242-0-F.html"
+  },
+  {
+    "id": "MY-KORPUS-10",
+    "display_id": "MY33",
+    "source_id": "dbp_korpus",
+    "entry": "gembira",
+    "query": "gembira",
+    "locator": "90011-0-F",
+    "dictionary": "Korpus DBP",
+    "sense": "Afandi Ismail. Samurai intip Kostas. Sukan, 1997",
+    "source_author": "Afandi Ismail",
+    "source_work": "Samurai intip Kostas",
+    "source_category": "Sukan",
+    "source_year": 1997,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=90011-0-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "YAMAMOTO: Saya gembira prestasi mereka sekarang.",
+    "source_full_context": "YAMAMOTO: Saya gembira prestasi mereka sekarang.",
+    "malay": "YAMAMOTO: Saya gembira prestasi mereka sekarang.",
+    "segmented": "YAMAMOTO Saya gembira prestasi mereka sekarang",
+    "gloss": "Yamamoto 1SG happy performance 3PL now",
+    "tokens": [
+      {
+        "form": "YAMAMOTO",
+        "gloss": "Yamamoto"
+      },
+      {
+        "form": "Saya",
+        "gloss": "1SG"
+      },
+      {
+        "form": "gembira",
+        "gloss": "happy"
+      },
+      {
+        "form": "prestasi",
+        "gloss": "performance"
+      },
+      {
+        "form": "mereka",
+        "gloss": "3PL"
+      },
+      {
+        "form": "sekarang",
+        "gloss": "now"
+      }
+    ],
+    "translation_zh_project": "山本：我对他们现在的表现感到高兴。",
+    "experiencer": "Saya；引语中显现，无显性标记",
+    "target": "prestasi mereka sekarang；表现／当前表现状态 NP",
+    "content_type": "EVENT_STATE",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "HAPPY–状态／结果候选，B；短体育引语，目标关联明确，事件类型仍宽。",
+    "analysis_note": "短引语中体验者 Saya 明确，目标名词 prestasi 与 gembira 直接相邻。表现可作表现状态，也可概括近期成绩；保留事件／状态宽标签，不提升为确定的事件名物化。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/happy/candidates/korpus_90011_0_F.txt",
+    "source_local_html": "gap_audit_20261119/happy/candidates/korpus_90011_0_F.html"
+  },
+  {
+    "id": "MY-KORPUS-11",
+    "display_id": "MY34",
+    "source_id": "dbp_korpus",
+    "entry": "gemar",
+    "query": "gemar",
+    "locator": "48791-0-F",
+    "dictionary": "Korpus DBP",
+    "sense": "Mengenang penyair Amir Hamzah. Sastera dan Budaya, 1998",
+    "source_author": "",
+    "source_work": "Mengenang penyair Amir Hamzah",
+    "source_category": "Sastera dan Budaya",
+    "source_year": 1998,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=48791-0-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Penyair Pujangga Baru seperti Sanusi Pane atau JE Tatengkeng, sangat gemar akan bentuk soneta dari Barat yang disenangi Angkatan 80-an di Belanda.",
+    "source_full_context": "Penyair Pujangga Baru seperti Sanusi Pane atau JE Tatengkeng, sangat gemar akan bentuk soneta dari Barat yang disenangi Angkatan 80-an di Belanda.",
+    "malay": "Penyair Pujangga Baru seperti Sanusi Pane atau JE Tatengkeng, sangat gemar akan bentuk soneta dari Barat yang disenangi Angkatan 80-an di Belanda.",
+    "segmented": "Penyair Pujangga Baru seperti Sanusi Pane atau JE Tatengkeng sangat gemar akan bentuk soneta dari Barat yang disenangi Angkatan 80-an di Belanda",
+    "gloss": "poet Pujangga New such.as Sanusi Pane or JE Tatengkeng very fond AKAN form sonnet from West REL like.PASS generation 80-AN LOC Netherlands",
+    "tokens": [
+      {
+        "form": "Penyair",
+        "gloss": "poet"
+      },
+      {
+        "form": "Pujangga",
+        "gloss": "Pujangga"
+      },
+      {
+        "form": "Baru",
+        "gloss": "New"
+      },
+      {
+        "form": "seperti",
+        "gloss": "such.as"
+      },
+      {
+        "form": "Sanusi",
+        "gloss": "Sanusi"
+      },
+      {
+        "form": "Pane",
+        "gloss": "Pane"
+      },
+      {
+        "form": "atau",
+        "gloss": "or"
+      },
+      {
+        "form": "JE",
+        "gloss": "JE"
+      },
+      {
+        "form": "Tatengkeng",
+        "gloss": "Tatengkeng"
+      },
+      {
+        "form": "sangat",
+        "gloss": "very"
+      },
+      {
+        "form": "gemar",
+        "gloss": "fond"
+      },
+      {
+        "form": "akan",
+        "gloss": "AKAN"
+      },
+      {
+        "form": "bentuk",
+        "gloss": "form"
+      },
+      {
+        "form": "soneta",
+        "gloss": "sonnet"
+      },
+      {
+        "form": "dari",
+        "gloss": "from"
+      },
+      {
+        "form": "Barat",
+        "gloss": "West"
+      },
+      {
+        "form": "yang",
+        "gloss": "REL"
+      },
+      {
+        "form": "disenangi",
+        "gloss": "like.PASS"
+      },
+      {
+        "form": "Angkatan",
+        "gloss": "generation"
+      },
+      {
+        "form": "80-an",
+        "gloss": "80-AN"
+      },
+      {
+        "form": "di",
+        "gloss": "LOC"
+      },
+      {
+        "form": "Belanda",
+        "gloss": "Netherlands"
+      }
+    ],
+    "translation_zh_project": "新文学诗人 Sanusi Pane 或 JE Tatengkeng 等人，很喜欢荷兰 80 年代诗人所青睐的西方十四行诗形式。",
+    "experiencer": "Penyair Pujangga Baru seperti Sanusi Pane atau JE Tatengkeng；显现，无显性标记",
+    "target": "bentuk soneta dari Barat；诗歌形式／作品类型实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-AKAN",
+    "semantic_assessment": "LIKE–实体，A（作品形式义）。",
+    "analysis_note": "外层框架是 gemar akan；Y 是十四行诗形式这一作品／体裁实体，不是创作或阅读事件。内嵌关系从句 yang disenangi ... 不改变目标谓词的外层框架。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/like/positive_snapshots/gemar_48791-0-F.txt",
+    "source_local_html": "gap_audit_20261119/like/positive_snapshots/gemar_48791-0-F.html"
+  },
+  {
+    "id": "MY-KORPUS-12",
+    "display_id": "MY35",
+    "source_id": "dbp_korpus",
+    "entry": "gemar",
+    "query": "gemar",
+    "locator": "118069-0-F",
+    "dictionary": "Korpus DBP",
+    "sense": "AMER HAMZAH L KADIR. Mengukir Larut. Sastera, 2016",
+    "source_author": "AMER HAMZAH L KADIR",
+    "source_work": "Mengukir Larut",
+    "source_category": "Sastera",
+    "source_year": 2016,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=118069-0-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "“Sebenarnya saya tidak gemar sangat dengan perjudian dan candu.",
+    "source_full_context": "“Sebenarnya saya tidak gemar sangat dengan perjudian dan candu.",
+    "malay": "“Sebenarnya saya tidak gemar sangat dengan perjudian dan candu.",
+    "segmented": "Sebenarnya saya tidak gemar sangat dengan perjudian dan candu",
+    "gloss": "actually 1SG NEG fond very DENGAN gambling and opium",
+    "tokens": [
+      {
+        "form": "Sebenarnya",
+        "gloss": "actually"
+      },
+      {
+        "form": "saya",
+        "gloss": "1SG"
+      },
+      {
+        "form": "tidak",
+        "gloss": "NEG"
+      },
+      {
+        "form": "gemar",
+        "gloss": "fond"
+      },
+      {
+        "form": "sangat",
+        "gloss": "very"
+      },
+      {
+        "form": "dengan",
+        "gloss": "DENGAN"
+      },
+      {
+        "form": "perjudian",
+        "gloss": "gambling"
+      },
+      {
+        "form": "dan",
+        "gloss": "and"
+      },
+      {
+        "form": "candu",
+        "gloss": "opium"
+      }
+    ],
+    "translation_zh_project": "“其实我很不喜欢赌博和鸦片。”",
+    "experiencer": "saya；显现，无显性标记",
+    "target": "perjudian dan candu；赌博事件与鸦片实体并列",
+    "content_type": "EVENT_AND_ENTITY_COORDINATION",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-DENGAN＋并列 NP",
+    "semantic_assessment": "LIKE–事件／实体并列，B；否定偏好语境。",
+    "analysis_note": "同一个 dengan 短语并列 perjudian（赌博活动）与 candu（鸦片实体），只将前项记作事件候选，不能把整个并列项说成纯事件。弹窗文本为带引号的引语片段，原样保留。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/like/positive_snapshots/gemar_118069-0-F.txt",
+    "source_local_html": "gap_audit_20261119/like/positive_snapshots/gemar_118069-0-F.html"
+  },
+  {
+    "id": "MY-KORPUS-13",
+    "display_id": "MY36",
+    "source_id": "dbp_korpus",
+    "entry": "mengasihi",
+    "query": "mengasihi",
+    "locator": "116883-1-F",
+    "dictionary": "Korpus DBP",
+    "sense": "SHARIFAH ABD.RAHMAN. ANTOLOGI SEUNTAI KASIH SECEBIS HARAPAN. Sastera, 2013",
+    "source_author": "SHARIFAH ABD.RAHMAN",
+    "source_work": "ANTOLOGI SEUNTAI KASIH SECEBIS HARAPAN",
+    "source_category": "Sastera",
+    "source_year": 2013,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=116883-1-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Baginda sangat mengasihi akan isteri keduanya dan kedua-dua anakandanya itu.",
+    "source_full_context": "Baginda sangat mengasihi akan isteri keduanya dan kedua-dua anakandanya itu.",
+    "malay": "Baginda sangat mengasihi akan isteri keduanya dan kedua-dua anakandanya itu.",
+    "segmented": "Baginda sangat mengasihi akan isteri kedua-nya dan kedua-dua anakanda-nya itu",
+    "gloss": "HIS.MAJESTY very love AKAN wife second-3SG.POSS and both royal.child-3SG.POSS DEM",
+    "tokens": [
+      {
+        "form": "Baginda",
+        "gloss": "HIS.MAJESTY"
+      },
+      {
+        "form": "sangat",
+        "gloss": "very"
+      },
+      {
+        "form": "mengasihi",
+        "gloss": "love"
+      },
+      {
+        "form": "akan",
+        "gloss": "AKAN"
+      },
+      {
+        "form": "isteri",
+        "gloss": "wife"
+      },
+      {
+        "form": "kedua-nya",
+        "gloss": "second-3SG.POSS"
+      },
+      {
+        "form": "dan",
+        "gloss": "and"
+      },
+      {
+        "form": "kedua-dua",
+        "gloss": "both"
+      },
+      {
+        "form": "anakanda-nya",
+        "gloss": "royal.child-3SG.POSS"
+      },
+      {
+        "form": "itu",
+        "gloss": "DEM"
+      }
+    ],
+    "translation_zh_project": "陛下很疼爱他的第二位妻子和那两位王子／公主。",
+    "experiencer": "Baginda；显现，无显性标记",
+    "target": "isteri keduanya dan kedua-dua anakandanya itu；人物实体并列 NP",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-AKAN",
+    "semantic_assessment": "LOVE–人物实体，B；叙事／较旧式书面语中的介词用法。",
+    "analysis_note": "完整句有显现 E 和 akan 标记的人物 Y，可填表面 LOVE–实体／AKAN 格。语料来自文学类文本；保留该文体限制，不把它推成现代口语常规，也不与裸 mengasihi 自由交替。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/love/candidate_sentences.json",
+    "source_local_html": null,
+    "source_response_html_sha256": "b6ca254af9b586298a8aac5d3ae95a5374447ad8bc10b826602c1164c197d0e3"
+  },
+  {
+    "id": "MY-KORPUS-14",
+    "display_id": "MY37",
+    "source_id": "dbp_korpus",
+    "entry": "senang",
+    "query": "senang",
+    "locator": "97832-9-F",
+    "dictionary": "Korpus DBP",
+    "sense": "ROSNANI SABLEE. MENITI ONAK DI BAWAH BAYU. Sastera, 1992",
+    "source_author": "ROSNANI SABLEE",
+    "source_work": "MENITI ONAK DI BAWAH BAYU",
+    "source_category": "Sastera",
+    "source_year": 1992,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97832-9-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "\"Dayang senang dengan Jef, tapi kita berbeza.\"",
+    "source_full_context": "\"Dayang senang dengan Jef, tapi kita berbeza.\"",
+    "malay": "\"Dayang senang dengan Jef, tapi kita berbeza.\"",
+    "segmented": "Dayang senang dengan Jef tapi kita berbeza",
+    "gloss": "Dayang happy DENGAN Jef but 1PL different",
+    "tokens": [
+      {
+        "form": "Dayang",
+        "gloss": "Dayang"
+      },
+      {
+        "form": "senang",
+        "gloss": "happy"
+      },
+      {
+        "form": "dengan",
+        "gloss": "DENGAN"
+      },
+      {
+        "form": "Jef",
+        "gloss": "Jef"
+      },
+      {
+        "form": "tapi",
+        "gloss": "but"
+      },
+      {
+        "form": "kita",
+        "gloss": "1PL"
+      },
+      {
+        "form": "berbeza",
+        "gloss": "different"
+      }
+    ],
+    "translation_zh_project": "Dayang 喜欢／满意于 Jef，不过我们不一样。",
+    "experiencer": "Dayang；显现，无显性标记",
+    "target": "Jef；人物实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-DENGAN",
+    "semantic_assessment": "HAPPY／LIKE／人际接纳重叠候选，B。",
+    "analysis_note": "这是 senang dengan 人物实体的完整句。可读作对 Jef 感到满意／喜欢，也可能是关系接纳；因为 senang 不限于高兴义，作为 HAPPY 实体格候选列入而不作确定正例。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/happy/candidates/korpus_97832_9_F.txt",
+    "source_local_html": "gap_audit_20261119/happy/candidates/korpus_97832_9_F.html"
+  },
+  {
+    "id": "MY-KORPUS-15",
+    "display_id": "MY38",
+    "source_id": "dbp_korpus",
+    "entry": "mengingini",
+    "query": "mengingini",
+    "locator": "42262-0-F",
+    "dictionary": "Korpus DBP",
+    "sense": "Politik wang dan ugutan. Rencana, 1995",
+    "source_author": "",
+    "source_work": "Politik wang dan ugutan",
+    "source_category": "Rencana",
+    "source_year": 1995,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=42262-0-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Penyokong-penyokong calon yang mencabar ketua bahagian mengingini perubahan kepemimpinan yang bertanggungjawab, demokratik dan bersih.",
+    "source_full_context": "Penyokong-penyokong calon yang mencabar ketua bahagian mengingini perubahan kepemimpinan yang bertanggungjawab, demokratik dan bersih.",
+    "malay": "Penyokong-penyokong calon yang mencabar ketua bahagian mengingini perubahan kepemimpinan yang bertanggungjawab, demokratik dan bersih.",
+    "segmented": "Penyokong-penyokong calon yang mencabar ketua bahagian mengingini perubahan kepemimpinan yang bertanggungjawab demokratik dan bersih",
+    "gloss": "supporter-REDUP candidate REL challenge head division desire change leadership REL responsible democratic and clean",
+    "tokens": [
+      {
+        "form": "Penyokong-penyokong",
+        "gloss": "supporter-REDUP"
+      },
+      {
+        "form": "calon",
+        "gloss": "candidate"
+      },
+      {
+        "form": "yang",
+        "gloss": "REL"
+      },
+      {
+        "form": "mencabar",
+        "gloss": "challenge"
+      },
+      {
+        "form": "ketua",
+        "gloss": "head"
+      },
+      {
+        "form": "bahagian",
+        "gloss": "division"
+      },
+      {
+        "form": "mengingini",
+        "gloss": "desire"
+      },
+      {
+        "form": "perubahan",
+        "gloss": "change"
+      },
+      {
+        "form": "kepemimpinan",
+        "gloss": "leadership"
+      },
+      {
+        "form": "yang",
+        "gloss": "REL"
+      },
+      {
+        "form": "bertanggungjawab",
+        "gloss": "responsible"
+      },
+      {
+        "form": "demokratik",
+        "gloss": "democratic"
+      },
+      {
+        "form": "dan",
+        "gloss": "and"
+      },
+      {
+        "form": "bersih",
+        "gloss": "clean"
+      }
+    ],
+    "translation_zh_project": "挑战区部主席的候选人支持者希望领导层发生负责任、民主而清廉的变化。",
+    "experiencer": "Penyokong-penyokong calon yang mencabar ketua bahagian；显现，无显性标记",
+    "target": "perubahan kepemimpinan yang bertanggungjawab, demokratik dan bersih；领导变化／状态事件 NP",
+    "content_type": "EVENT_STATE",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "WANT–事件／状态，B；变化过程与期望的领导层状态都可进入理解。",
+    "analysis_note": "完整主句中体验者 NP 明确，mengingini 后为裸名词 NP。perubahan kepemimpinan 指领导变化，可强调过程也可强调期望结果；此例补充 MY31 的战争事件，但两者的语义类型并不完全相同。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/want/positive_snapshots/mengingini_42262-0-F.txt",
+    "source_local_html": "gap_audit_20261119/want/positive_snapshots/mengingini_42262-0-F.html"
+  },
+  {
+    "id": "MY-KORPUS-16",
+    "display_id": "MY39",
+    "source_id": "dbp_korpus",
+    "entry": "mengingini",
+    "query": "mengingini",
+    "locator": "119421-0-F",
+    "dictionary": "Korpus DBP",
+    "sense": "BAHARUDDIN KAHAR. Capa Rengat Gulai Rawo. Umum, 2021",
+    "source_author": "BAHARUDDIN KAHAR",
+    "source_work": "Capa Rengat Gulai Rawo",
+    "source_category": "Umum",
+    "source_year": 2021,
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119421-0-F",
+    "source_type": "published written corpus; complete sentence",
+    "access_date": "2026-11-19",
+    "source_excerpt": "Kim terlalu mengingini anak.",
+    "source_full_context": "Kim terlalu mengingini anak.",
+    "malay": "Kim terlalu mengingini anak.",
+    "segmented": "Kim terlalu mengingini anak",
+    "gloss": "Kim too.much desire child",
+    "tokens": [
+      {
+        "form": "Kim",
+        "gloss": "Kim"
+      },
+      {
+        "form": "terlalu",
+        "gloss": "too.much"
+      },
+      {
+        "form": "mengingini",
+        "gloss": "desire"
+      },
+      {
+        "form": "anak",
+        "gloss": "child"
+      }
+    ],
+    "translation_zh_project": "Kim 非常想要一个孩子。",
+    "experiencer": "Kim；显现，无显性标记",
+    "target": "anak；人物／亲属实体",
+    "content_type": "ENTITY",
+    "realization": "NP",
+    "flagging": "E-Ø；Y-NP-Ø",
+    "semantic_assessment": "WANT–实体，A。",
+    "analysis_note": "完整短句中体验者 Kim 和人物实体 Y 都显现，词形是 mengingini。人物可指期望拥有的孩子，不凭语用推成生育事件。",
+    "restoration_note": "完整句照录；按目标谓词及其外层 Y 分析。",
+    "comparison_eligible": null,
+    "semantic_node_final": null,
+    "source_local_text": "gap_audit_20261119/want/positive_snapshots/mengingini_119421-0-F.txt",
+    "source_local_html": "gap_audit_20261119/want/positive_snapshots/mengingini_119421-0-F.html"
+  }
+]

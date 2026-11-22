@@ -1,0 +1,28 @@
+[
+  {
+    "id": "TB17",
+    "source_id": "tournadre2003",
+    "print_page": 282,
+    "pdf_page": 269,
+    "page_image": "manual_page_images/crop_269_detail.png",
+    "first_round": {
+      "transcription": "ཨང་དང་པོ་ཐོབ་པ་དེར་དགའ་པོ་བྱུང་།",
+      "wylie_project": "ang dang po thob pa der dga' po byung",
+      "experiencer": {
+        "text": "省略（来源英译me）",
+        "flagging": "UNEXPRESSED",
+        "grammatical_relation": "未作独立句法诊断；省略者不据助动词补出NP"
+      }
+    },
+    "corrected": {
+      "transcription": "ཨང་དང་པོ་ཐོབ་པ་དེར་ང་དགའ་པོ་བྱུང་།",
+      "wylie_project": "ang dang po thob pa der nga dga' po byung",
+      "experiencer": {
+        "text": "ང་ nga",
+        "flagging": "ZERO",
+        "grammatical_relation": "显现的体验者NP；不由零标记直接指派主语"
+      }
+    },
+    "reason": "原页de-r后有明确nga，首轮及第一版gloss审核漏转；本轮直接看图修正"
+  }
+]

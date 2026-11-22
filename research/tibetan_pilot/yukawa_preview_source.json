@@ -1,0 +1,19 @@
+{
+  "name": "yukawa_preview",
+  "requested_url": "https://soas-repository.worktribe.com/preview/420018/Yukawa%201975%20final.pdf",
+  "attempts": [
+    {
+      "proxy": null,
+      "status": 403,
+      "url": "https://soas-repository.worktribe.com/preview/420018/Yukawa%201975%20final.pdf",
+      "challenge_or_empty": true
+    },
+    {
+      "proxy": "http://127.0.0.1:7897",
+      "status": 403,
+      "url": "https://soas-repository.worktribe.com/preview/420018/Yukawa%201975%20final.pdf",
+      "challenge_or_empty": true
+    }
+  ],
+  "success": false
+}

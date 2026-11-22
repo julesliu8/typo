@@ -1,0 +1,18 @@
+{
+  "name": "bing_textbook",
+  "requested_url": "https://www.bing.com/search?q=%22Bartee%22+%22Lhasa%22+pdf",
+  "final_url": "https://cn.bing.com/search?q=%22Bartee%22+%22Lhasa%22+pdf",
+  "accessed_utc": "2026-11-17T15:39:07.260997+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 100468,
+  "sha256": "a67e878a49a549b3c7f0598930b15feecf72d4eab85fa025b2c0675302cdaadf",
+  "file": "bing_textbook.html",
+  "attempts": [
+    {
+      "proxy": null,
+      "status": 200,
+      "url": "https://cn.bing.com/search?q=%22Bartee%22+%22Lhasa%22+pdf"
+    }
+  ]
+}

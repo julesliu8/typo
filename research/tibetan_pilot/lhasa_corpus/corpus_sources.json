@@ -1,0 +1,106 @@
+[
+  {
+    "id": "tibet_student_corpus",
+    "name": "Tibet Student Corpus (TSC)",
+    "variety": "Lhasa-region dialect, explicitly described as the Lhasa dialect",
+    "collection": {
+      "period": "2010-2011",
+      "location": "Lhasa, Tibet University / Tibetan Academy of Social Sciences",
+      "speakers": 8,
+      "speaker_profile": "Four dyads; ages 21-29; native speakers of the Lhasa-region dialect",
+      "duration": "4 hours 8 minutes in the dissertation's second collection phase; the 2024 paper reports approximately 4 hours",
+      "word_count": "approximately 26,000, as reported in the 2024 paper",
+      "method": "Semi-guided conversations with prompts about plans, opinions, dreams, and internal states/emotions including joy, fear, suffering, and surprise"
+    },
+    "access": {
+      "publication_examples": "Publicly cited Wylie examples are included in the dissertation and 2024 handout",
+      "full_transcript_and_recordings": "Not publicly available in the sources checked. The dissertation says the complete TSC is anonymous and confidential to protect participants still living in the Tibet Autonomous Region.",
+      "status": "Not a downloadable corpus for systematic full-text search; use cited excerpts only unless the author grants authorized access"
+    },
+    "sources": [
+      {
+        "citation": "Mélac, Éric. 2014. L'évidentialité en anglais - approche contrastive à partir d'un corpus anglais-tibétain. PhD dissertation, Université Sorbonne Nouvelle - Paris 3. NNT 2014PA030172.",
+        "url": "https://theses.hal.science/tel-01230545v1",
+        "local_file": "source/melac_2014_thesis.pdf",
+        "license": "No open reuse license identified in the deposited thesis PDF; cite the source and do not redistribute the full document as project data."
+      },
+      {
+        "citation": "Mélac, Éric & Jan Nuyts. 2024. A corpus study of egophoric markers in spoken Lhasa Tibetan. 57th Annual Meeting of the Societas Linguistica Europaea, Helsinki.",
+        "url": "https://hal.science/hal-04859410",
+        "pdf_url": "https://hal.science/hal-04859410/document",
+        "local_file": "source/melac_nuyts_2024_egophoricity.pdf",
+        "license": "CC BY 4.0 for this handout only; this does not license the underlying TSC"
+      }
+    ],
+    "published_hits": {
+      "examples_included": 6,
+      "distinct_clauses_included": 7,
+      "note": "Six dissertation example numbers are represented. Example (97) contains two linked clauses. These are published excerpts, not a substitute for the full corpus."
+    }
+  },
+  {
+    "id": "nict_tib1",
+    "name": "NICT-Tib1",
+    "variety": "Lhasa dialect; native speakers who regularly use the dialect",
+    "collection": {
+      "speakers": 20,
+      "speaker_profile": "8 men and 12 women, ages 15-30",
+      "duration": "33.5 hours",
+      "method": "Reading a Tibetan news manuscript; audio plus Kaldi-style transcription files"
+    },
+    "license": "CC BY 4.0, according to the project README",
+    "size": "Approximately 3.0 GB compressed",
+    "status": "The GitHub repository contains documentation only, not corpus files. The approximately 3 GB archive includes Kaldi-format labels and audio, but the NICT release page currently redirects to maintenance; neither transcript nor audio was retrieved. The read-speech design is not spontaneous conversation.",
+    "url": "https://github.com/halspeech/NICT-Tib1",
+    "download_page": "https://ast-astrec.nict.go.jp/en/release/NICT-Tib1/",
+    "citation": "Soky, Kak, Zhuo Gong & Sheng Li. 2022. NICT-Tib1: A Public Speech Corpus of Lhasa Dialect for Benchmarking Tibetan Language Speech Recognition Systems. O-COCOSDA. DOI: 10.1109/O-COCOSDA202257103.2022.9997917."
+  },
+  {
+    "id": "xbmu_bo_lhasa31",
+    "name": "XBMU-bo-Lhasa31",
+    "variety": "Dataset described as Lhasa-dialect Tibetan",
+    "collection": {
+      "speakers": 51,
+      "duration": "31.61 hours",
+      "samples": 24289,
+      "mean_sample_duration": "4.68 seconds",
+      "size": "2.68 GB",
+      "method": "Audio and one-to-one transcript, segmented and checked by sentence; text is primarily selected news-domain material"
+    },
+    "license": "CC BY-NC-SA 4.0 for the dataset record",
+    "status": "The public ScienceDB record exposes a 2.68 GiB ZIP archive. The 4.8 MB transcript is inside the ZIP; standalone retrieval returned 404 and the complete archive was not downloaded, so it was not searchable in this pass. Its news-reading domain is not conversational psychological-predicate evidence.",
+    "dataset_url": "https://www.scidb.cn/detail?dataSetId=bdd9e8849a584d7d9152163022e58c6c",
+    "doi": "https://doi.org/10.57760/sciencedb.j00001.01539",
+    "article": "https://doi.org/10.11922/11-6035.csd.2025.0122.zh",
+    "citation": "Ma, Like, Guanyu Li, Chenyu Xie, Qian Sun & Yuhao Guo. 2026. XBMU-bo-Lhasa31: A dataset of speech recognition for the Lhasa Dialect of Tibetan. China Scientific Data 11(1). DOI: 10.11922/11-6035.csd.2025.0122.zh."
+  },
+  {
+    "id": "sprigg_1954_lhasa_speaking_style",
+    "name": "R. K. Sprigg 1954, Verbal Phrases in Lhasa Tibetan (I-III)",
+    "kind": "Published single-speaker utterance source; not a corpus",
+    "variety": "Lhasa speaking style",
+    "collection": {
+      "speakers": 1,
+      "speaker_profile": "Righdzin dBanpo, Lhasa-born, age 29; other Tibetans reportedly considered his style somewhat bookish",
+      "method": "Selected speaking-style utterances from conversations and volunteered material; reading and quoting style excluded"
+    },
+    "status": "The three phonetic/prosodic papers were retrieved and checked. No checkable example of the target psychological predicates was found in searchable text; many Tibetan-script examples are not extractable or glossed. Not counted as a usable psych-predicate corpus.",
+    "license": "1954 SOAS copyright notice; no open reuse license identified",
+    "sources": [
+      "https://doi.org/10.1017/S0041977X00143526",
+      "https://doi.org/10.1017/S0041977X00106007",
+      "https://doi.org/10.1017/S0041977X00086869"
+    ],
+    "page_checked": "Part I, p. 134"
+  },
+  {
+    "id": "cheng_2022_pa_nominalization",
+    "name": "Jie Cheng 2022, The ambiguity with pa-nominalization in Lhasa Tibetan",
+    "kind": "Potentially relevant paper; not a corpus",
+    "variety": "Lhasa Tibetan",
+    "status": "The abstract confirms event and participant readings for -pa clauses, but the full text was not retrieved in this pass and no psychological predicate was verified. Do not count as a source of examples until checked.",
+    "license": "Crossref metadata reports CC BY 4.0; the publisher full text was blocked or timed out",
+    "url": "https://doi.org/10.1075/lali.00118.che",
+    "citation": "Cheng, Jie. 2022. The ambiguity with pa-nominalization in Lhasa Tibetan: A marker-centered account. Language and Linguistics 23(4): 644-679."
+  }
+]

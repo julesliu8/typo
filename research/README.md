@@ -6,6 +6,8 @@ PDF、网页、抽取文本、来源 JSON 和脚本按原采集批次保留，�
 
 |采集目录|内容|状态|
 |---|---|---|
+|[tibetan_pilot](tibetan_pilot/README.md)|藏语教材例句、TSC公开论文摘引及拉萨朗读新闻语料目录|本机导入；教材表25条（19条严格拉萨）；另有6个TSC例号／7个分句，原始转写保密；总量与语体不足以支持藏语系统研究，新闻朗读单独记录|
+|[malay_pilot](malay_pilot/README.md)|马来语39条逐例数据、DBP词条／索引、Korpus短句与完整句核读记录、gloss、逐格抽样审查及资源评估|[逐例主文](../02_语言材料/马来语/马来语心理谓词_实体事件构式_例句与标注.md)参照日语稿；本轮增11条；已补到 LIKE、LOVE活动对象和WANT实体／事件；HAPPY实体仍是语义重叠候选；未检得不等于罕见；Chung／Goddard目标正文与会话转写尚未取得|
 |[amharic_pilot](amharic_pilot/README.md)|阿姆哈拉语PDF、OCR、核页图、27条证据、来源和形式分组|第一轮19条NP形式进入比较；Mouton已读部分正文，八节点未齐|
 |[japanese_pilot](japanese_pilot/)|日语词典、语法论文、实际用例、BivalTyp 摘录及核页图|当前语言材料|
 |[finnish_pilot](finnish_pilot/)|芬兰语官方语法、网页、逐例数据、格框架分组及生成器|当前语言材料|

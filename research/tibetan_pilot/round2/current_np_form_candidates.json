@@ -1,0 +1,839 @@
+[
+  {
+    "id": "TB01",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 81,
+    "pdf_page": 83,
+    "source_location": "II.A.1",
+    "page_image": "page_images/pdf_083.png",
+    "transcription": "ང་མོག་མོག་དགོས།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "nga mog mog dgos",
+    "source_translation_en": "I want steamed dumplings",
+    "translation_zh": "我想要蒸饺。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "1SG dumpling want",
+    "lexeme": "dgos",
+    "semantic_family_working": "WANT",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "མོག་མོག་ mog mog",
+      "flagging": "ZERO",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "原页体验者后没有la；不为整齐框架擅自补入。食物为实体，不重释为吃。",
+    "gloss_first_round": "1SG | dumplings | want",
+    "segmentation_project": "nga mog_mog dgos",
+    "gloss_notes_round2": "mog mog 合作词汇单位“饺子”；E 和 Y 均无显性格标记，不补 la；实体不改释为吃的事件。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB02",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 81,
+    "pdf_page": 83,
+    "source_location": "II.A.2",
+    "page_image": "page_images/pdf_083.png",
+    "transcription": "ཁྱེད་རང་ལ་ག་རེ་དགོས།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "khyed rang la ga re dgos",
+    "source_translation_en": "What do you want?",
+    "translation_zh": "你想要什么？",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "2SG.HON LA what want",
+    "lexeme": "dgos",
+    "semantic_family_working": "WANT",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ཁྱེད་རང་ལ་ khyed rang la",
+      "flagging": "la",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "ག་རེ་ ga re",
+      "flagging": "ZERO",
+      "realization": "NP",
+      "content_type": "INTERROGATIVE_UNRESOLVED",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "疑问代词Y，内容未确定；不能用来填ENTITY或EVENT节点。",
+    "gloss_first_round": "2SG.HON LA | what | want",
+    "segmentation_project": "khyed_rang la ga_re dgos",
+    "gloss_notes_round2": "khyed rang 和 ga re 各作一个多音节词汇单位；la 独立显现。疑问代词的内容未确定，gloss 不把它归为实体或事件。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB03",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 81,
+    "pdf_page": 83,
+    "source_location": "II.A.3",
+    "page_image": "page_images/pdf_083.png",
+    "transcription": "ཁོང་ལ་ཆང་དགོས་རེད།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "khong la chang dgos red",
+    "source_translation_en": "He wants some beer",
+    "translation_zh": "他想要一些酒。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "3SG LA barley.beer want AUX.ASSERT",
+    "lexeme": "dgos",
+    "semantic_family_working": "WANT",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ཁོང་ལ་ khong la",
+      "flagging": "la",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "ཆང་ chang",
+      "flagging": "ZERO",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "来源英译beer，chang为青稞酒；red另记为谓词末成分，不是名词标记。",
+    "gloss_first_round": "3SG LA | barley.beer | want AUX",
+    "segmentation_project": "khong la chang dgos red",
+    "gloss_notes_round2": "red 本轮标AUX.ASSERT，不据此添加人称一致；chang 译“青稞酒”，与原译 beer 对应。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB04",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 131,
+    "pdf_page": 133,
+    "source_location": "I.A.2",
+    "page_image": "page_images/pdf_133.png",
+    "transcription": "ང་ཐུག་པ་དགོས་ཡོད།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "nga thug pa dgos yod",
+    "source_translation_en": "I want some noodle soup",
+    "translation_zh": "我想要一些面汤。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "1SG noodle.soup want AUX.EGO",
+    "lexeme": "dgos",
+    "semantic_family_working": "WANT",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "ཐུག་པ་ thug pa",
+      "flagging": "ZERO",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "原页E无la，保留dgos yod原形，不与TB01差异静默归一。",
+    "gloss_first_round": "1SG | noodle.soup | want AUX",
+    "segmentation_project": "nga thug_pa dgos yod",
+    "gloss_notes_round2": "thug pa 为词汇化食物名，其中 pa 不作名物化；yod 本轮标AUX.EGO。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB05",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 131,
+    "pdf_page": 133,
+    "source_location": "I.A.3",
+    "page_image": "page_images/pdf_133.png",
+    "transcription": "ཁོང་ལ་ཆང་དཀར་ཡོལ་གང་དགོས་རེད།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "khong la chang dkar yol gang dgos red",
+    "source_translation_en": "He wants a cup/bowl of barley beer",
+    "translation_zh": "他想要一杯／碗青稞酒。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "3SG LA barley.beer porcelain.cup full want AUX.ASSERT",
+    "lexeme": "dgos",
+    "semantic_family_working": "WANT",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ཁོང་ལ་ khong la",
+      "flagging": "la",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "ཆང་དཀར་ཡོལ་གང་ chang dkar yol gang",
+      "flagging": "ZERO",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "量词／容器结构属Y内部，外层Y仍无格标记。",
+    "gloss_first_round": "3SG LA | barley.beer porcelain.cup one.full | want AUX",
+    "segmentation_project": "khong la chang dkar_yol gang dgos red",
+    "gloss_notes_round2": "dkar yol 为容器词；gang 为“满”，与容器组合给出“满满一杯／碗”的数量读法，不凭英文 a 添加未显现的数词。容器结构在 Y 内部。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB06",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 131,
+    "pdf_page": 133,
+    "source_location": "I.A.4",
+    "page_image": "page_images/pdf_133.png",
+    "transcription": "ང་ཤ་མ་དགོས།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "nga sha ma dgos",
+    "source_translation_en": "I don't want meat",
+    "translation_zh": "我不想要肉。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "1SG meat NEG want",
+    "lexeme": "dgos",
+    "semantic_family_working": "WANT",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "ཤ་ sha",
+      "flagging": "ZERO",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "否定与ma原形保留；肉为实体。",
+    "gloss_first_round": "1SG | meat | NEG want",
+    "segmentation_project": "nga sha ma dgos",
+    "gloss_notes_round2": "ma 保留独立否定词；肉为实体 Y。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB07",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 131,
+    "pdf_page": 133,
+    "source_location": "I.A.1",
+    "page_image": "page_images/pdf_133.png",
+    "transcription": "ཁྱེད་རང་ག་རེ་དགོས་ཡོད།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "khyed rang ga re dgos yod",
+    "source_translation_en": "What do you want?",
+    "translation_zh": "你想要什么？",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "2SG.HON what want AUX.EGO",
+    "lexeme": "dgos",
+    "semantic_family_working": "WANT",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ཁྱེད་རང་ khyed rang",
+      "flagging": "ZERO",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "ག་རེ་ ga re",
+      "flagging": "ZERO",
+      "realization": "NP",
+      "content_type": "INTERROGATIVE_UNRESOLVED",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "与TB02同一教材有la／零E两种表形，末尾也不同；尚未证明可自由交替或排除教材简化因素。",
+    "gloss_first_round": "2SG.HON | what | want AUX",
+    "segmentation_project": "khyed_rang ga_re dgos yod",
+    "gloss_notes_round2": "本句 E 后无 la，不能为对齐 TB02 而补入；疑问 Y 的内容未定。TB02 与本句还有末尾结构差异，不由 gloss 宣称自由交替。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB08",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 82,
+    "pdf_page": 84,
+    "source_location": "Dialogue Two，Anna末句；英译p83",
+    "page_image": "page_images/pdf_084.png",
+    "transcription": "ཡོང་ང་། ང་མོག་མོག་ལ་དགའ་པོ་ཞེ་དྲགས་ཡོད།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "yong nga / nga mog mog la dga' po zhe drags yod",
+    "source_translation_en": "Sure, I like momos very much.",
+    "translation_zh": "好的，我非常喜欢饺子。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "sure 1SG dumpling LA fond very AUX.EGO",
+    "lexeme": "dga' po",
+    "semantic_family_working": "LIKE",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "མོག་མོག་ལ་ mog mog la",
+      "flagging": "la",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "同一食物词mog mog在TB01想要例为零标记，在此喜欢例带la；这是一组可继续核查的语义／框架对照。",
+    "gloss_first_round": "sure | 1SG | dumplings LA | fond very AUX",
+    "segmentation_project": "yong_nga nga mog_mog la dga'_po zhe_drags yod",
+    "gloss_notes_round2": "yong nga 作为来源译为 Sure 的答语单位整体标注，不将其中 nga 当作另一个体验者。原文句界另存于 original_wylie 的斜线。dga’ po、zhe drags 为词汇单位；la 跟在实体 Y 后。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB09",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 87,
+    "pdf_page": 89,
+    "source_location": "Some useful phrases，1",
+    "page_image": "page_images/pdf_089.png",
+    "transcription": "ང་སི་པན་ལ་དགའ་པོ་རང་མེད།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "nga si pan la dga' po rang med",
+    "source_translation_en": "I don't like hot pepper very much",
+    "translation_zh": "我不太喜欢辣椒。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "1SG hot.pepper LA fond LIM NEG.EXIST",
+    "lexeme": "dga' po",
+    "semantic_family_working": "LIKE",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "སི་པན་ལ་ si pan la",
+      "flagging": "la",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "保留原页si pan拼法及rang med；项目不把rang直译成固定程度范畴。原译是“不太喜欢”。",
+    "gloss_first_round": "1SG | hot.pepper LA | fond RANG NEG.EXIST",
+    "segmentation_project": "nga si_pan la dga'_po rang med",
+    "gloss_notes_round2": "保留原页 si pan 拼写。rang 本轮据同教材p112/PDF114的明文说明标LIM。med 是否定存在形式，整句按来源译“不太喜欢”。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB10",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 87,
+    "pdf_page": 89,
+    "source_location": "Some useful phrases，2",
+    "page_image": "page_images/pdf_089.png",
+    "transcription": "ང་སི་པན་ལ་དགའ་པོ་ཡོད།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "nga si pan la dga' po yod",
+    "source_translation_en": "I like hot pepper",
+    "translation_zh": "我喜欢辣椒。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "1SG hot.pepper LA fond AUX.EGO",
+    "lexeme": "dga' po",
+    "semantic_family_working": "LIKE",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "སི་པན་ལ་ si pan la",
+      "flagging": "la",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "",
+    "gloss_first_round": "1SG | hot.pepper LA | fond AUX",
+    "segmentation_project": "nga si_pan la dga'_po yod",
+    "gloss_notes_round2": "si pan、dga’ po 各作为词汇单位；Y 后 la 显现。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB11",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 136,
+    "pdf_page": 138,
+    "source_location": "III.A.2",
+    "page_image": "page_images/pdf_138.png",
+    "transcription": "ག་རེ་རེད་ཟེར་ན་ང་བོད་ལ་དགའ་པོ་ཡོད།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "ga re red zer na nga bod la dga' po yod",
+    "source_translation_en": "Because I like Tibet",
+    "translation_zh": "因为我喜欢西藏。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "what AUX.ASSERT say COND 1SG Tibet LA fond AUX.EGO",
+    "lexeme": "dga' po",
+    "semantic_family_working": "LIKE",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "བོད་ལ་ bod la",
+      "flagging": "la",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "回答“为什么去西藏”；目标dga' po内部对象仍是地方实体NP。整句作原因回答不使bod成为事件从句。",
+    "gloss_first_round": "because | 1SG | Tibet LA | fond AUX",
+    "segmentation_project": "ga_re red zer na nga bod la dga'_po yod",
+    "gloss_notes_round2": "ga re red zer na 是引出原因的公式，逐词为“what RED say COND”，整个公式在语境中对应 Because；不将整个公式压成一个词后仍称逐词 gloss。bod 是地方实体，原因回答的句际作用不改变其类型。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB12",
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 144,
+    "pdf_page": 146,
+    "source_location": "I.B.4",
+    "page_image": "page_images/pdf_146.png",
+    "transcription": "ཁོང་གིས་ངར་དགའ་པོ་བྱེད་ཀྱི་ཡོག་རེད།",
+    "transcription_status": "项目据页图手工转录；无藏文Unicode原文可复制",
+    "wylie_project": "khong gis ngar dga' po byed kyi yog red",
+    "source_translation_en": "He likes me",
+    "translation_zh": "他喜欢我。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "3SG ERG 1SG-R fond do IPFV AUX.YOG AUX.ASSERT",
+    "lexeme": "dga' po byed",
+    "semantic_family_working": "LIKE_BEHAVIOUR_BOUNDARY",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ཁོང་གིས་ khong gis",
+      "flagging": "gis (ERG)",
+      "grammatical_relation": "待句法诊断；不由格形直接认定主语"
+    },
+    "target": {
+      "text": "ངར་ ngar",
+      "flagging": "-r",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象候选"
+    },
+    "scope": "外层NP形式候选；语义及题元地位未最终验收",
+    "notes": "原页为ngar（nga+r），不是零标记；末尾印作yog red，未改为yod red。byed构式位于verbalizer一节，章说明涉及“表现／做出”某状态；意向行为与内在喜欢的关系待核，不能自动当作dga' po静态句的格交替或使役。",
+    "gloss_first_round": "3SG ERG | 1SG.R | fond do IPFV AUX",
+    "segmentation_project": "khong gis nga-r dga'_po byed kyi yog red",
+    "gloss_notes_round2": "将 ngar 切为 nga-r，明确表面 -r；gis 独立标为 ERG，仅为格形式名称，不据此自动认定语义施事。yog 保留原印，未静默改为 yod。kyi 暂按未完成体结构中的连接成分标 IPFV；byed 译 do。此例含 byed，行为义边界需单独保留，不能自动当作静态 dga’ po 的格交替或使役。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "id": "TB17",
+    "language": "Standard Spoken Tibetan (Lhasa-based Central Tibetan)",
+    "source_id": "tournadre2003",
+    "print_page": 282,
+    "pdf_page": 269,
+    "source_location": "25.3.1，-pa nominalize the entire clause例1",
+    "page_image": "manual_page_images/pdf_269.png",
+    "transcription": "ཨང་དང་པོ་ཐོབ་པ་དེར་ང་དགའ་པོ་བྱུང་།",
+    "transcription_status": "项目据页图手工转录；OCR藏文不可用",
+    "wylie_project": "ang dang po thob pa der nga dga' po byung",
+    "source_translation_en": "The fact that she took first place made me happy.",
+    "translation_zh": "她获得第一名这件事让我高兴。",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "rank first obtain NMLZ DEM-R 1SG happy AUX.PST.EGO.RECP",
+    "lexeme": "dga' po byung",
+    "semantic_family_working": "HAPPY",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO",
+      "grammatical_relation": "显现的体验者NP；不由零标记直接指派主语"
+    },
+    "target": {
+      "text": "ཨང་དང་པོ་ཐོབ་པ་དེར་ ang dang po thob pa de-r",
+      "flagging": "-r (de-r)",
+      "realization": "NP",
+      "content_type": "EVENT",
+      "grammatical_relation": "心理谓词外层对象／刺激候选"
+    },
+    "scope": "标准口语补充NP形式候选，未与拉萨子库自动合并框架",
+    "notes": "来源原译made me happy不自动说明藏文有CAUS形态；本例保留事件名物化Y-r。首轮漏掉显现E nga，本轮据图修正。",
+    "gloss_first_round": "rank first obtain NMLZ DEM.R | happy BYUNG",
+    "segmentation_project": "ang dang_po thob pa de-r nga dga'_po byung",
+    "gloss_notes_round2": "本轮直接复看PDF269原页细节，de-r与dga’ po之间清楚有nga“我”；首轮转录及初次gloss建议漏写。获得第一名者未在藏文独立显现；体验者为显现的nga-Ø。pa名物化事件，de-r为外层-r。",
+    "page_image_rechecked_round2": true,
+    "round": 1,
+    "first_round_source_fields": {
+      "transcription": "ཨང་དང་པོ་ཐོབ་པ་དེར་དགའ་པོ་བྱུང་།",
+      "wylie_project": "ang dang po thob pa der dga' po byung",
+      "experiencer": {
+        "text": "省略（来源英译me）",
+        "flagging": "UNEXPRESSED",
+        "grammatical_relation": "未作独立句法诊断；省略者不据助动词补出NP"
+      }
+    }
+  },
+  {
+    "id": "TB18",
+    "language": "Standard Spoken Tibetan (Lhasa-based Central Tibetan)",
+    "source_id": "tournadre2003",
+    "print_page": 321,
+    "pdf_page": 305,
+    "source_location": "31.1 Dialogue，Drölma倒数第2轮；英译p322/PDF306",
+    "page_image": "manual_page_images/pdf_305.png",
+    "transcription": "ཡང་འབྲོག་མོར་སེམས་པ་ཤོར་བ་འདྲ།",
+    "transcription_status": "项目据页图手工转录；OCR藏文不可用",
+    "wylie_project": "yang 'brog mor sems pa shor ba 'dra",
+    "source_translation_en": "So, it looks as if you've fallen in love with a nomad!",
+    "translation_zh": "看来你爱上一位牧女了！",
+    "translation_status": "英语为来源原译；藏文据页图转录，Wylie、逐词gloss、中译及E/Y为项目分析",
+    "gloss_project": "YANG nomad.woman-R mind lose NMLZ seem",
+    "lexeme": "sems pa shor",
+    "semantic_family_working": "FALL_IN_LOVE",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "省略（来源英译you）",
+      "flagging": "UNEXPRESSED",
+      "grammatical_relation": "未作独立句法诊断；省略者不据助动词补出NP"
+    },
+    "target": {
+      "text": "འབྲོག་མོར་ 'brog mo-r",
+      "flagging": "-r",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "grammatical_relation": "心理谓词外层对象／刺激候选"
+    },
+    "scope": "标准口语补充NP形式候选，未与拉萨子库自动合并框架",
+    "notes": "Y为mo-r，不是裸名词。全谓语含-ba 'dra推断式；这个ba不名物化Y。sems pa在复合心理表达内部，不当作外部体验者NP。词表p323标为inv., AD。情态及变化义与静态LOVE需分别核查。",
+    "gloss_first_round": "YANG | nomad.woman.R | mind lose NMLZ seem",
+    "segmentation_project": "yang 'brog_mo-r sems_pa shor ba 'dra",
+    "gloss_notes_round2": "yang 用形式标签保留，来源语境译 So；词汇义“又／再”不可机械套入该语境。将 ’brog mor 还原分段为 ’brog_mo-r；sems pa 是“心／心意”的词汇名词，pa 不另切名物化。shor 后 ba 属末尾 ba ’dra 推断结构，不名物化外层实体 Y。变化义与静态 LOVE 仍需分别处理。",
+    "page_image_rechecked_round2": true,
+    "round": 1
+  },
+  {
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 112,
+    "pdf_page": 114,
+    "source_location": "GRAMMAR III.A.1",
+    "page_image": "round2/page_images/bartee_pdf_114.png",
+    "transcription": "ང་ཆང་འཐུང་ཡག་ལ་དགའ་པོ་ཡོད།",
+    "wylie_project": "nga chang 'thung yag la dga' po yod",
+    "source_translation_en": "I like to drink barley beer",
+    "translation_zh": "我喜欢喝青稞酒。",
+    "tokens": [
+      {
+        "form": "ང་",
+        "wylie": "nga",
+        "gloss": "1SG"
+      },
+      {
+        "form": "ཆང་",
+        "wylie": "chang",
+        "gloss": "barley.beer"
+      },
+      {
+        "form": "འཐུང་",
+        "wylie": "'thung",
+        "gloss": "drink"
+      },
+      {
+        "form": "ཡག་",
+        "wylie": "yag",
+        "gloss": "NMLZ"
+      },
+      {
+        "form": "ལ་",
+        "wylie": "la",
+        "gloss": "LA"
+      },
+      {
+        "form": "དགའ་པོ་",
+        "wylie": "dga' po",
+        "gloss": "fond"
+      },
+      {
+        "form": "ཡོད་",
+        "wylie": "yod",
+        "gloss": "AUX.EGO"
+      }
+    ],
+    "lexeme": "dga' po",
+    "semantic_family_working": "LIKE",
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO"
+    },
+    "target": {
+      "text": "ཆང་འཐུང་ཡག་ལ་ chang 'thung yag la",
+      "flagging": "la",
+      "realization": "NP",
+      "content_type": "EVENT",
+      "nominalization": "yag"
+    },
+    "scope": "真实来源藏句；事件名物化NP形式候选；题元地位及最终语义节点仍需项目验收。",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "id": "TB20",
+    "round": 2,
+    "segmentation_project": "nga chang 'thung yag la dga'_po yod",
+    "gloss_project": "1SG barley.beer drink NMLZ LA fond AUX.EGO",
+    "outer_np_form_candidate": true,
+    "notes": "同页标题 III Two functions of yag，A明确说 yag can be used to change a verb to a noun；本句即例1。 真实来源藏句；事件名物化NP形式候选；题元地位及最终语义节点仍需项目验收。",
+    "page_image_rechecked_round2": true,
+    "transcription_status": "项目据原PDF页图手工转录",
+    "translation_status": "英语为来源原译；Wylie、gloss、中译与E/Y为项目分析"
+  },
+  {
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 111,
+    "pdf_page": 113,
+    "source_location": "DIALOGUE TWO，Anna第三轮发言",
+    "page_image": "round2/page_images/bartee_pdf_113.png",
+    "transcription": "ང་གནམ་གྲུ་བསྡད་ཡག་ལ་དགའ་པོ་ཞེ་དྲགས་མེད།",
+    "wylie_project": "nga gnam gru bsdad yag la dga' po zhe drags med",
+    "source_translation_en": "I don't like to fly very much.",
+    "translation_zh": "我不太喜欢坐飞机。",
+    "tokens": [
+      {
+        "form": "ང་",
+        "wylie": "nga",
+        "gloss": "1SG"
+      },
+      {
+        "form": "གནམ་གྲུ་",
+        "wylie": "gnam gru",
+        "gloss": "airplane"
+      },
+      {
+        "form": "བསྡད་",
+        "wylie": "bsdad",
+        "gloss": "sit"
+      },
+      {
+        "form": "ཡག་",
+        "wylie": "yag",
+        "gloss": "NMLZ"
+      },
+      {
+        "form": "ལ་",
+        "wylie": "la",
+        "gloss": "LA"
+      },
+      {
+        "form": "དགའ་པོ་",
+        "wylie": "dga' po",
+        "gloss": "fond"
+      },
+      {
+        "form": "ཞེ་དྲགས་",
+        "wylie": "zhe drags",
+        "gloss": "very"
+      },
+      {
+        "form": "མེད་",
+        "wylie": "med",
+        "gloss": "NEG.AUX.EGO"
+      }
+    ],
+    "lexeme": "dga' po",
+    "semantic_family_working": "LIKE",
+    "experiencer": {
+      "text": "ང་ nga",
+      "flagging": "ZERO"
+    },
+    "target": {
+      "text": "གནམ་གྲུ་བསྡད་ཡག་ལ་ gnam gru bsdad yag la",
+      "flagging": "la",
+      "realization": "NP",
+      "content_type": "EVENT",
+      "nominalization": "yag"
+    },
+    "scope": "真实来源藏句；不把英语to fly直接判NP；NP形式分析依据藏语yag-la及同课语法。",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "id": "TB21",
+    "round": 2,
+    "segmentation_project": "nga gnam_gru bsdad yag la dga'_po zhe_drags med",
+    "gloss_project": "1SG airplane sit NMLZ LA fond very NEG.EXIST",
+    "outer_np_form_candidate": true,
+    "notes": "同课PDF114／p112明确解释yag使动词成为名词，并在A01示范yag-la喜欢框架。PDF113词表亦列yag为infinitive particle；此处同时保留教材标签及项目NMLZ分析。 真实来源藏句；不把英语to fly直接判NP；NP形式分析依据藏语yag-la及同课语法。",
+    "page_image_rechecked_round2": true,
+    "transcription_status": "项目据原PDF页图手工转录",
+    "translation_status": "英语为来源原译；Wylie、gloss、中译与E/Y为项目分析"
+  },
+  {
+    "language": "Lhasa Tibetan",
+    "source_id": "bartee2000",
+    "print_page": 112,
+    "pdf_page": 114,
+    "source_location": "GRAMMAR II.C",
+    "page_image": "round2/page_images/bartee_pdf_114.png",
+    "transcription": "ཁོང་ཆང་ལ་དགའ་པོ་ཞེ་དྲགས་རང་མི་འདུག",
+    "wylie_project": "khong chang la dga' po zhe drags rang mi 'dug",
+    "source_translation_en": "He doesn't like barley beer very much",
+    "translation_zh": "他不太喜欢青稞酒。",
+    "tokens": [
+      {
+        "form": "ཁོང་",
+        "wylie": "khong",
+        "gloss": "3SG"
+      },
+      {
+        "form": "ཆང་",
+        "wylie": "chang",
+        "gloss": "barley.beer"
+      },
+      {
+        "form": "ལ་",
+        "wylie": "la",
+        "gloss": "LA"
+      },
+      {
+        "form": "དགའ་པོ་",
+        "wylie": "dga' po",
+        "gloss": "fond"
+      },
+      {
+        "form": "ཞེ་དྲགས་",
+        "wylie": "zhe drags",
+        "gloss": "very"
+      },
+      {
+        "form": "རང་",
+        "wylie": "rang",
+        "gloss": "LIM"
+      },
+      {
+        "form": "མི་",
+        "wylie": "mi",
+        "gloss": "NEG"
+      },
+      {
+        "form": "འདུག་",
+        "wylie": "'dug",
+        "gloss": "AUX.SENS"
+      }
+    ],
+    "lexeme": "dga' po",
+    "semantic_family_working": "LIKE",
+    "experiencer": {
+      "text": "ཁོང་ khong",
+      "flagging": "ZERO"
+    },
+    "target": {
+      "text": "ཆང་ལ་ chang la",
+      "flagging": "la",
+      "realization": "NP",
+      "content_type": "ENTITY",
+      "nominalization": null
+    },
+    "scope": "同页实体NP对照；与A01一起支持同谓词同la框架兼容实体／名物化事件。",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "id": "TB22",
+    "round": 2,
+    "segmentation_project": "khong chang la dga'_po zhe_drags rang mi 'dug",
+    "gloss_project": "3SG barley.beer LA fond very LIM NEG AUX.TEST",
+    "outer_np_form_candidate": true,
+    "notes": " 同页实体NP对照；与A01一起支持同谓词同la框架兼容实体／名物化事件。",
+    "page_image_rechecked_round2": true,
+    "transcription_status": "项目据原PDF页图手工转录",
+    "translation_status": "英语为来源原译；Wylie、gloss、中译与E/Y为项目分析"
+  },
+  {
+    "id": "TB23",
+    "language": "Standard Spoken Tibetan supplement",
+    "source_id": "tournadre2003",
+    "print_page": 223,
+    "pdf_page": 216,
+    "source_location": "16.3.1 开头第二例",
+    "page_image": "round2/page_images/tournadre_pdf_216.png",
+    "transcription": "ངར་ཇ་མི་དགོས།",
+    "wylie_project": "ngar ja mi dgos",
+    "segmentation_project": "nga-r ja mi dgos",
+    "gloss_project": "1SG-R tea NEG want",
+    "source_translation_en": "I don't want any tea.",
+    "translation_zh": "我不想要茶。",
+    "lexeme": "dgos",
+    "semantic_family_working": "WANT",
+    "final_semantic_node": null,
+    "comparison_eligible": null,
+    "outer_np_form_candidate": true,
+    "experiencer": {
+      "text": "ངར་ nga-r",
+      "flagging": "-r"
+    },
+    "target": {
+      "text": "ཇ་ ja",
+      "flagging": "ZERO",
+      "realization": "NP",
+      "content_type": "ENTITY"
+    },
+    "notes": "标准口语实体例。印刷222/PDF215明说主谓词dgos取与格体验者、通格对象；不据此补改Bartee原文的零标记。来源也区分无助动词偏WANT、有助动词偏NEED，不能将两教材差异直接解释为同义自由交替。",
+    "scope": "外层NP形式候选；语义及题元地位待验收",
+    "round": 2,
+    "page_image_rechecked_round2": true,
+    "transcription_status": "项目据原PDF页图手工转录",
+    "translation_status": "英语为来源原译；Wylie、gloss、中译与E/Y为项目分析"
+  }
+]

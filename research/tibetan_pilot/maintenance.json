@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-18",
+  "range_downloads_completed": true,
+  "pdf_integrity_verified": true,
+  "whole_bartee_download": "已结束，失败整文件记录保留；成功取回链为bartee_small_ranges_source.json",
+  "whole_manual_download": "整文件请求已主动停止；成功取回链为tournadre_small_ranges_source.json",
+  "temporary_parts": [
+    {
+      "directory": "download_parts",
+      "files": 211,
+      "bytes": 6906524
+    },
+    {
+      "directory": "manual_download_parts",
+      "files": 1769,
+      "bytes": 57941097
+    }
+  ],
+  "temporary_parts_removed": false,
+  "temporary_parts_gitignored": true,
+  "cleanup_result": "删除临时片段的批处理被自动审批拒绝（blocked by policy）；整批未执行。改为保留并gitignore，不再请求删除。",
+  "main_proxy_configuration_changed": false,
+  "committed_or_pushed": false,
+  "validation_issues": []
+}

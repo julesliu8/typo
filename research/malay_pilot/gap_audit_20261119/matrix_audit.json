@@ -1,0 +1,172 @@
+{
+  "date": "2026-11-21",
+  "audit_date": "2026-11-19",
+  "portal": "https://sbmb.dbp.gov.my/korpusdbp/Search2.aspx",
+  "matrix_columns": [
+    "表面框架",
+    "LIKE 实体",
+    "LIKE 事件",
+    "LOVE 实体",
+    "LOVE 事件",
+    "WANT 实体",
+    "WANT 事件／状态",
+    "HAPPY 实体",
+    "HAPPY 事件／状态"
+  ],
+  "matrix_rows": [
+    {
+      "frame": "F1 E-Ø／Y-NP-Ø",
+      "cells": [
+        "MY09、10、16",
+        "候 MY18、24；MY29（比赛类型待判）",
+        "MY14、15",
+        "候 MY30（活动类型；非人际爱情）",
+        "MY32、39",
+        "MY31、38",
+        "本批未检得 H",
+        "候 MY33（表现状态）"
+      ]
+    },
+    {
+      "frame": "F2 E-Ø／Y-PADA",
+      "cells": [
+        "候 MY02（LIKE／LOVE 重叠）",
+        "本批未检得 L；suka 检索失败",
+        "MY04；MY02另有重叠",
+        "本批未检得 O",
+        "边界例 [48949-0-F](../../research/malay_pilot/gap_audit_20261119/want/positive_snapshots/ingin_48949-0-F.txt)；诗句，不作一般正例",
+        "本批未检得 W",
+        "本批未见 Y-pada；H 批次唯一 pada 是时间状语",
+        "本批未检得 H"
+      ]
+    },
+    {
+      "frame": "F3 E-Ø／Y-KEPADA",
+      "cells": [
+        "Y侧线索 [75353-0-F](../../research/malay_pilot/gap_audit_20261119/like/positive_snapshots/gemar_75353-0-F.txt)；E 未独立显现",
+        "本批未检得 L",
+        "MY03",
+        "本批未检得 O",
+        "本批未检得 W",
+        "本批未检得 W",
+        "本批未检得 H",
+        "本批未检得 H"
+      ]
+    },
+    {
+      "frame": "F4 E-Ø／Y-AKAN",
+      "cells": [
+        "MY34",
+        "本批未检得 L；suka 检索失败",
+        "候 MY36（叙事书面语）",
+        "本批未检得 O",
+        "MY11、12；MY05仅 Y 侧",
+        "本批未检得 W",
+        "本批未检得 H",
+        "本批未检得 H"
+      ]
+    },
+    {
+      "frame": "F5 E-Ø／Y-DENGAN",
+      "cells": [
+        "候线索 [49306-0-F](../../research/malay_pilot/gap_audit_20261119/like/positive_snapshots/gemar_49306-0-F.txt)；E 在存在／关系结构中",
+        "候 MY35（事件与实体并列）",
+        "本批未检得 O",
+        "本批未检得 O",
+        "本批未检得 W",
+        "本批未检得 W",
+        "候 MY37（HAPPY／LIKE／接纳重叠）",
+        "MY20、22；MY23 仅 Y 侧"
+      ]
+    },
+    {
+      "frame": "F6 E-Ø／Y-ATAS",
+      "cells": [
+        "本批未检得 L",
+        "本批未检得 L",
+        "本批未检得 O",
+        "本批未检得 O",
+        "本批未检得 W",
+        "本批未检得 W",
+        "本批未检得 H",
+        "MY21（成功事件／结果）"
+      ]
+    }
+  ],
+  "audit_groups": {
+    "L": {
+      "domain": "LIKE",
+      "queries": {
+        "gemar": 100,
+        "menggemari": 100,
+        "menyukai": 100
+      },
+      "reviewed_kwic": 300,
+      "failed_queries": {
+        "suka": "HTTP 500; no batch reviewed"
+      },
+      "supplementary_inverse_queries": {
+        "hadiah": 100,
+        "sijil": 100
+      },
+      "note": "Reverse lookups for HAPPY/entity leads only; excluded from LIKE cell counts."
+    },
+    "O": {
+      "domain": "LOVE",
+      "queries": {
+        "cinta": 100,
+        "mencintai": 100,
+        "sayang": 100,
+        "menyayangi": 100,
+        "mengasihi": 100,
+        "Kasih": 100
+      },
+      "reviewed_kwic": 600,
+      "note": "Kasih query preserved with its actual capitalisation."
+    },
+    "W": {
+      "domain": "WANT",
+      "queries": {
+        "mahu": 100,
+        "hendak": 40,
+        "ingin": 100,
+        "mengingini": 78,
+        "menginginkan": 100
+      },
+      "reviewed_kwic": 418,
+      "failed_pages": {
+        "hendak": "Page 5 returned HTTP 500; only 40 rows reviewed."
+      }
+    },
+    "H": {
+      "domain": "HAPPY",
+      "queries": {
+        "gembira": 100,
+        "senang": 100,
+        "bahagia": 100,
+        "seronok": 100
+      },
+      "reviewed_kwic": 400,
+      "note": "One bare-NP surface lead for gembira (prestasi) is event/state, not an ordinary entity."
+    }
+  },
+  "scope_limit": "These are bounded displayed written-corpus KWIC batches, not random samples or frequency denominators. No non-hit establishes rarity or ungrammaticality.",
+  "complete_sentence_examples": [
+    "MY-KORPUS-01",
+    "MY-KORPUS-02",
+    "MY-KORPUS-03",
+    "MY-KORPUS-04",
+    "MY-KORPUS-05",
+    "MY-KORPUS-06",
+    "MY-KORPUS-07",
+    "MY-KORPUS-08",
+    "MY-KORPUS-09",
+    "MY-KORPUS-10",
+    "MY-KORPUS-11",
+    "MY-KORPUS-12",
+    "MY-KORPUS-13",
+    "MY-KORPUS-14",
+    "MY-KORPUS-15",
+    "MY-KORPUS-16"
+  ]
+}

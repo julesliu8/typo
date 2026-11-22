@@ -1,0 +1,39 @@
+{
+  "pdf_sha256_matches_download_record": true,
+  "pdf_files": [
+    {
+      "file": "bartee_lhasa.pdf",
+      "pages": 274,
+      "sha256": "81d5078006cd4c087e289e60a765eb2ff2813f1947b865a2588b0f9994082080",
+      "matches_download_record": true
+    },
+    {
+      "file": "tournadre2003.pdf",
+      "pages": 543,
+      "sha256": "3f417d7ca48cda5796905d10c63cf94d7b9ce4060e253985252f02902dbfdcbe",
+      "matches_download_record": true
+    }
+  ],
+  "all_example_page_images_exist": true,
+  "all_final_nodes_null": true,
+  "example_ids_unique": true,
+  "examples": 19,
+  "np_candidates": 14,
+  "transcription_check": "Bartee与Tournadre所有所引例页及相关词表、语言范围说明已看图；藏文为项目手工转录，未进行第二人复核",
+  "pdf_pages_by_file": {
+    "bartee_lhasa.pdf": 274,
+    "tournadre2003.pdf": 543
+  },
+  "pdf_pages_total": 817,
+  "organization_check": {
+    "date": "2026-11-18",
+    "main_and_subset_records_equal": true,
+    "reading_groups_disjoint_and_complete": true,
+    "example_source_ids_valid": true,
+    "all_comparison_eligible_null": true,
+    "all_frame_evidence_images_exist": true,
+    "report_example_count": 19,
+    "pdf_hashes_rechecked": true,
+    "transcription_rechecked_from_images": false
+  }
+}

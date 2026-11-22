@@ -1,0 +1,354 @@
+[
+  {
+    "form": "suka",
+    "pos": "adjective/verb-like predicate depending on construction",
+    "source": "DBP PRPM, Kamus Dewan Edisi Keempat; Peribahasa dan Ungkapan Inggeris–Melayu #622",
+    "candidate_senses": [
+      "glad/pleased; happy",
+      "like/prefer; be fond of an activity or thing",
+      "be willing/agree; want to do something",
+      "care for/love someone",
+      "frequently/apt to (non-psychological adverbial use)"
+    ],
+    "example_ids": [
+      "MY-PRPM-01",
+      "MY-PRPM-02",
+      "MY-PRPM-18"
+    ],
+    "attestation_status": "illustrations_collected_with_sense_and_form_limits",
+    "caution": "MY01 has a verbal complement and is outside the current event-NP comparison. MY02 is the dictionary affection/care sense with a human PADA phrase; LIKE/LOVE overlap is unresolved. MY18 has a lexical event NP without a preposition, but expresses negative evaluation of one action and is not a controlled same-sense contrast with MY02. Do not infer an entity/event marking split or free alternation among PADA, AKAN, and bare NP.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "menyukai",
+    "source": "DBP PRPM dictionaries; Mohd Shukri Hanapi 2002, Korpus DBP",
+    "candidate_senses": [
+      "like; be fond of; be interested in",
+      "affection/care in other dictionary senses not exemplified here"
+    ],
+    "example_ids": [
+      "MY-PRPM-09",
+      "MY-PRPM-10",
+      "MY-KORPUS-05"
+    ],
+    "attestation_status": "entity_and_lexical_event_np_illustrations_collected",
+    "caution": "MY09/10 are film/food entities; MY24 is a perbuatan event NP in a normative negative-evaluation context. Same form and bare-NP realization do not establish the same narrow preference sense. Keep derived menyukai separate from suka.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "menggemari",
+    "source": "DBP PRPM, Kamus Pelajar Edisi Kedua: berasa suka benar akan; menyukai",
+    "candidate_senses": [
+      "be fond of; like strongly"
+    ],
+    "example_ids": [
+      "MY-PRPM-16",
+      "MY-KORPUS-01"
+    ],
+    "attestation_status": "entity_and_event_np_illustrations_collected",
+    "caution": "MY16 is the poem/work Syair Siti Zubaidah, coded as an entity rather than an implicit reading/recitation event. MY29 is perlawanan, which can mean a match or event type. Degree information is retained; neither example makes strong preference equivalent to interpersonal LOVE.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "gemar",
+    "source": "DBP Korpus, Sastera dan Budaya 1998; Sastera 2016",
+    "candidate_senses": [
+      "be fond of; like"
+    ],
+    "example_ids": [
+      "MY-KORPUS-11",
+      "MY-KORPUS-12"
+    ],
+    "attestation_status": "akan_entity_and_dengan_mixed_event_entity_np_collected",
+    "caution": "MY34 has gemar akan with sonnet form as a work/type entity. MY35 has dengan plus perjudian (gambling activity) conjoined with candu (opium entity); only the first conjunct is an event candidate. These do not establish free alternation among frames.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "sayang",
+    "source": "DBP PRPM, Kamus Dewan Edisi Keempat sense 1",
+    "candidate_senses": [
+      "love/care for",
+      "feel pity/compassion for",
+      "regret/find it a pity",
+      "like/be fond of"
+    ],
+    "example_ids": [
+      "MY-PRPM-03"
+    ],
+    "attestation_status": "love_entity_illustration_collected",
+    "caution": "MY03 preserves predicate-first sayang benar Zalina and a human KEPADA phrase. It illustrates interpersonal affection, not the compassion or regret senses. Keep bare sayang separate from menyayangi and its different readings; no LOVE event-NP counterpart collected.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "menyayangi",
+    "source": "DBP PRPM, Kamus Pelajar Edisi Kedua senses 1 and 2",
+    "candidate_senses": [
+      "love/care for",
+      "regret; feel sorry about"
+    ],
+    "example_ids": [
+      "MY-PRPM-15",
+      "MY-PRPM-19"
+    ],
+    "attestation_status": "distinct_love_and_regret_senses_illustrated",
+    "caution": "MY15 is LOVE toward children and a wife with an unmarked human NP. MY19 is explicitly the REGRET sense, has an event-related NP inside a what-use question, and leaves the regretter unexpressed. It cannot fill LOVE–EVENT or be treated as an E-Ø example. Bare sayang KEPADA and derived menyayangi bare-NP forms are not a demonstrated free alternation.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "cinta",
+    "source": "DBP PRPM, Kamus Dewan Edisi Keempat sense 2",
+    "candidate_senses": [
+      "love/strong affection for a person or abstract entity",
+      "romantic love",
+      "long for/desire something",
+      "older/literary sorrow or worry sense"
+    ],
+    "example_ids": [
+      "MY-PRPM-04"
+    ],
+    "attestation_status": "love_entity_illustration_collected",
+    "caution": "The collected example is romantic love with a human PADA phrase. Other senses can overlap WANT or sorrow and remain separate. Do not extend this one example to all uses or merge the frame with derived mencintai.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "mencintai",
+    "source": "DBP PRPM, Kamus Pelajar Edisi Kedua: menaruh kasih sayang pd; mengasihi",
+    "candidate_senses": [
+      "love; care for"
+    ],
+    "example_ids": [
+      "MY-PRPM-14",
+      "MY-KORPUS-07"
+    ],
+    "attestation_status": "entity_np_and_activity_type_np_candidate_collected",
+    "caution": "MY14 has an unmarked human NP object (wife); MY30 uses badminton as an activity-type NP in a passion/strong-interest reading. Keep the derived form separate from cinta with PADA and from interpersonal LOVE without further semantic review.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "mengasihi",
+    "source": "DBP Korpus, Antologi Seuntai Kasih Secebis Harapan, Sastera 2013",
+    "candidate_senses": [
+      "love; care for"
+    ],
+    "example_ids": [
+      "MY-KORPUS-13"
+    ],
+    "attestation_status": "literary_akan_human_entity_np_collected",
+    "caution": "MY36 has an overt experiencer and human-object NP marked akan. Preserve the literary/narrative register and keep mengasihi distinct from bare sayang and other derived forms; it does not demonstrate free alternation.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "mahu",
+    "source": "DBP PRPM lexical lead from the initial collection",
+    "candidate_senses": [
+      "want/intend",
+      "be willing/ready"
+    ],
+    "example_ids": [],
+    "attestation_status": "candidate_no_numbered_example_collected",
+    "caution": "A 100-row Korpus DBP KWIC batch was reviewed, but no complete example was selected for the numbered NP collection. Initial dictionary leads include supaya finite complements and verbal complements, which must not be recoded as event NPs. Do not infer a frame from hendak or ingin.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "hendak",
+    "source": "DBP PRPM, Kamus Pelajar Edisi Kedua sense 1",
+    "candidate_senses": [
+      "want/intend",
+      "be about to/going to",
+      "be willing"
+    ],
+    "example_ids": [
+      "MY-PRPM-11"
+    ],
+    "attestation_status": "want_entity_illustration_collected",
+    "caution": "MY11 supplies an overt unmarked experiencer and an AKAN phrase for new clothes. A bounded 40-row hendak KWIC batch was reviewed; page 5 failed with HTTP 500. This does not establish that an event-NP use is rare or absent, and it does not establish equivalence with mahu/ingin.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "ingin",
+    "source": "DBP PRPM, Kamus Dewan Edisi Keempat and Kamus Pelajar Edisi Kedua",
+    "candidate_senses": [
+      "want/desire",
+      "wish/hope for",
+      "crave"
+    ],
+    "example_ids": [
+      "MY-PRPM-05",
+      "MY-PRPM-07",
+      "MY-PRPM-12"
+    ],
+    "attestation_status": "entity_np_and_verbal_complement_illustrations_collected",
+    "caution": "MY05 is only an AKAN food phrase and has no expressed experiencer; MY12 has an overt experiencer and AKAN fruit phrase. MY07 is from Dewan Fourth Edition and has a verbal complement; DENGAN-nya is internal to bertemu, not outer WANT marking. MY06 belongs to the derived mengingini/menginginkan alternatives, not a separate bare-ingin example.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "mengingini",
+    "source": "DBP PRPM, Kamus Dewan Edisi Keempat, shared derived entry mengingini, menginginkan, sense 1",
+    "candidate_senses": [
+      "desire; wish for",
+      "crave in another listed sense"
+    ],
+    "example_ids": [
+      "MY-PRPM-06",
+      "MY-KORPUS-08",
+      "MY-KORPUS-15",
+      "MY-KORPUS-16"
+    ],
+    "attestation_status": "shared_dictionary_option_plus_bare_entity_and_event_np_examples",
+    "caution": "MY06 remains one dictionary illustration with ~ under jointly listed mengingini/menginginkan and is not two independent examples. Corpus examples MY31, MY38, and MY39 separately show perang nuklear and perubahan kepemimpinan event/state NP candidates and anak entity NP. These do not establish synonymy with menginginkan or uniform content types.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "menginginkan",
+    "source": "DBP PRPM, Kamus Dewan Edisi Keempat, shared derived entry mengingini, menginginkan, sense 1",
+    "candidate_senses": [
+      "desire; wish for",
+      "crave in another listed sense"
+    ],
+    "example_ids": [
+      "MY-PRPM-06",
+      "MY-KORPUS-09"
+    ],
+    "attestation_status": "shared_dictionary_option_plus_entity_np_example",
+    "caution": "MY06 remains the second restoration option for one dictionary illustration; do not count it as an independent sample or a minimal pair with mengingini. MY32 separately shows menginginkan with a desired work-lab entity. The suffix -kan alone does not justify coding a causative psychological construction.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "gembira",
+    "source": "DBP PRPM dictionaries/index; Korpus DBP published written-text concordance",
+    "candidate_senses": [
+      "happy/glad",
+      "proud/excited or anger-like in the fixed expression naik gembira"
+    ],
+    "example_ids": [
+      "MY-PRPM-08",
+      "MY-KORPUS-01",
+      "MY-KORPUS-02",
+      "MY-KORPUS-03",
+      "MY-KORPUS-04",
+      "MY-KORPUS-10",
+      "MY-PRPM-INDEX-01"
+    ],
+    "attestation_status": "reason_clause_and_nominal_dengan_atas_frames_collected",
+    "caution": "MY08 is a reason clause. MY20 has DENGAN plus an arrival/presence nominal; MY23 has an appointment nominal with DENGAN, but its experiencer is relativized; MY21 has ATAS plus a success nominal; MY22 is a condition/state NP. MY33 adds bare prestasi (performance), a state/result candidate rather than a confirmed event nominalization. The 400-row HAPPY batch yielded no clearly classifiable ordinary entity example. No free DENGAN/ATAS alternation or controlled entity/event pair is established.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "berpuas hati",
+    "source": "DBP PRPM, Kamus Pelajar Edisi Kedua, puas entry, derived berpuas: berasa puas",
+    "candidate_senses": [
+      "be satisfied; be content"
+    ],
+    "example_ids": [
+      "MY-PRPM-13"
+    ],
+    "attestation_status": "satisfaction_manner_np_illustration_collected",
+    "caution": "The DENGAN phrase is headed by cara (way/manner), with pelantikan (appointment) embedded. Do not remove cara and treat the example as a direct event object. SATISFACTION remains adjacent to HAPPY rather than automatically merged. Hati is internal to the expression, not a second experiencer.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "menyenangi",
+    "source": "DBP PRPM, Kamus Pelajar Edisi Kedua: berasa senang atau berasa suka akan; menyukai",
+    "candidate_senses": [
+      "like; enjoy",
+      "feel comfortable with"
+    ],
+    "example_ids": [
+      "MY-PRPM-17",
+      "MY-PRPM-20"
+    ],
+    "attestation_status": "abstract_np_illustration_with_unresolved_content_and_reading",
+    "caution": "MY17 has an atmosphere NP; MY27 teater can denote art, activity, or venue. NP realization is clear, but content classification and LIKE/ENJOY/HAPPY reading remain unresolved. Do not infer watching an event from theatre or derive a pure HAPPY node from senang.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "senang",
+    "source": "Korpus DBP, Meniti Onak di Bawah Bayu, Sastera 1992",
+    "candidate_senses": [
+      "happy/content",
+      "like or feel comfortable with a person"
+    ],
+    "example_ids": [
+      "MY-KORPUS-14"
+    ],
+    "attestation_status": "dengan_human_entity_candidate_with_overlapping_reading",
+    "caution": "MY37 is a complete senang dengan Jef sentence with an overt experiencer and human entity. It can express contentment, liking, or interpersonal acceptance, so it remains a HAPPY/LIKE overlap candidate rather than a clean HAPPY-only illustration.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "senang hati",
+    "source": "Initial lexical lead; no numbered illustration collected",
+    "candidate_senses": [
+      "happy/content",
+      "comfortable/at ease"
+    ],
+    "example_ids": [],
+    "attestation_status": "candidate_no_numbered_example_collected",
+    "caution": "Retained as an initial candidate with no example in the 19-record collection. Locate a full illustration and distinguish this expression from general senang (easy/comfortable), derived menyenangi, and berpuas hati before assigning a frame or final node.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "hati",
+    "pos": "noun",
+    "source": "Goddard 2001 chapter title and metadata; internal occurrence in DBP MY13",
+    "candidate_senses": [
+      "heart/liver",
+      "culturally salient emotion/inner-person term"
+    ],
+    "example_ids": [],
+    "component_example_ids": [
+      "MY-PRPM-13"
+    ],
+    "attestation_status": "background_term_no_independent_target_predicate_example",
+    "caution": "No independent target-predicate example has been collected. Hati appears only as an internal component of berpuas hati in MY13 and is not itself the experiencer. The Goddard chapter remains unread; its title/metadata does not establish a predicate definition or an eight-node frame.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "seronok",
+    "source": "DBP PRPM newspaper headline index; Watan 1990-08-16",
+    "candidate_senses": [
+      "enjoy; be pleased; be happy"
+    ],
+    "example_ids": [
+      "MY-PRPM-INDEX-02"
+    ],
+    "attestation_status": "headline_only_nominal_target_candidate",
+    "caution": "MY26 is a quoted headline with keputusan Samad, which can mean decision, decision content, or result. A separate 100-row seronok KWIC batch had scene/activity leads, but those remain event/object ambiguous. Headline compression/ellipsis is unverified, and no clean ordinary entity target has been selected.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  },
+  {
+    "form": "berasa puas",
+    "source": "Kamus Dewan Edisi Keempat sense 2, PRPM puas",
+    "candidate_senses": [
+      "feel satisfied; content"
+    ],
+    "example_ids": [
+      "MY-PRPM-21"
+    ],
+    "attestation_status": "free_relative_boundary_illustration_collected",
+    "caution": "MY28 has DENGAN plus the free relative apa yang dilaksanakan oleh kerajaan. The referent may be measures, policies, or implemented content; its content type is unresolved. Free relatives may have nominal distribution, but this example is not a verified lexical event noun or productive event nominalization for the current comparison. SATISFACTION remains adjacent to HAPPY.",
+    "comparison_eligible": null,
+    "semantic_node_final": null
+  }
+]

@@ -1,0 +1,174 @@
+{
+  "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Sino-Tibetan/Tibetan%2C%20A%20Beginning%20Textbook%20of%20Lhasa%20%28Bartee%20%26%20Nyima%20Droma%29.pdf",
+  "expected_bytes": 6906524,
+  "parts": [
+    {
+      "index": 0,
+      "bytes": 0,
+      "attempts": [
+        {
+          "proxy": null,
+          "status": 206,
+          "content_range": "bytes 0-999999/6906524"
+        },
+        {
+          "proxy": null,
+          "error": "TimeoutError: 55-second part deadline"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "status": 206,
+          "content_range": "bytes 0-999999/6906524"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "error": "TimeoutError: 55-second part deadline"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "bytes": 0,
+      "attempts": [
+        {
+          "proxy": null,
+          "status": 206,
+          "content_range": "bytes 1000000-1999999/6906524"
+        },
+        {
+          "proxy": null,
+          "error": "TimeoutError: 55-second part deadline"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "status": 206,
+          "content_range": "bytes 1000000-1999999/6906524"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "error": "TimeoutError: 55-second part deadline"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "bytes": 0,
+      "attempts": [
+        {
+          "proxy": null,
+          "status": 206,
+          "content_range": "bytes 2000000-2999999/6906524"
+        },
+        {
+          "proxy": null,
+          "error": "TimeoutError: 55-second part deadline"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "status": 206,
+          "content_range": "bytes 2000000-2999999/6906524"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "error": "TimeoutError: 55-second part deadline"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "bytes": 0,
+      "attempts": [
+        {
+          "proxy": null,
+          "status": 206,
+          "content_range": "bytes 3000000-3999999/6906524"
+        },
+        {
+          "proxy": null,
+          "error": "TimeoutError: 55-second part deadline"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "status": 206,
+          "content_range": "bytes 3000000-3999999/6906524"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "error": "TimeoutError: 55-second part deadline"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "bytes": 0,
+      "attempts": [
+        {
+          "proxy": null,
+          "status": 206,
+          "content_range": "bytes 4000000-4999999/6906524"
+        },
+        {
+          "proxy": null,
+          "error": "TimeoutError: 55-second part deadline"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "status": 206,
+          "content_range": "bytes 4000000-4999999/6906524"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "error": "TimeoutError: 55-second part deadline"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "bytes": 0,
+      "attempts": [
+        {
+          "proxy": null,
+          "status": 206,
+          "content_range": "bytes 5000000-5999999/6906524"
+        },
+        {
+          "proxy": null,
+          "error": "TimeoutError: 55-second part deadline"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "status": 206,
+          "content_range": "bytes 5000000-5999999/6906524"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "error": "ConnectionError: HTTPSConnectionPool(host='theswissbay.ch', port=443): Read timed out."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "bytes": 0,
+      "attempts": [
+        {
+          "proxy": null,
+          "status": 206,
+          "content_range": "bytes 6000000-6906523/6906524"
+        },
+        {
+          "proxy": null,
+          "error": "TimeoutError: 55-second part deadline"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "status": 206,
+          "content_range": "bytes 6000000-6906523/6906524"
+        },
+        {
+          "proxy": "http://127.0.0.1:7897",
+          "error": "TimeoutError: 55-second part deadline"
+        }
+      ]
+    }
+  ]
+}

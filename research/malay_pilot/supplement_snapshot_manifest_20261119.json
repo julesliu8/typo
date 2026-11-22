@@ -1,0 +1,95 @@
+[
+  {
+    "source": "Korpus DBP",
+    "query": "gembira",
+    "locator": "119446-2-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119446-2-F",
+    "access_date": "2026-11-19",
+    "local_file": "source_pages/korpus_119446_2_F.html",
+    "text_file": "source_text/korpus_119446_2_F.txt",
+    "sha256": "117b2e6b4ac6fa5205afb51801a5af24f4db4072f1bc9bfdc91d984c6bcf121c",
+    "license_note": "Short attributed concordance excerpt; portal displays DBP copyright. No bulk corpus text saved."
+  },
+  {
+    "source": "Korpus DBP",
+    "query": "gembira",
+    "locator": "119199-4-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119199-4-F",
+    "access_date": "2026-11-19",
+    "local_file": "source_pages/korpus_119199_4_F.html",
+    "text_file": "source_text/korpus_119199_4_F.txt",
+    "sha256": "e7d3df556125cea5292d0c8062d74b33a6f7a835c9e53c8b4ca0f19e3e2d1f79",
+    "license_note": "Short attributed concordance excerpt; portal displays DBP copyright. No bulk corpus text saved."
+  },
+  {
+    "source": "Korpus DBP",
+    "query": "gembira",
+    "locator": "59344-0-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=59344-0-F",
+    "access_date": "2026-11-19",
+    "local_file": "source_pages/korpus_59344_0_F.html",
+    "text_file": "source_text/korpus_59344_0_F.txt",
+    "sha256": "db1d6ec2d6df7d27f971b3aa099472909feffdb2f041bac35d8cdd068e041fae",
+    "license_note": "Short attributed concordance excerpt; portal displays DBP copyright. No bulk corpus text saved."
+  },
+  {
+    "source": "Korpus DBP",
+    "query": "gembira",
+    "locator": "88856-0-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=88856-0-F",
+    "access_date": "2026-11-19",
+    "local_file": "source_pages/korpus_88856_0_F.html",
+    "text_file": "source_text/korpus_88856_0_F.txt",
+    "sha256": "f3376e0c7c1ae558c771f50e92759b3f84e5a68f19ece3cb6ba12b381ae92889",
+    "license_note": "Short attributed concordance excerpt; portal displays DBP copyright. No bulk corpus text saved."
+  },
+  {
+    "source": "Korpus DBP",
+    "query": "gembira",
+    "locator": "57300-0-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=57300-0-F",
+    "access_date": "2026-11-19",
+    "local_file": "source_pages/korpus_57300_0_F.html",
+    "text_file": "source_text/korpus_57300_0_F.txt",
+    "sha256": "7f7792879d5613ad0ef8fa42ce5bafdaa2d619c0146a4d49e85977f820345347",
+    "license_note": "Short attributed concordance excerpt; portal displays DBP copyright. No bulk corpus text saved."
+  },
+  {
+    "source": "Korpus DBP",
+    "query": "menyukai",
+    "locator": "1225-0-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=1225-0-F",
+    "access_date": "2026-11-19",
+    "local_file": "source_pages/korpus_1225_0_F.html",
+    "text_file": "source_text/korpus_1225_0_F.txt",
+    "sha256": "0bb32c2c735b508d06ee9e8fd62c13dec4877f2d45203e85bc0a453cf68b4954",
+    "license_note": "Short attributed concordance excerpt; portal displays DBP copyright. No bulk corpus text saved."
+  },
+  {
+    "source": "DBP PRPM",
+    "query": "senang",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=senang",
+    "access_date": "2026-11-19",
+    "local_file": "source_pages/prpm_senang.html",
+    "text_file": "source_text/prpm_senang.txt",
+    "sha256": "1a00a121254dd01f5ce53e710ea022a9c424b3221445464576ea1b6b7c3be31c"
+  },
+  {
+    "source": "DBP PRPM",
+    "query": "gembira_index",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=gembira&d=274052",
+    "access_date": "2026-11-19",
+    "local_file": "source_pages/prpm_article_index_gembira.html",
+    "text_file": "source_text/prpm_article_index_gembira.txt",
+    "sha256": "42eea4c4b8c84258f5b9b8afe1ce7a2105e337d6382d7bf2cc2ef2a193312aac"
+  },
+  {
+    "source": "DBP PRPM",
+    "query": "seronok_index",
+    "url": "https://prpm.dbp.gov.my/Cari1?keyword=seronok&d=274052",
+    "access_date": "2026-11-19",
+    "local_file": "source_pages/prpm_article_index_seronok.html",
+    "text_file": "source_text/prpm_article_index_seronok.txt",
+    "sha256": "4cf118ee852c498b7ae7e0d9dc29d469041be89035aa4001fdb58859a72d176e"
+  }
+]

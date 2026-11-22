@@ -1,0 +1,72 @@
+[
+  {
+    "query": "senang",
+    "locator": "97641-12-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97641-12-F",
+    "access_date": "2026-11-19",
+    "local_file": "candidates/korpus_97641_12_F.html",
+    "sha256": "9994ce17a51a9c6efadf8613b8e49eb0fda96d5bcd473a5854854ceedfa0e6ef",
+    "sentence": "-Kau senang dengan pohon-pohon markisa?",
+    "status": "sentence_verified"
+  },
+  {
+    "query": "senang",
+    "locator": "97832-9-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97832-9-F",
+    "access_date": "2026-11-19",
+    "local_file": "candidates/korpus_97832_9_F.html",
+    "sha256": "e5483dbbec42b81f5d88bebb0f8274d3aed195ccaa2b898f8302e43cf97128a9",
+    "sentence": "\"Dayang senang dengan Jef, tapi kita berbeza.\"",
+    "status": "sentence_verified"
+  },
+  {
+    "query": "senang",
+    "locator": "119471-27-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=119471-27-F",
+    "access_date": "2026-11-19",
+    "local_file": "candidates/korpus_119471_27_F.html",
+    "sha256": "bcc06f952515f225c6e42b7cdf35526043312e945cb273d72be16ca7262c8ca7",
+    "sentence": "Saya tidak senang hati dengan salakan anjing Bah Ee.",
+    "status": "sentence_verified"
+  },
+  {
+    "query": "senang",
+    "locator": "97947-8-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97947-8-F",
+    "access_date": "2026-11-19",
+    "local_file": "candidates/korpus_97947_8_F.html",
+    "sha256": "76bc92d1fb63647bd7477c12157db7d6d4dabdcf3ff98ee4039ac7898dea6da0",
+    "sentence": "Kau tentunya senang dengan majlis kuno itu, tinggalkan aku memerap di rumah.\"",
+    "status": "sentence_verified"
+  },
+  {
+    "query": "bahagia",
+    "locator": "97644-10-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97644-10-F",
+    "access_date": "2026-11-19",
+    "local_file": "candidates/korpus_97644_10_F.html",
+    "sha256": "9cb9c5e252b4fb7f6f328d66d2f5f9170c708e8a09519ba5c676c258d964f778",
+    "sentence": "Apa yang penting Amli bahagia dengan pilihannya.",
+    "status": "sentence_verified"
+  },
+  {
+    "query": "seronok",
+    "locator": "97776-1-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=97776-1-F",
+    "access_date": "2026-11-19",
+    "local_file": "candidates/korpus_97776_1_F.html",
+    "sha256": "e30e109e9f1b39d6b3e906581ab3e5250b936fcf6fcf871836934f369be4143b",
+    "sentence": "Terlalu seronok dengan permainannya mereka tidak tahu apa yang sudah terjadi.",
+    "status": "sentence_verified"
+  },
+  {
+    "query": "seronok",
+    "locator": "19266-0-F",
+    "url": "https://sbmb.dbp.gov.my/korpusdbp/Popups/KataView2.aspx?loc=19266-0-F",
+    "access_date": "2026-11-19",
+    "local_file": "candidates/korpus_19266_0_F.html",
+    "sha256": "3a08a611587c3c8bc09be827efd542481bb85377f7a9e0c5b40671f0baf3fac1",
+    "sentence": "\"Saya seronok dengan adegan begitu,\" kata Sally yang kini mempunyai syarikat perfileman sendiri, PT Canser Mas Film.",
+    "status": "sentence_verified"
+  }
+]

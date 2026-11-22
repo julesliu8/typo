@@ -1,0 +1,41 @@
+{
+  "language": "Tibetan (source-stratified working collection)",
+  "date": "2026-11-18",
+  "examples": 19,
+  "outer_np_form_candidates": 14,
+  "final_semantics_validated": false,
+  "mouton_target_text_read": false,
+  "subcorpora": [
+    {
+      "source_id": "bartee2000",
+      "variety": "Lhasa Tibetan",
+      "examples": 15,
+      "np_form_candidates": 12,
+      "background_examples": 3
+    },
+    {
+      "source_id": "tournadre2003",
+      "variety": "Standard Spoken Tibetan (Lhasa-based Central Tibetan)",
+      "examples": 4,
+      "np_form_candidates": 2,
+      "background_examples": 2
+    }
+  ],
+  "gaps": [
+    "满意仅词汇，尚无完整句",
+    "标准口语有事件NP喜悦候选，严格拉萨子库仍缺事件NP",
+    "变体范围与同词同义格交替待核",
+    "格形不直接决定语法关系",
+    "Mouton目标正文待读"
+  ],
+  "corpus_label": "藏语分来源工作集（拉萨教材／标准口语补充）",
+  "background_examples": 5,
+  "lexemes_with_examples": 6,
+  "lexical_only_entries": 3,
+  "reading_class_counts": {
+    "entity_np": 9,
+    "interrogative_np": 2,
+    "special_np": 3,
+    "background": 5
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "swiss_index",
+  "requested_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/",
+  "final_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/",
+  "accessed_utc": "2026-11-17T15:27:49.046328+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 3168,
+  "sha256": "2ae689aa3dc2b5ba36e63834610e265b4d2ee8d66cfff213a78d9f441a7db42e",
+  "file": "swiss_index.html",
+  "attempts": [
+    {
+      "proxy": null,
+      "status": 200,
+      "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/"
+    }
+  ]
+}

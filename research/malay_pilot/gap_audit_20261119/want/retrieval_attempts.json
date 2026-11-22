@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-19",
+  "note": "Initial parallel requests for mahu/hendak/menginginkan encountered HTTP500; incomplete responses were not retained or linguistically reviewed. Complete replacement samples are in *_kwic.json.",
+  "initial_attempts": [
+    {
+      "query": "mahu",
+      "pages_returned": 5,
+      "reviewed_rows": 0,
+      "stop": "HTTP500 on page6"
+    },
+    {
+      "query": "hendak",
+      "pages_returned": 0,
+      "reviewed_rows": 0,
+      "stop": "HTTP500 on initial search"
+    },
+    {
+      "query": "menginginkan",
+      "pages_returned": 6,
+      "reviewed_rows": 0,
+      "stop": "HTTP500 on page7"
+    }
+  ]
+}

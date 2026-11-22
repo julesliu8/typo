@@ -6,6 +6,8 @@
 
 |语言|阅读材料|原始资料及数据|
 |---|---|---|
+|藏语：第二轮25条教材记录；另有6个TSC论文例号／7个分句|**[逐词gloss与实体／事件对照](藏语/藏语心理谓词_逐词标注与实体事件补例_第二轮.md)**；[TSC摘引及其他拉萨语料评估](藏语/拉萨藏语TSC公开摘引_心理谓词补充语料.md)；[首轮19条](藏语/藏语心理谓词_首轮语料与标记核查.md)保留历史转录|[采集说明](../research/tibetan_pilot/README.md)、[TSC摘引表](../research/tibetan_pilot/lhasa_corpus/examples.json)、[Excel表](../outputs/01a1de2d-43be-7951-ba62-602845f1c9cf/藏语心理谓词_实体事件对照与逐例gloss.xlsx)；严格拉萨材料共19条教学例和6个选择性公开会话例，另有两套新闻朗读文本；总量与语体仍不足以纳入核心系统比较|
+|马来语：39条已复核记录|**[例句与标注：实体／事件构式](马来语/马来语心理谓词_实体事件构式_例句与标注.md)**；[资料与资源评估](马来语/马来语心理谓词_资料初查与语料可行性.md)|[采集说明](../research/malay_pilot/README.md)、[逐例JSON](../research/malay_pilot/examples.json)、[CSV表](../research/malay_pilot/examples.csv)、[逐格检索审查](../research/malay_pilot/gap_audit_20261119/matrix_audit.json)；DBP辞典／参考例及书面语料；新增补到 LIKE、LOVE、WANT，HAPPY普通实体仍为语义重叠候选；未检得不能证明罕见，最终准入尚未验收|
 |日语：保留|[第一轮例句](日语/日语心理谓词_八节点试采_例句与构式.md)、[第二轮互补构式](日语/日语心理谓词_实体事件互补构式_第二轮.md)|[日语采集目录](../research/japanese_pilot/)、[Hasada 核读笔记](../03_文献笔记/NSM/Hasada2000_日语心理谓词_全文核读与八节点启示.md)|
 |阿姆哈拉语：第一轮27条，当前形式范围19条|[例句与标注](阿姆哈拉语/阿姆哈拉语心理谓词_实体事件构式_例句与标注.md)；[NSM／Mouton核读](../03_文献笔记/NSM/阿姆哈拉语心理谓词_NSM与Mouton正文核读.md)|[采集说明](../research/amharic_pilot/README.md)、[当前19条](../research/amharic_pilot/current_comparison_examples.json)、[背景／范围外8条](../research/amharic_pilot/background_and_excluded_examples.json)；Mouton章35–37页已读，目标外部Y框架仍待补|
 |芬兰语：两轮58条，当前形式范围45条|**[第二轮：用户复核与补例](芬兰语/芬兰语心理谓词_用户复核与补例_第二轮.md)**；[第一轮](芬兰语/芬兰语心理谓词_实体事件构式_例句与标注.md)保留原例号和从句讨论|[芬兰语采集目录](../research/finnish_pilot/)、[当前范围数据](../research/finnish_pilot/round2/current_comparison_examples.json)、[暂存从句](../research/finnish_pilot/round2/deferred_clauses.json)、[当前形式分组](../research/finnish_pilot/round2/current_frame_groups.json)|

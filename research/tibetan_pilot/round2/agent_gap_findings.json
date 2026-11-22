@@ -1,0 +1,290 @@
+{
+  "status": "source_page_images_checked",
+  "transcription_status": "项目据原PDF页图手工转录；藏文、Wylie、gloss均为项目转录及分析，英语为原译。",
+  "candidates": [
+    {
+      "candidate_id": "A01",
+      "language": "Lhasa Tibetan",
+      "source_id": "bartee2000",
+      "print_page": 112,
+      "pdf_page": 114,
+      "source_location": "GRAMMAR III.A.1",
+      "page_image": "round2/page_images/bartee_pdf_114.png",
+      "transcription": "ང་ཆང་འཐུང་ཡག་ལ་དགའ་པོ་ཡོད།",
+      "wylie_project": "nga chang 'thung yag la dga' po yod",
+      "source_translation_en": "I like to drink barley beer",
+      "translation_zh": "我喜欢喝青稞酒。",
+      "tokens": [
+        {
+          "form": "ང་",
+          "wylie": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "ཆང་",
+          "wylie": "chang",
+          "gloss": "barley.beer"
+        },
+        {
+          "form": "འཐུང་",
+          "wylie": "'thung",
+          "gloss": "drink"
+        },
+        {
+          "form": "ཡག་",
+          "wylie": "yag",
+          "gloss": "NMLZ"
+        },
+        {
+          "form": "ལ་",
+          "wylie": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "དགའ་པོ་",
+          "wylie": "dga' po",
+          "gloss": "fond"
+        },
+        {
+          "form": "ཡོད་",
+          "wylie": "yod",
+          "gloss": "AUX.EGO"
+        }
+      ],
+      "lexeme": "dga' po",
+      "semantic_family_working": "LIKE",
+      "experiencer": {
+        "text": "ང་ nga",
+        "flagging": "ZERO"
+      },
+      "target": {
+        "text": "ཆང་འཐུང་ཡག་ལ་ chang 'thung yag la",
+        "flagging": "la",
+        "realization": "NP_NMLZ",
+        "content_type": "EVENT"
+      },
+      "nominalization_evidence": "同页标题 III Two functions of yag，A明确说 yag can be used to change a verb to a noun；本句即例1。",
+      "scope": "真实来源藏句；事件名物化NP形式候选；题元地位及最终语义节点仍需项目验收。",
+      "final_semantic_node": null,
+      "comparison_eligible": null
+    },
+    {
+      "candidate_id": "A02",
+      "language": "Lhasa Tibetan",
+      "source_id": "bartee2000",
+      "print_page": 111,
+      "pdf_page": 113,
+      "source_location": "DIALOGUE TWO，Anna第三轮发言",
+      "page_image": "round2/page_images/bartee_pdf_113.png",
+      "transcription": "ང་གནམ་གྲུ་བསྡད་ཡག་ལ་དགའ་པོ་ཞེ་དྲགས་མེད།",
+      "wylie_project": "nga gnam gru bsdad yag la dga' po zhe drags med",
+      "source_translation_en": "I don't like to fly very much.",
+      "translation_zh": "我不太喜欢坐飞机。",
+      "tokens": [
+        {
+          "form": "ང་",
+          "wylie": "nga",
+          "gloss": "1SG"
+        },
+        {
+          "form": "གནམ་གྲུ་",
+          "wylie": "gnam gru",
+          "gloss": "airplane"
+        },
+        {
+          "form": "བསྡད་",
+          "wylie": "bsdad",
+          "gloss": "sit"
+        },
+        {
+          "form": "ཡག་",
+          "wylie": "yag",
+          "gloss": "NMLZ"
+        },
+        {
+          "form": "ལ་",
+          "wylie": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "དགའ་པོ་",
+          "wylie": "dga' po",
+          "gloss": "fond"
+        },
+        {
+          "form": "ཞེ་དྲགས་",
+          "wylie": "zhe drags",
+          "gloss": "very"
+        },
+        {
+          "form": "མེད་",
+          "wylie": "med",
+          "gloss": "NEG.AUX.EGO"
+        }
+      ],
+      "lexeme": "dga' po",
+      "semantic_family_working": "LIKE",
+      "experiencer": {
+        "text": "ང་ nga",
+        "flagging": "ZERO"
+      },
+      "target": {
+        "text": "གནམ་གྲུ་བསྡད་ཡག་ལ་ gnam gru bsdad yag la",
+        "flagging": "la",
+        "realization": "NP_NMLZ",
+        "content_type": "EVENT"
+      },
+      "nominalization_evidence": "同课PDF114／p112明确解释yag使动词成为名词，并在A01示范yag-la喜欢框架。PDF113词表亦列yag为infinitive particle；此处同时保留教材标签及项目NMLZ分析。",
+      "scope": "真实来源藏句；不把英语to fly直接判NP；NP形式分析依据藏语yag-la及同课语法。",
+      "final_semantic_node": null,
+      "comparison_eligible": null
+    },
+    {
+      "candidate_id": "A03",
+      "language": "Lhasa Tibetan",
+      "source_id": "bartee2000",
+      "print_page": 112,
+      "pdf_page": 114,
+      "source_location": "GRAMMAR II.C",
+      "page_image": "round2/page_images/bartee_pdf_114.png",
+      "transcription": "ཁོང་ཆང་ལ་དགའ་པོ་ཞེ་དྲགས་རང་མི་འདུག",
+      "wylie_project": "khong chang la dga' po zhe drags rang mi 'dug",
+      "source_translation_en": "He doesn't like barley beer very much",
+      "translation_zh": "他不太喜欢青稞酒。",
+      "tokens": [
+        {
+          "form": "ཁོང་",
+          "wylie": "khong",
+          "gloss": "3SG"
+        },
+        {
+          "form": "ཆང་",
+          "wylie": "chang",
+          "gloss": "barley.beer"
+        },
+        {
+          "form": "ལ་",
+          "wylie": "la",
+          "gloss": "LA"
+        },
+        {
+          "form": "དགའ་པོ་",
+          "wylie": "dga' po",
+          "gloss": "fond"
+        },
+        {
+          "form": "ཞེ་དྲགས་",
+          "wylie": "zhe drags",
+          "gloss": "very"
+        },
+        {
+          "form": "རང་",
+          "wylie": "rang",
+          "gloss": "LIM"
+        },
+        {
+          "form": "མི་",
+          "wylie": "mi",
+          "gloss": "NEG"
+        },
+        {
+          "form": "འདུག་",
+          "wylie": "'dug",
+          "gloss": "AUX.SENS"
+        }
+      ],
+      "lexeme": "dga' po",
+      "semantic_family_working": "LIKE",
+      "experiencer": {
+        "text": "ཁོང་ khong",
+        "flagging": "ZERO"
+      },
+      "target": {
+        "text": "ཆང་ལ་ chang la",
+        "flagging": "la",
+        "realization": "NP",
+        "content_type": "ENTITY"
+      },
+      "scope": "同页实体NP对照；与A01一起支持同谓词同la框架兼容实体／名物化事件。",
+      "final_semantic_node": null,
+      "comparison_eligible": null
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "family": "WANT",
+      "lexeme": "dgos",
+      "needed": "EVENT NP",
+      "result": "not_found_in_checked_candidates",
+      "evidence": "Bartee PDF77 p75 I.A.2 I want to buy one kilo 为V+ dgos；PDF131 p129 对话 I want to introduce you 为... ngo sprod zhu dgos，均无事件名物化标记。不得将英语want to当作NP证据。"
+    },
+    {
+      "family": "HAPPY",
+      "needed": "ordinary ENTITY target",
+      "result": "not_found_in_two_textbooks_search",
+      "evidence": "Tournadre所见完整HAPPY句为PDF92无Y与PDF269事件名物化（已入TB16–17）；其余词表不足以补例。"
+    }
+  ],
+  "excluded": [
+    "Bartee PDF115/120英语Translate into Tibetan练习，不据英语自行造藏句。",
+    "Tournadre PDF265、316英语翻译练习，不据英语自行造藏句。",
+    "Tournadre PDF396儿童喜欢游戏属文言藏语附录，不并入标准口语。"
+  ],
+  "additional_frame_evidence": [
+    {
+      "source_id": "tournadre2003",
+      "print_page": 222,
+      "pdf_page": 215,
+      "page_image": "round2/page_images/tournadre_pdf_215.png",
+      "source_location": "16.3.1 The modal verb dgos",
+      "source_statement_en": "The subject of dgos used as a main verb must be in the dative and the object in the absolutive.",
+      "secondary_statement_en": "As shown above, the verb may occur alone without auxiliary dgos, mi-dgos and may then be best translated as I (do not) want, while with the auxiliary it may be translated as need.",
+      "project_note": "来源关于dgos主谓词的框架陈述；不能据此直接改Bartee实例的表形。Tournadre标准口语与Bartee教材按各自来源保留。无助动词WANT与有助动词NEED的倾向亦须保留。"
+    },
+    {
+      "source_id": "tournadre2003",
+      "print_page": 223,
+      "pdf_page": 216,
+      "page_image": "round2/page_images/tournadre_pdf_216.png",
+      "source_location": "16.3.1 开头第二例",
+      "transcription": "ངར་ཇ་མི་དགོས།",
+      "wylie_project": "ngar ja mi dgos",
+      "source_translation_en": "I don't want any tea.",
+      "translation_zh": "我不想要茶。",
+      "gloss_project": "1SG.LA tea NEG want",
+      "tokens": [
+        {
+          "form": "ངར་",
+          "wylie": "nga-r",
+          "gloss": "1SG-LA"
+        },
+        {
+          "form": "ཇ་",
+          "wylie": "ja",
+          "gloss": "tea"
+        },
+        {
+          "form": "མི་",
+          "wylie": "mi",
+          "gloss": "NEG"
+        },
+        {
+          "form": "དགོས་",
+          "wylie": "dgos",
+          "gloss": "want"
+        }
+      ],
+      "experiencer": {
+        "text": "ངར་ ngar",
+        "flagging": "r"
+      },
+      "target": {
+        "text": "ཇ་ ja",
+        "flagging": "ZERO",
+        "realization": "NP",
+        "content_type": "ENTITY"
+      },
+      "project_note": "补充框架证据，未占正式TB号。此例不补足WANT事件NP缺口；作为标准口语实体例可由主任务决定是否收入。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-21",
+  "examples": 39,
+  "matrix_question_cells": 0,
+  "matrix_cells": 48,
+  "gap_audit_file": "gap_audit_20261119/matrix_audit.json",
+  "source_excerpt_match_count": 39,
+  "token_gloss_alignment": "passed for every record",
+  "comparison_eligible_assigned": false,
+  "source_snapshot_count": 13,
+  "supplement_snapshot_count": 9,
+  "reading_document": "02_语言材料/马来语/马来语心理谓词_实体事件构式_例句与标注.md",
+  "reading_document_sha256": "dde7fd5afa423ee0ed6826afd53de9111018d01b4837894beef845c38df99347"
+}

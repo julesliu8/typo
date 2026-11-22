@@ -1,0 +1,31 @@
+[
+  {
+    "query": "Tibetan \"satisfied\" \"with\" grammar example",
+    "url": "https://www.bing.com/search?q=Tibetan%20%22satisfied%22%20%22with%22%20grammar%20example",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+  },
+  {
+    "query": "Tibetan \"happy with\" Tibetan grammar",
+    "url": "https://www.bing.com/search?q=Tibetan%20%22happy%20with%22%20Tibetan%20grammar",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+  },
+  {
+    "query": "Lhasa Tibetan \"want\" \"nominalized\"",
+    "url": "https://www.bing.com/search?q=Lhasa%20Tibetan%20%22want%22%20%22nominalized%22",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+  },
+  {
+    "url": "https://html.duckduckgo.com/html/?q=Tibetan+%22satisfied%22+%22with%22+grammar",
+    "status": 202,
+    "file": "search_extra_0.html",
+    "text": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite+2a60@duckduckgo.com Code: 2a60 here . //--> "
+  },
+  {
+    "url": "https://www.google.com/search?q=Tibetan+%22happy+with%22+grammar&gbv=1",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://soas-repository.worktribe.com/output/420018/lhasa-tibetan-predicates",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "word": "gembira",
+    "read_kwic_rows": 100,
+    "unique_locators": 100,
+    "manual_review_counts": {
+      "nominal_event_or_state_PP": 9,
+      "no_explicit_target_in_saved_KWIC_or_other": 34,
+      "finite_clause_or_reason_condition": 21,
+      "VP_or_perception_clause": 13,
+      "nominal_modifier_or_emotion_label": 22,
+      "bare_NP_surface_candidate": 1
+    },
+    "immediate_outer_marker_counts": {
+      "dengan": 8,
+      "no_listed_immediate_marker": 91,
+      "mengenai": 1
+    }
+  },
+  {
+    "word": "senang",
+    "read_kwic_rows": 100,
+    "unique_locators": 100,
+    "manual_review_counts": {
+      "no_explicit_target_in_saved_KWIC_or_other": 19,
+      "nonpsych_easy_or_material_comfort": 64,
+      "VP_or_perception_clause": 3,
+      "entity_PP_semantic_overlap_candidate": 2,
+      "nominal_emotion_with_target_PP": 2,
+      "finite_clause_or_reason_condition": 2,
+      "nominal_event_or_state_PP": 8
+    },
+    "immediate_outer_marker_counts": {
+      "no_listed_immediate_marker": 89,
+      "dengan": 8,
+      "terhadap": 2,
+      "mengenai": 1
+    }
+  },
+  {
+    "word": "bahagia",
+    "read_kwic_rows": 100,
+    "unique_locators": 100,
+    "manual_review_counts": {
+      "VP_or_activity_clause": 2,
+      "no_explicit_target_in_saved_KWIC_or_other": 36,
+      "nominal_modifier_or_emotion_label": 39,
+      "nominal_event_or_state_PP": 1,
+      "proper_name_or_title": 10,
+      "finite_clause_or_reason_condition": 9,
+      "fragment_no_experiencer": 2,
+      "NP_PP_choice_result_person_ambiguous": 1
+    },
+    "immediate_outer_marker_counts": {
+      "no_listed_immediate_marker": 96,
+      "dengan": 3,
+      "pada": 1
+    }
+  },
+  {
+    "word": "seronok",
+    "read_kwic_rows": 100,
+    "unique_locators": 100,
+    "manual_review_counts": {
+      "no_explicit_target_in_saved_KWIC_or_other": 26,
+      "finite_clause_or_reason_condition": 14,
+      "nominal_modifier_or_emotion_label": 6,
+      "VP_or_activity_clause": 28,
+      "nominal_event_or_state_PP": 3,
+      "stimulus_subject_or_predicative_candidate": 20,
+      "bare_NP_photo_caption_candidate": 1,
+      "NP_PP_event_or_object_ambiguous": 1,
+      "nominal_emotion_with_target_PP": 1
+    },
+    "immediate_outer_marker_counts": {
+      "no_listed_immediate_marker": 95,
+      "dengan": 5
+    }
+  }
+]

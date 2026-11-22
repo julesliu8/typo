@@ -1,0 +1,22 @@
+{
+  "id": "tournadre2003",
+  "authors": [
+    "Nicolas Tournadre",
+    "Sangda Dorje"
+  ],
+  "translator": "Charles Ramble",
+  "year": 2003,
+  "title": "Manual of Standard Tibetan: Language and Civilization",
+  "publisher": "Snow Lion Publications",
+  "isbn": "1-55939-189-8",
+  "mouton": false,
+  "pdf_file": "tournadre2003.pdf",
+  "pdf_pages": 543,
+  "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Sino-Tibetan/Tibetan%2C%20Manual%20of%20Standard%20%28Tournadre%20%26%20Sangda%20Dorje%29.pdf",
+  "sha256": "3f417d7ca48cda5796905d10c63cf94d7b9ce4060e253985252f02902dbfdcbe",
+  "access_record": "tournadre_small_ranges_source.json",
+  "reading_status": "标题、版权、语言范围、所引例页、格框架分析页及目标词表已看图核读",
+  "variety": "标准中央口语及其书写形式；以拉萨地区为基础，作者明确不等同严格拉萨城市方言（pp25–26/PDF24–25）",
+  "print_pdf_mapping": "非固定偏移，逐例存印刷页和PDF页；不据文件页数宣称原书无缺页",
+  "scope_warning": "TB16–19为标准口语补充，不自动混入Bartee拉萨子库作同方言格交替证据"
+}
