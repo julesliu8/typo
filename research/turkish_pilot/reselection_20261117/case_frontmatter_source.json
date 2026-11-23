@@ -1,0 +1,17 @@
+{
+  "name": "case_frontmatter",
+  "requested_url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110666137-fm/pdf",
+  "attempts": [
+    {
+      "proxy": null,
+      "status": 202,
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110666137-fm/pdf",
+      "challenge_or_empty": true
+    },
+    {
+      "proxy": "http://127.0.0.1:7897",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.degruyterbrill.com', port=443): Read timed out. (read timeout=10)"
+    }
+  ],
+  "success": false
+}

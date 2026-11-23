@@ -1,0 +1,18 @@
+{
+  "name": "turkish_psych_title",
+  "requested_url": "https://api.crossref.org/works?query.title=Turkish+psych&rows=20&filter=prefix%3A10.1515",
+  "final_url": "https://api.crossref.org/works?query.title=Turkish+psych&rows=20&filter=prefix%3A10.1515",
+  "accessed_utc": "2026-11-17T15:11:39.939294+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 163855,
+  "sha256": "7839634a6aadf85fa54e347b73310b136dee843e678647417912b7edfa551825",
+  "file": "turkish_psych_title.json",
+  "attempts": [
+    {
+      "proxy": null,
+      "status": 200,
+      "url": "https://api.crossref.org/works?query.title=Turkish+psych&rows=20&filter=prefix%3A10.1515"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-22",
+  "candidate_examples": [
+    {
+      "id": "T32",
+      "lexeme": "hoşuna gitmek",
+      "status": "Teaching-source event nominalization in Y-NOM subject position; review embedded geçir- morphology against the project exclusion rule."
+    }
+  ],
+  "open_slots": [
+    {
+      "lexeme": "beğenmek",
+      "content": "EVENT",
+      "status": "Göksel & Kerslake 2005 p.366 describes -mA complements for beğen- among attitude verbs, but the printed example is affet-; no complete target example was identified in the checked materials."
+    },
+    {
+      "lexeme": "âşık olmak",
+      "content": "EVENT",
+      "status": "Only the BivalTyp person-object example is present in the checked pilot materials; no eligible event example identified."
+    }
+  ],
+  "scope_limit": "Checked materials are the local 31-record pilot and Windows 2026-11-17 Turkish source search. Non-hits do not establish rarity or ungrammaticality."
+}

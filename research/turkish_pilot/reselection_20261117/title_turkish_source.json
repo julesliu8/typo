@@ -1,0 +1,18 @@
+{
+  "name": "title_turkish",
+  "requested_url": "https://api.crossref.org/works?query.title=Turkish&rows=100&filter=prefix%3A10.1515",
+  "final_url": "https://api.crossref.org/works?query.title=Turkish&rows=100&filter=prefix%3A10.1515",
+  "accessed_utc": "2026-11-17T15:11:34.664071+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 235725,
+  "sha256": "07f6652adfd1222d4f6cc7f1228464fd2053c447416235cf8905ea9e476fcf3e",
+  "file": "title_turkish.json",
+  "attempts": [
+    {
+      "proxy": null,
+      "status": 200,
+      "url": "https://api.crossref.org/works?query.title=Turkish&rows=100&filter=prefix%3A10.1515"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "case_googlebooks",
+  "requested_url": "https://www.googleapis.com/books/v1/volumes?q=isbn:9783110666137",
+  "attempts": [
+    {
+      "proxy": null,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.googleapis.com', port=443): Max retries exceeded with url: /books/v1/volumes?q=isbn:9783110666137 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.googleapis.com', port=443) at 0x281f8675810>, 'Connection to www.googleapis.com timed out. (connect timeout=10)'))"
+    },
+    {
+      "proxy": "http://127.0.0.1:7897",
+      "error": "SSLError: HTTPSConnectionPool(host='www.googleapis.com', port=443): Max retries exceeded with url: /books/v1/volumes?q=isbn:9783110666137 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))"
+    }
+  ],
+  "success": false
+}

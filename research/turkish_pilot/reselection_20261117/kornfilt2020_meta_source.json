@@ -1,0 +1,18 @@
+{
+  "name": "kornfilt2020_meta",
+  "requested_url": "https://api.crossref.org/works/10.1515/9783110666137-004",
+  "final_url": "https://api.crossref.org/works/10.1515/9783110666137-004",
+  "accessed_utc": "2026-11-17T15:12:47.652923+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 2139,
+  "sha256": "cf32788303fa86cf84b3da6362ec326e52dbf302e885f8cf6afbd63a64e62143",
+  "file": "kornfilt2020_meta.json",
+  "attempts": [
+    {
+      "proxy": null,
+      "status": 200,
+      "url": "https://api.crossref.org/works/10.1515/9783110666137-004"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-22",
+  "records": 32,
+  "cells": {
+    "E:NOM|Y:ACC|ENTITY": [
+      "T01",
+      "T04",
+      "T07"
+    ],
+    "E:NOM|Y:ZERO_OBJECT|ENTITY": [
+      "T02",
+      "T03",
+      "T15"
+    ],
+    "E:NOM|Y:ACC|EVENT": [
+      "T05",
+      "T06",
+      "T17",
+      "T18",
+      "T21"
+    ],
+    "E:NOM|Y:ACC|CONTENT_UNRESOLVED": [
+      "T08"
+    ],
+    "E:NOM|Y:ABL|ENTITY": [
+      "T09",
+      "T26"
+    ],
+    "E:NOM|Y:ABL|STATE_NP": [
+      "T10"
+    ],
+    "E:NOM|Y:ABL|EVENT": [
+      "T11",
+      "T28"
+    ],
+    "E:GEN/POSS|Y:NOM|ENTITY": [
+      "T12",
+      "T13",
+      "T14"
+    ],
+    "E:NOM|Y:ZERO_OBJECT|EVENT": [
+      "T16"
+    ],
+    "E:NOM|Y:KI_FINITE|EVENT": [
+      "T19"
+    ],
+    "E:NOM|Y:BARE_FINITE_OPT|EVENT": [
+      "T20"
+    ],
+    "E:NOM|Y:DAT|ENTITY": [
+      "T22",
+      "T29",
+      "T31"
+    ],
+    "E:NOM|Y:DAT|EVENT": [
+      "T23",
+      "T24",
+      "T25",
+      "T27",
+      "T30"
+    ],
+    "E:GEN/POSS|Y:NOM|EVENT": [
+      "T32"
+    ]
+  },
+  "scope_limit": "Coverage by provisional content label and outer frame only; not final eight-node coding. ZERO_OBJECT is an NP without an accusative suffix, not an omitted Y."
+}

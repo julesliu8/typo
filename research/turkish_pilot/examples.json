@@ -525,5 +525,22 @@
     "location": "#113",
     "note": "主动状态变化表达；不是被动或 CAUS。事件式本轮未取得合格例证。",
     "source_quote": "Mehmet Filize âşık oldu."
+  },
+  {
+    "id": "T32",
+    "lexeme": "hoşuna gitmek",
+    "content": "EVENT",
+    "realization": "NMLZ_NP_SUBJECT",
+    "e_flag": "GEN/POSS",
+    "y_flag": "NOM",
+    "frame_group": "E:GEN/POSS|Y:NOM",
+    "original": "Melek’le vakit geçirmek benim hoşuma gidiyor. Eğlenceli bir kız.",
+    "segmentation": "Melek-le vakit geçir-mek ben-im hoş-um-a git-iyor Eğlenceli bir kız",
+    "gloss": "PN-COM time spend-NMLZ 1SG-GEN liking-POSS.1SG-DAT go-IPFV fun-ADJ INDEF girl",
+    "translation": "我喜欢和梅莱克共度时光。她是个有趣的女孩。",
+    "source": "ETG",
+    "location": "事件例，比较 hoşuna gitmek 与 hoşlanmak 的段落",
+    "note": "Y 是 -mAk 事件名物化短语 `Melek’le vakit geçirmek`，作主格主语；E 由 `benim`-GEN 显现，并由 `hoş-um` 领属词尾索引。`Melek’le` 的共伴格属于事件内部。教学页面另给同一活动的 hoşlanmak-DAN 改写，不能当作控制好词形与框架的最小对。`vakit geçirmek` 含派生形式 geçir-；目标心理谓词仍是非使役的 hoşuna gitmek。若本项目把 CAUS 排除扩展到事件补语内部，此例保留候选、不进严格范围。",
+    "source_quote": "Melek’le vakit geçirmek benim hoşuma gidiyor. Eğlenceli bir kız."
   }
 ]
