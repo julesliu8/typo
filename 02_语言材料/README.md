@@ -2,21 +2,23 @@
 
 六语新增用例和次要表达见[补充例句档案](六语心理谓词_补充例句与次要表达.md)。
 
-这里只放阅读用的例句与构式稿。网页、PDF、OCR 和机器可读数据仍保留在各自的 `research` 采集目录，通过下面的入口查找。
+这里按语言收录可直接阅读的例句与构式材料。原始网页、PDF、OCR 和机器可读数据按批次存放于 `research` 采集目录。
 
 另有2026-11-15新增的[韩语母语者测试说明与中英情境](韩语/母语者测试/研究者说明与测试表.md)和[离线填写表](韩语/母语者测试/韩语心理词_离线测试表.html)，配套[英语explications与待测草案](../03_文献笔记/NSM/三语言心理词_英语explications与待测草案_20261115.md)。这些是自拟试测材料，允许多词语义重叠，尚无受试者回答，不计入下表已采例句。
 
 ## MGL 五语补充
 
-[五语对照总表](../research/mgl_supplement_20261202/expanded/README.md)汇总第二章固定情景和第三章心理谓词构式。各语言入口另收一条 MGL 原书的破坏义例句，用于对照典型施事和受事的表达。科雷马尤卡吉尔语的活动 LIKE 和 LOVE 仍待补。
+每个语言目录的 `README.md` 是一份完整分册。开头是第二章固定情景总表和第三章谓词、构式与核心性总表，随后可沿表中的链接查看原句、gloss、译文和出处。每份还列一条 MGL 原书的典型破坏义施事句。跨语言比较见[五语对照总表](../research/mgl_supplement_20261202/expanded/README.md)。
 
-|语言|心理谓词材料|破坏义施事对照|
-|---|---|---|
-|[巴斯克语](巴斯克语/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/Basque.md)|弄坏汽车|
-|[白苗语](白苗语/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/White_Hmong.md)|劈竹子|
-|[列兹金语](列兹金语/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/Lezgian.md)|打破罐子|
-|[科雷马尤卡吉尔语](科雷马尤卡吉尔语/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/Kolyma_Yukaghir.md)|折断棍子|
-|[Slave/Dene](Slave_Dene/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/Slave_Dene.md)|砍木头|
+| 语言分册 | 破坏义施事对照 |
+| --- | --- |
+| [巴斯克语](巴斯克语/README.md) | 弄坏汽车 |
+| [白苗语](白苗语/README.md) | 劈竹子 |
+| [列兹金语](列兹金语/README.md) | 打破罐子 |
+| [科雷马尤卡吉尔语](科雷马尤卡吉尔语/README.md) | 折断棍子 |
+| [Slave/Dene](Slave_Dene/README.md) | 砍木头 |
+
+科雷马尤卡吉尔语的活动 LIKE 和 LOVE 仍缺严格例句。白苗语活动 LOVE 的苗文译稿未标译者方言。
 
 ## 其余语言材料
 
