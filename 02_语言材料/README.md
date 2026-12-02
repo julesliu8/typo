@@ -6,6 +6,20 @@
 
 另有2026-11-15新增的[韩语母语者测试说明与中英情境](韩语/母语者测试/研究者说明与测试表.md)和[离线填写表](韩语/母语者测试/韩语心理词_离线测试表.html)，配套[英语explications与待测草案](../03_文献笔记/NSM/三语言心理词_英语explications与待测草案_20261115.md)。这些是自拟试测材料，允许多词语义重叠，尚无受试者回答，不计入下表已采例句。
 
+## MGL 五语补充
+
+[五语对照总表](../research/mgl_supplement_20261202/expanded/README.md)汇总第二章固定情景和第三章心理谓词构式。各语言入口另收一条 MGL 原书的破坏义例句，用于对照典型施事和受事的表达。科雷马尤卡吉尔语的活动 LIKE 和 LOVE 仍待补。
+
+|语言|心理谓词材料|破坏义施事对照|
+|---|---|---|
+|[巴斯克语](巴斯克语/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/Basque.md)|弄坏汽车|
+|[白苗语](白苗语/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/White_Hmong.md)|劈竹子|
+|[列兹金语](列兹金语/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/Lezgian.md)|打破罐子|
+|[科雷马尤卡吉尔语](科雷马尤卡吉尔语/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/Kolyma_Yukaghir.md)|折断棍子|
+|[Slave/Dene](Slave_Dene/README.md)|[心理谓词分册](../research/mgl_supplement_20261202/expanded/Slave_Dene.md)|砍木头|
+
+## 其余语言材料
+
 |语言|阅读材料|原始资料及数据|
 |---|---|---|
 |藏语：第二轮25条教材记录；另有6个TSC论文例号／7个分句|**[逐词gloss与实体／事件对照](藏语/藏语心理谓词_逐词标注与实体事件补例_第二轮.md)**；[TSC摘引及其他拉萨语料评估](藏语/拉萨藏语TSC公开摘引_心理谓词补充语料.md)；[首轮19条](藏语/藏语心理谓词_首轮语料与标记核查.md)保留历史转录|[采集说明](../research/tibetan_pilot/README.md)、[TSC摘引表](../research/tibetan_pilot/lhasa_corpus/examples.json)、[Excel表](../outputs/01a1de2d-43be-7951-ba62-602845f1c9cf/藏语心理谓词_实体事件对照与逐例gloss.xlsx)；严格拉萨材料共19条教学例和6个选择性公开会话例，另有两套新闻朗读文本；总量与语体仍不足以纳入核心系统比较|
