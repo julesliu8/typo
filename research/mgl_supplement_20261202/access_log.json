@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-02",
+  "method": "embedded PDF text extraction; no OCR",
+  "library_api_lookup": "Each filename checked before source retrieval; no matching record found at lookup stage. Original full texts were ingested after extraction, with metadata and SHA-256.",
+  "items": [
+    {
+      "source_pdf": "10.1515_9783110765816.pdf",
+      "title": "A Grammar of Kakataibo",
+      "author": "Roberto Zariquiey",
+      "year": 2018,
+      "series": "MGL 75",
+      "sha256": "746f1eee839ef24419426aa88bd2af688aa5241e3de7fee6e2e3579485420cc7",
+      "bytes": 154712931,
+      "text_coverage": 0.9971,
+      "library_ingest_record": "746f1eee839ef244",
+      "lookup_before_ingest": "no filename hit",
+      "extraction": "embedded text",
+      "ocr": false
+    },
+    {
+      "source_pdf": "10.1515_9783110765212.pdf",
+      "title": "A Grammar of Bangime",
+      "author": "Jeffrey Heath; Abbie Hantgan",
+      "year": 2018,
+      "series": "MGL 76",
+      "sha256": "5ecf42a55ca1719e9dfde19bbb850ceefd3c50302e3f24359f02bda60bd34d99",
+      "bytes": 13824320,
+      "text_coverage": 0.9941,
+      "library_ingest_record": "5ecf42a55ca1719e",
+      "lookup_before_ingest": "no filename hit",
+      "extraction": "embedded text",
+      "ocr": false
+    },
+    {
+      "source_pdf": "10.1515_9783110765809.pdf",
+      "title": "A Grammar of Khatso",
+      "author": "Chris Donlay",
+      "year": 2019,
+      "series": "MGL 77",
+      "sha256": "615b11996dda276443d70920c22f26806717c6bdc9be7b71f05b0e8e76e43fef",
+      "bytes": 23611475,
+      "text_coverage": 1.0,
+      "library_ingest_record": "615b11996dda2764",
+      "lookup_before_ingest": "no filename hit",
+      "extraction": "embedded text",
+      "ocr": false
+    },
+    {
+      "source_pdf": "10.1515_9783110748000.pdf",
+      "title": "A Grammar of Gurung",
+      "author": "Kristine A. Hildebrandt",
+      "year": 2025,
+      "series": "MGL 80",
+      "sha256": "58f34aa20693aa920640b6d081671b2d5f413f0682db80b8cfb93a4306c26c21",
+      "bytes": 9947829,
+      "text_coverage": 0.991,
+      "library_ingest_record": "58f34aa20693aa92",
+      "lookup_before_ingest": "no filename hit",
+      "extraction": "embedded text",
+      "ocr": false
+    },
+    {
+      "source_pdf": "10.1515_9783110746884.pdf",
+      "title": "A Grammar of Gurindji",
+      "author": "Felicity Meakins; Patrick McConvell",
+      "year": 2021,
+      "series": "MGL 91",
+      "sha256": "b5016576b1953ed8ee916262b31096215c901424cf11b0be4a2ed5c7c322fde2",
+      "bytes": 5523624,
+      "text_coverage": 0.9923,
+      "library_ingest_record": "b5016576b1953ed8",
+      "lookup_before_ingest": "no filename hit",
+      "extraction": "embedded text",
+      "ocr": false
+    },
+    {
+      "source_pdf": "10.1515_9783111546681.pdf",
+      "title": "A Grammar of Hmong",
+      "author": "Nathan M. White",
+      "year": 2025,
+      "series": "MGL 99",
+      "sha256": "1abc379e3b85f63f8561fd4f39b5764d515a5c9b7cafa3309eb18afeb66db727",
+      "bytes": 5430231,
+      "text_coverage": 0.9982,
+      "library_ingest_record": "1abc379e3b85f63f",
+      "lookup_before_ingest": "no filename hit",
+      "extraction": "embedded text",
+      "ocr": false
+    }
+  ]
+}

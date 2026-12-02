@@ -1,0 +1,296 @@
+[
+  {
+    "filename": "10.1515_9783110873733.pdf",
+    "sha256": "d54ab5dbec616e31279975c6453bc364256691844194a9c790d0404a78b16f36",
+    "bytes": 41552777,
+    "pdf_pages": 864,
+    "text_pages": 860,
+    "text_coverage": 0.9953703703703703,
+    "text_chars": 1793081,
+    "text_status": "embedded",
+    "extraction_errors": [],
+    "language_described": "Kayardild",
+    "title": "A Grammar of Kayardild",
+    "authors": [
+      "Nicholas D. Evans"
+    ],
+    "year": 1995,
+    "mgl_volume": 15,
+    "filename_lookup_found": false,
+    "library_record": "d54ab5dbec616e31",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110883053.pdf",
+    "sha256": "3a1ab9870af94bde3018f49b56e9416e1352e7c001a46ea8e0c54bbf6a9260df",
+    "bytes": 24030857,
+    "pdf_pages": 788,
+    "text_pages": 777,
+    "text_coverage": 0.9860406091370558,
+    "text_chars": 1515869,
+    "text_status": "embedded",
+    "extraction_errors": [],
+    "language_described": "Supyire",
+    "title": "A Grammar of Supyire",
+    "authors": [
+      "Robert Carlson"
+    ],
+    "year": 1994,
+    "mgl_volume": 14,
+    "filename_lookup_found": false,
+    "library_record": "3a1ab9870af94bde",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110885705.pdf",
+    "sha256": "e2297ed8cb8f76547023532a19a749f7a312f599ede27e64de62d67eaeb8ad27",
+    "bytes": 25284713,
+    "pdf_pages": 712,
+    "text_pages": 689,
+    "text_coverage": 0.9676966292134831,
+    "text_chars": 1541868,
+    "text_status": "partial",
+    "extraction_errors": [],
+    "language_described": "Berbice Dutch Creole",
+    "title": "A Grammar of Berbice Dutch Creole",
+    "authors": [
+      "Silvia Kouwenberg"
+    ],
+    "year": 1994,
+    "mgl_volume": 12,
+    "filename_lookup_found": false,
+    "library_record": "e2297ed8cb8f7654",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110871371.pdf",
+    "sha256": "d68f61bdee3328221b5dbe27a1b40c2785c5eee0fbe715ae0f9b71fc1bd2340e",
+    "bytes": 144707115,
+    "pdf_pages": 644,
+    "text_pages": 632,
+    "text_coverage": 0.9813664596273292,
+    "text_chars": 1081847,
+    "text_status": "embedded",
+    "extraction_errors": [],
+    "language_described": "Wardaman",
+    "title": "A Grammar of Wardaman",
+    "authors": [
+      "Francesca C. Merlan"
+    ],
+    "year": 1994,
+    "mgl_volume": 11,
+    "filename_lookup_found": false,
+    "library_record": "d68f61bdee332822",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110880915.pdf",
+    "sha256": "5db17e866c642110b3da5a89f00d9e10076111a527a6c24b220aa454f2212b07",
+    "bytes": 15016956,
+    "pdf_pages": 472,
+    "text_pages": 461,
+    "text_coverage": 0.9766949152542372,
+    "text_chars": 838422,
+    "text_status": "partial",
+    "extraction_errors": [],
+    "language_described": "Dumi",
+    "title": "A Grammar of Dumi",
+    "authors": [
+      "George van Driem"
+    ],
+    "year": 1993,
+    "mgl_volume": 10,
+    "filename_lookup_found": false,
+    "library_record": "5db17e866c642110",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110884210.pdf",
+    "sha256": "6873311aafbe4ea45e0e72c425da61d3e64dc1dab5c105a410ea2cacb8b6dcaf",
+    "bytes": 14843231,
+    "pdf_pages": 588,
+    "text_pages": 586,
+    "text_coverage": 0.9965986394557823,
+    "text_chars": 1165438,
+    "text_status": "embedded",
+    "extraction_errors": [],
+    "language_described": "Lezgian",
+    "title": "A Grammar of Lezgian",
+    "authors": [
+      "Martin Haspelmath"
+    ],
+    "year": 1993,
+    "mgl_volume": 9,
+    "filename_lookup_found": false,
+    "library_record": "6873311aafbe4ea4",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110850512.pdf",
+    "sha256": "32ead73f865af82e38ebdd3b821a262a9beeb97c5ab20e76b6cfa51e092ad737",
+    "bytes": 74972923,
+    "pdf_pages": 368,
+    "text_pages": 360,
+    "text_coverage": 0.9782608695652174,
+    "text_chars": 536967,
+    "text_status": "partial",
+    "extraction_errors": [],
+    "language_described": "Lango",
+    "title": "A Grammar of Lango",
+    "authors": [
+      "Michael Noonan"
+    ],
+    "year": 1992,
+    "mgl_volume": 7,
+    "filename_lookup_found": false,
+    "library_record": "32ead73f865af82e",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110846027.pdf",
+    "sha256": "3b58756a4cf34dc62478f54f653c10604f04c07500890b9ad8f58378f4d5cee2",
+    "bytes": 10015525,
+    "pdf_pages": 400,
+    "text_pages": 396,
+    "text_coverage": 0.99,
+    "text_chars": 576371,
+    "text_status": "embedded",
+    "extraction_errors": [],
+    "language_described": "Tauya",
+    "title": "A Grammar of Tauya",
+    "authors": [
+      "Lorna MacDonald"
+    ],
+    "year": 1990,
+    "mgl_volume": 6,
+    "filename_lookup_found": false,
+    "library_record": "3b58756a4cf34dc6",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110861822.pdf",
+    "sha256": "b59472cb99e3b9931d6990ef85d734a14a3d025aea91e7dc66808f31fbed060c",
+    "bytes": 51135411,
+    "pdf_pages": 1416,
+    "text_pages": 1378,
+    "text_coverage": 0.9731638418079096,
+    "text_chars": 2455623,
+    "text_status": "partial",
+    "extraction_errors": [],
+    "language_described": "Slave",
+    "title": "A Grammar of Slave",
+    "authors": [
+      "Keren Rice"
+    ],
+    "year": 1989,
+    "mgl_volume": 5,
+    "filename_lookup_found": false,
+    "library_record": "b59472cb99e3b993",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110846812.pdf",
+    "sha256": "5f1eb9a843f660fa288472c38be7fc7342e999581a834f4e947206efd7483ed9",
+    "bytes": 18909612,
+    "pdf_pages": 604,
+    "text_pages": 593,
+    "text_coverage": 0.9817880794701986,
+    "text_chars": 1026878,
+    "text_status": "embedded",
+    "extraction_errors": [],
+    "language_described": "Limbu",
+    "title": "A Grammar of Limbu",
+    "authors": [
+      "George van Driem"
+    ],
+    "year": 1987,
+    "mgl_volume": 4,
+    "filename_lookup_found": false,
+    "library_record": "5f1eb9a843f660fa",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110861846.pdf",
+    "sha256": "ff0a48908e3b1c537ecb9899cf38a64773f9bc12a6210fbca3634e4f165d2375",
+    "bytes": 17093033,
+    "pdf_pages": 616,
+    "text_pages": 603,
+    "text_coverage": 0.9788961038961039,
+    "text_chars": 624672,
+    "text_status": "partial",
+    "extraction_errors": [],
+    "language_described": "Kilivila",
+    "title": "Kilivila: The Language of the Trobriand Islanders",
+    "authors": [
+      "Gunter Senft"
+    ],
+    "year": 1986,
+    "mgl_volume": 3,
+    "filename_lookup_found": false,
+    "library_record": "ff0a48908e3b1c53",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110884975.pdf",
+    "sha256": "9e6dccf60c3092748b11e4c7ad1c3ee34ddd8a883d9fe4ad3d31e21c56c90f37",
+    "bytes": 65719802,
+    "pdf_pages": 420,
+    "text_pages": 412,
+    "text_coverage": 0.9809523809523809,
+    "text_chars": 497729,
+    "text_status": "embedded",
+    "extraction_errors": [],
+    "language_described": "Modern Breton",
+    "title": "A Grammar of Modern Breton",
+    "authors": [
+      "Ian Press"
+    ],
+    "year": 1986,
+    "mgl_volume": 2,
+    "filename_lookup_found": false,
+    "library_record": "9e6dccf60c309274",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110881998.pdf",
+    "sha256": "121db658e7d643b11da77d61529f145a2552b6de85baa9faad1234b1049aa5e0",
+    "bytes": 15298342,
+    "pdf_pages": 976,
+    "text_pages": 970,
+    "text_coverage": 0.9938524590163934,
+    "text_chars": 1113118,
+    "text_status": "embedded",
+    "extraction_errors": [],
+    "language_described": "Pipil",
+    "title": "The Pipil Language of El Salvador",
+    "authors": [
+      "Lyle Campbell"
+    ],
+    "year": 1985,
+    "mgl_volume": 1,
+    "filename_lookup_found": false,
+    "library_record": "121db658e7d643b1",
+    "library_action": "ingested embedded text"
+  },
+  {
+    "filename": "10.1515_9783110197174.pdf",
+    "sha256": "e1ab6661397bc7226de431d9e6db57bac1e9df5cb4df076f2448229139f074dd",
+    "bytes": 25713835,
+    "pdf_pages": 628,
+    "text_pages": 618,
+    "text_coverage": 0.9840764331210191,
+    "text_chars": 985034,
+    "text_status": "embedded",
+    "extraction_errors": [],
+    "language_described": "Kolyma Yukaghir",
+    "title": "A Grammar of Kolyma Yukaghir",
+    "authors": [
+      "Elena Maslova"
+    ],
+    "year": 2003,
+    "mgl_volume": 27,
+    "filename_lookup_found": false,
+    "library_record": "e1ab6661397bc722",
+    "library_action": "ingested embedded text"
+  }
+]

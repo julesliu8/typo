@@ -1,0 +1,875 @@
+{
+  "results": [
+    {
+      "filename": "KYT_all_sf.txt",
+      "source": "https://kytexts.github.io/KYT_all_sf.txt",
+      "sha256": "c787a4ae966278e7994f4c497ce049af2da49efcf9cfff1ba27837ed9f05744b",
+      "record": "c787a4ae966278e7",
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_documentation.html",
+      "source": "https://www.sgr.fi/yukaghir/intro/documentation.html",
+      "sha256": "b9e7c44c3f4fa0e83f7e351a7f6f25bca13f725ace2e750e8789ce9bce7e59c0",
+      "record": "b9e7c44c3f4fa0e8",
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_eng-yuk.html",
+      "source": "https://www.sgr.fi/yukaghir/dicts/eng-yuk.html",
+      "sha256": "d1a56c450f38c1cd8d9fcc4a23ece57222274f66b43c18df1e1e839306eed25f",
+      "record": "d1a56c450f38c1cd",
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_stem1.html",
+      "source": "https://www.sgr.fi/yukaghir/dicts/stem1.html",
+      "sha256": "102cb8f7ae8f96187dbfcb0c5384c7e29f5447b9854a081c256ec6b87b3124c9",
+      "record": "102cb8f7ae8f9618",
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_stem2.html",
+      "source": "https://www.sgr.fi/yukaghir/dicts/stem2.html",
+      "sha256": "31f6b1d0e9baa0b37ca9b8ab4b6cd26b3f28b45dc44175e7eeceef11189cdd83",
+      "record": "31f6b1d0e9baa0b3",
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_stem3.html",
+      "source": "https://www.sgr.fi/yukaghir/dicts/stem3.html",
+      "sha256": "40b5e294f751312483d45a3716e7c6efa24b1a81fe3f173c79c107f945c2e6e6",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_stem4.html",
+      "source": "https://www.sgr.fi/yukaghir/dicts/stem4.html",
+      "sha256": "d0ac571f3eef0467109cf77497a634e52ce55a269f50df8508a402172d656a16",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_stem5.html",
+      "source": "https://www.sgr.fi/yukaghir/dicts/stem5.html",
+      "sha256": "25e3089bddf405d5ae8d63c1583b643f8f8c9ee75534e10bcbc45e74326ade19",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_01.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/1.html",
+      "sha256": "6b31c1d128c263463b68bfc9d9dc72f9fefe6c147cbccf4012c05158bc9394bd",
+      "record": "6b31c1d128c26346",
+      "lookup": false,
+      "matches": [
+        [
+          "(1-4)",
+          "met jOul'E - tl'E - mE marqil' - gElE jarqEdEn n'u: - lE n'u: - te: - l'El - Na: .",
+          "I love-?-PERF.PART.1/2SG girl-ACC Jarxadan name-INSTR name-TR-EV-TR.3PL",
+          "The girl I love was called Jarxadan."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_02.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/2.html",
+      "sha256": "538169adc65ead88a96a2bd0300af120ec61fed765775277a85185e049a7783b",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_03.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/3.html",
+      "sha256": "3391fe775e57ed18bc142b7a5caa998c7e7ab9bf7cdc81a5e12024fce2875d57",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_04.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/4.html",
+      "sha256": "23195b121b21450b6afdfd7780f2f5b8a0c5d5a024de3bd86cdcdb5e1a871b8e",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_05.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/5.html",
+      "sha256": "9be7acff41f994a969d459777b43937c77f60cc8c2114a22300af5551ddc0445",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_06.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/6.html",
+      "sha256": "0307ae6c120bddd066c8a0948681a8103aa784bf235bfa7ade01444c9974db61",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_07.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/7.html",
+      "sha256": "4f48c5583d804bfcb61ede51fc46355d7ed341cb10825a0bf2ba148ef7121546",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_08.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/8.html",
+      "sha256": "3e5db079c6fdc4935ccffe2591b3ccc60cacbba187b50e4a76bedb2e86b602ca",
+      "record": "3e5db079c6fdc493",
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_09.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/9.html",
+      "sha256": "f9c160987ad573c75ad3af81d705ada8ad9e5ce6a444a3e0e20ca47650302cbd",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_10.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/10.html",
+      "sha256": "e959a247697d0cba0f1da66083a88e775b7262ddf7d677faf0d9511d65281b2a",
+      "record": "e959a247697d0cba",
+      "lookup": false,
+      "matches": [
+        [
+          "(10-8)",
+          "met i:lu:l jOul - u: - l marqil' qan'in tet - u - l",
+          "I darling love-INTR-AN girl when you-0-ACC",
+          "My beloved darling girl, when will I see you?"
+        ],
+        [
+          "(10-9)",
+          "n'E = jO: - t ej - rE - l tite jo: omo - s'o:n nem - dik",
+          "REC-see-SS.IMPF walk-NONIT-AN like INTJ good-SUBN what-PRED",
+          "It would be nice to walk seeing each other."
+        ],
+        [
+          "(10-10)",
+          "tet - u - l jO: - s'i: - lu - NidE Subed'E al' - u - ja: - nu - j .",
+          "you-0-ACC see-ITER-1/2-SS.COND heart melt-0-INCH-IMPF-3SG",
+          "If I could see you for a little while, my heart would rejoice."
+        ],
+        [
+          "(10-24)",
+          "oj - c'E ojl' qolil tite mOd - u: - nun - nu - j tet",
+          "stream-IMPF.PART stream noise like hear-INTR-HAB-IMPF-3SG you",
+          "I can hear you standing and singing to me like the sound of a fast stream."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_11.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/11.html",
+      "sha256": "53154fff599cfd489e8047fdae16109ac177852d29b306584548821e1d6e2b13",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_12.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/12.html",
+      "sha256": "f624ad1629f61ea1d617d21fa90550133d8281785863c9a8b3a15db82c59c79d",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_13.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/13.html",
+      "sha256": "db60383739734bdeb91a61b2244bf9c325593c4715ef5d5727deb7820a469d4c",
+      "record": "db60383739734bde",
+      "lookup": false,
+      "matches": [
+        [
+          "(13-54)",
+          "aj tet tite mon - i , aj , mon - i ,",
+          "also you like say-3SG also say-3SG",
+          "Don't you have a face?"
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_14.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/14.html",
+      "sha256": "241a85da19a3a7f615fcd6f67b5d5502e4efefe75ca1f2c4936340d243de6b9c",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_15.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/15.html",
+      "sha256": "7ffe008240cd2f4104f1866fc662a729a382e076a58be761f77f8ce1d6dc8b5e",
+      "record": "7ffe008240cd2f41",
+      "lookup": false,
+      "matches": [
+        [
+          "(15-32)",
+          "pude jarq - o: - rE - m ta: - t SoromE tite l'E",
+          "outside ice-RES-TR-TR.3SG there-ADV.ABL man like DP",
+          "He froze her outside and made her mouth look as though she was alive and laughing."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_16.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/16.html",
+      "sha256": "3ec7f734cca401821435f5bde0a0cd2f028a26090f1821f8a09d0eb7290c3293",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_17.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/17.html",
+      "sha256": "c352ed7f6d8fc4b686a308ec3b7c6986727f52af8cb6a73286c32e1be850dc78",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_18.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/18.html",
+      "sha256": "44f40492ba2cb93ef9f8affc80ad429c3f0cdb5346cfae25951ba2c7db6d6ddf",
+      "record": "44f40492ba2cb93e",
+      "lookup": false,
+      "matches": [
+        [
+          "(18-5)",
+          "titi - me: - d'E - t l'E - t ta - NidE c'umu - d omni: - pE o: - t",
+          "like-QUAL-IMPF.PART-SS.IMPF be-SS.IMPF that-ADV.DIR all-GEN people-PL be-SS.IMPF",
+          "At that time all the people lived there."
+        ],
+        [
+          "(18-26)",
+          "qadmudul titi - me: - d'o:n nugen - pE - dE - gEn du l'e: - l'El daGanE",
+          "ring like-QUAL-SUBN arm-PL-3-PROL if be-EV still",
+          "They look as though they have a ring on the hand or foot."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_19.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/19.html",
+      "sha256": "026ee999ea7510139197e66a189b625f0e17ce1604363fe3607bb547bee3facd",
+      "record": "026ee999ea751013",
+      "lookup": false,
+      "matches": [
+        [
+          "(19-21)",
+          "ibil'E - j - bEn titi - me: - j kudu - nu - l'El ta: - t {pec'a:l'}- n'E - t .",
+          "cry-IMPF.PART-N like-QUAL-IMPF.PART become-IMPF-EV there-ADV.ABL sorrow-PROPR-IMPF.PART",
+          "He was pretending that he was crying."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_20.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/20.html",
+      "sha256": "7f8fe4724ee4dca0967fc4907f6c4af9595186d96d60f7c03d1c8af39697b6f4",
+      "record": "7f8fe4724ee4dca0",
+      "lookup": false,
+      "matches": [
+        [
+          "(20-19)",
+          "u:ni: tite l'E - l .",
+          "roasting.spit like be-AN",
+          "Like a roast."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_21.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/21.html",
+      "sha256": "c1259f50e5794dac2498986baa78dc7c012cbf394ef3148e4e6497be4b7c0938",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_22.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/22.html",
+      "sha256": "74894904df5d905b53e084b551fa910e7d008a382c79be5e3f7f6a688650f525",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_23.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/23.html",
+      "sha256": "402d67c567f00ad0f46dfb04c3ffc78acb5aa9d42b277f0adc79553843d212dd",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_24.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/24.html",
+      "sha256": "897b6811d21942c0766254600ff6011d3a1e90fb8ca3b99c759b40aabc4506ee",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_25.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/25.html",
+      "sha256": "ee17bf16e3a68a08acc28048a762df44e8b194667d6504be2d32a0483eb831af",
+      "record": "ee17bf16e3a68a08",
+      "lookup": false,
+      "matches": [
+        [
+          "(25-18)",
+          "d'E , mon - i , lem - dik anurE - mE , c'umu min",
+          "DP say-3SG what-PRED like-OF.1/2SG all take",
+          "He said: \"Well, take everything you like from that barn."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_26.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/26.html",
+      "sha256": "cd54e5ab5b9acd3bd14576371de901b266ab7a33d0ccc75d1ba738b2f1b90a95",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_27.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/27.html",
+      "sha256": "91b537b6312ab2fb98d790eb43a8928455fe122cc5b60992382fc7ba1375b31b",
+      "record": "91b537b6312ab2fb",
+      "lookup": false,
+      "matches": [
+        [
+          "(27-52)",
+          "titi - me: - j {sluc'aj} l'E - j .",
+          "like-QUAL-IMPF.PART story be-3SG",
+          "There was such a story."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_28.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/28.html",
+      "sha256": "d3882b427daaaceb992f2ad0a94e5c90ab1eb0d3795387094286c0bda66fbd34",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_29.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/29.html",
+      "sha256": "1bad82923ed53256a3c42811ed8e1ff930b13d51cdbcbfb87401a9ce338027db",
+      "record": "1bad82923ed53256",
+      "lookup": false,
+      "matches": [
+        [
+          "(29-21)",
+          "l'E - lEk oN - d'E Sa:l - Ek Sej - rE - mlE , {c'urka}- lEk , titi - me: - j",
+          "be-PRED wet-IMPF.PART tree-PRED enter-TR-OF.3SG chock-PRED like-QUAL-IMPF.PART",
+          "She brought a damp stick, a chock of wood."
+        ],
+        [
+          "(29-57)",
+          "Ojl'E - NidE c'umut n'E = tite kud - tE - jli , mon - i .",
+          "no-SS.COND all REC-like become-FUT-1PL say-3SG",
+          "Everybody will be the same."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_30.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/30.html",
+      "sha256": "7b48215ecb9e4cdb93fed848c25f13024c5cb8b9dfb63529b715a0217b969344",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_31.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/31.html",
+      "sha256": "af2df9a83b8d5c0ba4ee9af94517ce09b321ba6123477e1d79f16580896795a7",
+      "record": "af2df9a83b8d5c0b",
+      "lookup": false,
+      "matches": [
+        [
+          "(31-60)",
+          "met tite {molodoj} o: - d'Ek qodo , O:",
+          "I like young be-2SG how child",
+          "You are not young like me, are you?"
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_32.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/32.html",
+      "sha256": "e33b1bb5d0a41bd2089b72cc19ea4cb716cb3864ee5c49800b4b0e00a8a844f0",
+      "record": "e33b1bb5d0a41bd2",
+      "lookup": false,
+      "matches": [
+        [
+          "(32-19)",
+          "titi - me: - j ludul - Ek , {Zil'etc'ik}- n'E - j ludul - Ek .",
+          "like-QUAL-IMPF.PART iron-PRED waistcoat-PROPR-IMPF.PART iron-PRED",
+          "An iron waist-coat."
+        ],
+        [
+          "(32-29)",
+          "c'oGojE - gi titi - me: - j .",
+          "knife-3 like-QUAL-3SG",
+          "He had such a knife."
+        ],
+        [
+          "(32-58)",
+          "iNer - tE - m , tude c'oGojE - gi titi - me: - j el'e .",
+          "hole-TR-TR.3SG he.GEN knife-3 like-QUAL-3SG DP",
+          "He dug at it, but his knife was lika that."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_33.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/33.html",
+      "sha256": "b13798871ecc40783b5a7db4d6f5c983efe05ec20c0eb4e25bb45619a25d5369",
+      "record": "b13798871ecc4078",
+      "lookup": false,
+      "matches": [
+        [
+          "(33-14)",
+          "tamun l'e: - nun - nu - j , {kak puq} titi - me: - jo:n - pE l'e: - nun - nu - j ,",
+          "that be-HAB-IMPF-3SG like down like-QUAL-SUBN-PL be-HAB-IMPF-3SG",
+          "Our feet were like down, like pillows."
+        ],
+        [
+          "(33-38)",
+          "kOudE - t - mEk , {von vata} jO: - mEk , tamun tite",
+          "beat-FUT-TR.2SG there cotton.wool see-TR.2SG that like",
+          "Do you see cotton wool over there? You stir it and it becomes like cotton wool."
+        ],
+        [
+          "(33-39)",
+          "tamun tite an - da: {koZa}- gE l'EgE nod'in'e:r - gE",
+          "that like PRON-there leather-LOC DP chamois-LOC",
+          "It was like leather. They make purses from such leather, such chamois. It won't let air or anything come through."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_34.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/34.html",
+      "sha256": "afd660681139995fcab8dfe917dc042ecb7d6a5e3010588c32f02be21493117c",
+      "record": "afd660681139995f",
+      "lookup": false,
+      "matches": [
+        [
+          "(34-5)",
+          "ta: numO - n niNe:l - gEn ej - rE - t qamul - o: - t los'il",
+          "there house-GEN between-PROL walk-NONIT-SS.IMPF serve-RES-SS.IMPF fire",
+          "There I walked between the houses, and carried wood and hay. When I worked there my masters liked me very much."
+        ],
+        [
+          "(34-7)",
+          "ta: - t - me: - d'i: - t c'a:SEt titi - me: - d'E l'E i -{spic'ka} l'E",
+          "there-ADV.ABL-QUAL-ITER-SS.IMPF now like-QUAL-IMPF.PART DP 0-matches DP",
+          "There weren't any matches as there are now."
+        ],
+        [
+          "(34-35)",
+          "ta: leN - dE - j - bEn - pE tite kud - u - ji: , met lebe: - gE",
+          "there eat-INTR-IMPF.PART-N-PL like become-0-ITER I earth-LOC",
+          "They started eating and I boiled tea on the ground, like a grown man. We ate reindeer meat then, so I cooked it."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_35.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/35.html",
+      "sha256": "ff48755c34c2369217d31a6e1e0616c4a5510759f4f1c4dbb046a5d4f4790f69",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_36.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/36.html",
+      "sha256": "d992e210e1971112a95b26ecfa5cd88782a7860c7461efad477283b5b1e80d5e",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_37.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/37.html",
+      "sha256": "90458a426d5cd72616b9ea602d5c4e233554ab5f76d38aa6ee2f93f4b87517c9",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_38.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/38.html",
+      "sha256": "4cabf8bdadb04dc86b9ea77dde28423eff65868838610f7b2a7e14d4157a3d67",
+      "record": "4cabf8bdadb04dc8",
+      "lookup": false,
+      "matches": [
+        [
+          "(38-10)",
+          "mit numO lu:s'i: - n numO tite uj - o: - j ,",
+          "we house Russian-GEN house like do-RES-3SG",
+          "Our house was built like a Russian wooden house. On the top it had a roof like a yurt."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_39.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/39.html",
+      "sha256": "0a66449edb386e4c42cfcc9acd255b37bebae411394948d25671156b33cf76e6",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_40.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/40.html",
+      "sha256": "1f13fb143ad29010ddf802adf85e69b649059d1f8e621a5c3f191c0df30a486f",
+      "record": "1f13fb143ad29010",
+      "lookup": false,
+      "matches": [
+        [
+          "(40-7)",
+          "[ ta - N ] ta - N jurgu: [{koridor}- n'E ] {koridor} titi - me: - j",
+          "that-ATTR that-ATTR hole corridor-COM corridor like-QUAL-IMPF.PART",
+          "He went along something looking like a corridor in that hole."
+        ],
+        [
+          "(40-8)",
+          "ta - N l'E - gEn {koridor} titi - me: - j jurgu: - gEn qon - i ,",
+          "that-ATTR be-PROL corridor like-QUAL-IMPF.PART hole-PROL go-3SG",
+          "He walked along the hole looking like a corridor. He didn't have any matches."
+        ],
+        [
+          "(40-12)",
+          "pude - bEn - gi {potolok} titi - me: - l'El .",
+          "outside-N-3 ceiling like-QUAL-EV",
+          "The roof looked like a ceiling."
+        ],
+        [
+          "(40-18)",
+          "SoromE = o:n qodo - n'E - gi toukE - n'E - t omon l'E tite",
+          "man-TRANS lie-PROPR-3 dog-PROPR-SS.IMPF just DP like",
+          "A lot of people lived there with dogs."
+        ],
+        [
+          "(40-43)",
+          "ta - N marqil' el'l'o:j tite anura: - la: - l'El - u - m .",
+          "that-ATTR girl wonderful like like-INCH-EV-0-TR.3SG",
+          "He liked that girl very much."
+        ],
+        [
+          "(40-65)",
+          "tittE - l amun - dE - gE ajbi: titi - me: - Ni l'E nugen",
+          "they-NOM bone-3-LOC shadow like-QUAL-3PL DP arm",
+          "Their shapes were like shadows. Even his hand couldn't feel them."
+        ],
+        [
+          "(40-82)",
+          "tamun - gE met qa:qa: aja: - t met - kElE El = nuN - Ni",
+          "that-LOC I grandfather rejoice-SS.IMPF I-ACC NEG-find-3PL",
+          "My grandfather was happy that they wouldn't find him."
+        ],
+        [
+          "(40-101)",
+          "jaqa - d - a:s'E bude: tite jaqa - d - a:s'E bude: tite",
+          "Yakut-GEN-reindeer on like Yakut-GEN-reindeer on like",
+          "Sit here as if it were a horse."
+        ],
+        [
+          "(40-119)",
+          "irk - i - n pod'orqE l'E - j - bEn titi - me: - j .",
+          "one-0-ATTR day be-IMPF.PART-N like-QUAL-3SG",
+          "It looked like one day."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_41.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/41.html",
+      "sha256": "efd6a3c8b1ebef7e2d587c3cd156148983fd6be64cf964fffa5ffe743458bf62",
+      "record": "efd6a3c8b1ebef7e",
+      "lookup": false,
+      "matches": [
+        [
+          "(41-11)",
+          "irk - i - n {kukuSkE} puj - l titi - me: - d'o:d - E c'om - mu - l'El .",
+          "one-0-ATTR cuckoo blow-AN like-QUAL-SUBN-INSTR big-INCH-EV",
+          "They saw that he had grown as much as twenty centimetres."
+        ],
+        [
+          "(41-13)",
+          "aj irk - i - n {kukuSkE} puj - l titi - me: - d'o:d - E c'om - mu - l'El .",
+          "also one-0-ATTR cuckoo blow-AN like-QUAL-SUBN-INSTR big-INCH-EV",
+          "He grew another twenty centimetres."
+        ],
+        [
+          "(41-15)",
+          "[{m'etrE} ejmundE titi - me: - d'o:d - E c'omo c'omo ] {m'etrE}",
+          "meter half like-QUAL-SUBN-INSTR big big meter",
+          "They made a new one half a meter longer."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_42.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/42.html",
+      "sha256": "c37acc94fcc83d3e293fb289201582ffd86d95668aed0c27eb38384fada145fd",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_43.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/43.html",
+      "sha256": "80b03075df75fd8cf6dcccb1945340e4fea3fd8b4b33f29264a32a7be1a09235",
+      "record": "80b03075df75fd8c",
+      "lookup": false,
+      "matches": [
+        [
+          "(43-9)",
+          "[ ataql - E - S - tE ke:j - o: - l ] kej - o: - l mon - u - l - bEn El = n'u: - jo:n tite",
+          "two-0-ORD-3 before-RES-AN before-V-AN say-0-AN-N NEG-name-SUBN like",
+          "The one who said it first grips his third finger and asks: \"Whose house is it?\""
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_44.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/44.html",
+      "sha256": "d1a4ae9568bde48ceaea2e921b77d431c56bc156bf1f4259c9b4567a2f88d9b5",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_45.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/45.html",
+      "sha256": "f0982fe9704dea193fc0f607d53436a68bff1fa37883574c8835fe5f51a2e2de",
+      "record": "f0982fe9704dea19",
+      "lookup": false,
+      "matches": [
+        [
+          "(45-5)",
+          "anurE - t tO:n tude es'e: - Nin mon - nu - l'El ...,",
+          "like-SS.IMPF that he.GEN father-DAT say-IMPF-EV ...",
+          "If he liked her he would say to his father: \"A nice girl.\""
+        ],
+        [
+          "(45-15)",
+          "an - ta - N marqil' ta - N kOj - n'E n'aGa: tittE",
+          "PRON-that-ATTR girl that-ATTR young.man-COM together they.GEN",
+          "When it was the turn of the boy and the girl, if they liked each other, the boy, as he said good-bye, would take her hand and trace his finger across her palm."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_46.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/46.html",
+      "sha256": "e0f44389369101cd77a9326303350eecdee15cbead8ff6e6ab1e2f9d4ade0748",
+      "record": "e0f44389369101cd",
+      "lookup": false,
+      "matches": [
+        [
+          "(46-6)",
+          "c'irtE jurgu: titi - me: - d'o:n o: - nun - nu - j .",
+          "completely hole like-QUAL-SUBN be-HAB-IMPF-3SG",
+          "It had something like a hole."
+        ],
+        [
+          "(46-10)",
+          "pukel'E oG - u - n - d'E ugurc'E - gE ton - d - u: - gi , el'l'o:dEj tite",
+          "snow wet-0-PROPR-IMPF.PART skis-LOC stick-INTR-INTR-3 wonderful like",
+          "The snow was sticking to the skis. It was very sticky."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_47.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/47.html",
+      "sha256": "d0964a0e57f68c6dd7b641eb6d149c3f552bef4cd219660feeb1d4b40203d404",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_48.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/48.html",
+      "sha256": "8939867c6e266638539f7823c357499126c1ac7c6c0b59ab336ee7ab63eef1d2",
+      "record": null,
+      "lookup": false,
+      "matches": []
+    },
+    {
+      "filename": "sgr_text_49.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/49.html",
+      "sha256": "356553aa70c7bf5205208659866cd6fadd4bcc77ec32896f4b9fa3aae8e228a8",
+      "record": "356553aa70c7bf52",
+      "lookup": false,
+      "matches": [
+        [
+          "(49-8)",
+          "emej aja: - dEllE tamun l'E [ er - c'o:n - gEn ...]",
+          "mother rejoice-SS.PERF that DP bad-SUBN-PROL ...",
+          "Mother was happy, because she thought that it had been eating things calling down a trouble."
+        ],
+        [
+          "(49-9)",
+          "tabud - Ek min - nu - mElE , er - c'o:n Ojl'E - gE mon - u - t aja: - l'El .",
+          "that-PRED take-IMPF-OF.3SG bad-SUBN no-DS say-0-SS.IMPF rejoice-EV",
+          "She was happy to catch it. There wouldn't be any trouble."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_50.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/50.html",
+      "sha256": "4c260a4b4d60d4d53d176901c6c7a027ae5977a0c22860965b8d7586f9f3ac38",
+      "record": "4c260a4b4d60d4d5",
+      "lookup": false,
+      "matches": [
+        [
+          "(50-14)",
+          "mit medin anurE - j .",
+          "we only like-TR.1PL",
+          "We liked them very much."
+        ],
+        [
+          "(50-15)",
+          "ta - N mit {bot'inka}- Nin omo - s'E aja: - l - o: - l tajn'igE ,",
+          "that-ATTR we shoes-DAT good-IMPF.PART rejoice-0-RES-AN then",
+          "We were very happy that they were such good shoes."
+        ],
+        [
+          "(50-30)",
+          "l'E - gE ta - N kind'E - gE l'E tite ojdEGE",
+          "be-LOC that-ATTR Moon-LOC DP like shallow.place",
+          "They were lying like pebbles in piles, small ones and big ones."
+        ],
+        [
+          "(50-36)",
+          "mit o:Zi: laNi ejjo:dEj tite jO: - dE - l' - i:li ,",
+          "we water to wonderful like see-INTR-0-1PL",
+          "We looked at the water in surprise and said: \"We didn't know that.\""
+        ],
+        [
+          "(50-64)",
+          "unuN - gE l'E - j Sej - pE titi - me: - d'o:n - pE - lEk , tamun - gElE n'i:d'i: - dE",
+          "river-LOC be-3SG stone-PL like-QUAL-SUBN-PL-PRED that-ACC tell-SS.ITER",
+          "They were pebbles similar to those that lie here on the riverbank, but he said that his father had brought them from the Moon."
+        ],
+        [
+          "(50-81)",
+          "ejjo:dEj tite kejlE - n' - i , ta: - t c'om - o: - j .",
+          "wonderful like red-PROPR-3SG there-ADV.ABL big-V-3SG",
+          "It was incredibly red and big."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_51.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/51.html",
+      "sha256": "3576a8ceca62b760207d8b2bd6e23ee68957c4e60f62960b4604a3b6c43b4de4",
+      "record": "3576a8ceca62b760",
+      "lookup": false,
+      "matches": [
+        [
+          "(51-13)",
+          "ta - N ani - pE d'e:tEGE ti - N anil tite",
+          "that-ATTR fish-PL still this-ATTR fish like",
+          "These fish were swimming like normal fish."
+        ],
+        [
+          "(51-14)",
+          "tittE - gEt ejjo:dEj ej - rE - l - bEn - pE tite n'E = l'E - t tittE",
+          "they-ABL wonderful walk-NONIT-AN-N-PL like NEG-be-SS.IMPF they.GEN",
+          "Wonderful things swam between them."
+        ],
+        [
+          "(51-16)",
+          "[ anil ] c'om - o: - l ani - pE - gE OnmE tite naGa:",
+          "fish big-V-AN fish-PL-LOC mind like very",
+          "Large fish moved very cleverly and small ones as well."
+        ],
+        [
+          "(51-21)",
+          "tamun ta: - t jO: - lu - gE amun - dE - gEn pe:ri:nZa: - n'E - j - bEn titi - me: - d'o:d - Ek",
+          "that there-ADV.ABL see-1/2-DS bone-3-PROL fin-PROPR-IMPF.PART-N like-QUAL-SUBN-PRED",
+          "I saw that it had scales all long. It was going to swim back but apparently something made it turn in the water."
+        ],
+        [
+          "(51-22)",
+          "ta: - t omo - s' jO: - l - gE n'atn'u:ja: [ iril - gi ] tite",
+          "there-ADV.ABL good-IMPF.PART see-1/2-DS burbot stomach-3 like",
+          "Then I saw well that it swam with its stomach up like a burbote. It was very surprising to see it swimming there."
+        ],
+        [
+          "(51-31)",
+          "ta: - t aji: l'E - Ni - dE - gE ... tite kud - dE - gE",
+          "there-ADV.ABL also be-PL-3-DS ... like become-3-DS",
+          "It closed its mouth again."
+        ],
+        [
+          "(51-35)",
+          "ta:s'ilE ataq - u - n {m'inuta} titi - me: - d'o:n o: - l'El , an - da:",
+          "then two-0-ATTR minute like-QUAL-SUBN be-EV PRON-there",
+          "Then two minutes later it was the same. Again there were young fish swimming there as before."
+        ],
+        [
+          "(51-37)",
+          "ta - N n'atn'u:ja: lamunZa: tite kuddE - llE mE = je: - Zu - j",
+          "that-ATTR burbot snag like become-SS.PERF AFF-float-ITER-3SG",
+          "This burbot swims between fish like a snag."
+        ],
+        [
+          "(51-38)",
+          "ta: n'E - leme - de: El = a: - s'O:n tite je: - Zu - t ej - rE - llE",
+          "there NEG-what-DIM NEG-make-PRIV like float-ITER-SS.IMPF walk-NONIT-SS.PERF",
+          "It swims without doing anything and see how many young fish it eats."
+        ]
+      ]
+    },
+    {
+      "filename": "sgr_text_52.html",
+      "source": "https://www.sgr.fi/yukaghir/texts/52.html",
+      "sha256": "af4fb3c1e3d44978af5d65ed41945aad50653f8aec7fda720c4e4990e6211e4a",
+      "record": "af4fb3c1e3d44978",
+      "lookup": false,
+      "matches": [
+        [
+          "(52-14)",
+          "pottO:, d'E mit - u - l ed' - e: - tE - mEk .",
+          "Potto DP we-0-ACC live-TR-TR-TR.2SG",
+          "\"Potto, you have rejoiced us."
+        ]
+      ]
+    }
+  ],
+  "errors": {}
+}

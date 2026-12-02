@@ -1,0 +1,125 @@
+[
+  {
+    "language": "巴斯克语",
+    "title": "A Grammar of Basque",
+    "sha256": "828edeef5713ab1bbb9b360fb9d3df83caaa7546e579c9ad5d58f9b7bae90f4f",
+    "library_record": "828edeef5713ab1b",
+    "text_coverage": 0.9969262295081968,
+    "readings": [
+      {
+        "file": "Basque.md",
+        "reading_id": 53,
+        "readback": "verified"
+      },
+      {
+        "file": "BivalTyp_同题与邻近情景.md",
+        "reading_id": 54,
+        "readback": "verified"
+      },
+      {
+        "file": "README.md",
+        "reading_id": 55,
+        "readback": "verified"
+      }
+    ]
+  },
+  {
+    "language": "Slave/Dene",
+    "title": "A Grammar of Slave",
+    "sha256": "b59472cb99e3b9931d6990ef85d734a14a3d025aea91e7dc66808f31fbed060c",
+    "library_record": "b59472cb99e3b993",
+    "text_coverage": 0.9731638418079096,
+    "readings": [
+      {
+        "file": "Slave_Dene.md",
+        "reading_id": 59,
+        "readback": "verified"
+      },
+      {
+        "file": "Slave_Dene_例句索引.md",
+        "reading_id": 60,
+        "readback": "verified"
+      }
+    ],
+    "supplementary_source_records": [
+      {
+        "reading_id": 96,
+        "source_record": "9d241037d28b49f7",
+        "file": "Slave_Dene.md",
+        "readback": "verified",
+        "provenance": "Slave_Dene_sources/Beaudry_Tutcho_sources.json"
+      }
+    ]
+  },
+  {
+    "language": "白苗语",
+    "title": "A Grammar of Hmong",
+    "sha256": "1abc379e3b85f63f8561fd4f39b5764d515a5c9b7cafa3309eb18afeb66db727",
+    "library_record": "1abc379e3b85f63f",
+    "text_coverage": 0.9982,
+    "readings": [
+      {
+        "file": "White_Hmong.md",
+        "reading_id": 50,
+        "readback": "verified"
+      },
+      {
+        "file": "White_Hmong_Heimbach.md",
+        "reading_id": 61,
+        "readback": "verified"
+      },
+      {
+        "file": "White_Hmong_外部语料补核.md",
+        "reading_id": 71,
+        "readback": "verified"
+      }
+    ]
+  },
+  {
+    "language": "列兹金语",
+    "title": "A Grammar of Lezgian",
+    "sha256": "6873311aafbe4ea45e0e72c425da61d3e64dc1dab5c105a410ea2cacb8b6dcaf",
+    "library_record": "6873311aafbe4ea4",
+    "text_coverage": 0.9965986394557823,
+    "readings": [
+      {
+        "file": "Lezgian.md",
+        "reading_id": 56,
+        "readback": "verified"
+      },
+      {
+        "file": "Lezgian_LOVE_event.md",
+        "reading_id": 65,
+        "readback": "verified"
+      }
+    ]
+  },
+  {
+    "language": "科雷马尤卡吉尔语",
+    "title": "A Grammar of Kolyma Yukaghir",
+    "sha256": "e1ab6661397bc7226de431d9e6db57bac1e9df5cb4df076f2448229139f074dd",
+    "library_record": "e1ab6661397bc722",
+    "text_coverage": 0.9840764331210191,
+    "readings": [
+      {
+        "file": "Kolyma_Yukaghir.md",
+        "reading_id": 58,
+        "readback": "verified"
+      },
+      {
+        "file": "Kolyma_Yukaghir_外部语料补核.md",
+        "reading_id": 73,
+        "readback": "verified"
+      }
+    ],
+    "supplementary_source_records": [
+      {
+        "reading_id": 95,
+        "source_record": "09f9912d313abae6",
+        "file": "Kolyma_Yukaghir_外部语料补核.md",
+        "readback": "verified",
+        "provenance": "Kolyma_Yukaghir_sources/ELPR_A2-044_source.json"
+      }
+    ]
+  }
+]

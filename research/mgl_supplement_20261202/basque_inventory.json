@@ -1,0 +1,23 @@
+{
+  "filename": "A Grammar of Basque .pdf",
+  "sha256": "828edeef5713ab1bbb9b360fb9d3df83caaa7546e579c9ad5d58f9b7bae90f4f",
+  "bytes": 24689051,
+  "pdf_pages": 976,
+  "text_pages": 973,
+  "text_coverage": 0.9969262295081968,
+  "text_chars": 1674480,
+  "text_status": "embedded",
+  "extraction_errors": [],
+  "language_described": "Basque",
+  "title": "A Grammar of Basque",
+  "editors": [
+    "José Ignacio Hualde",
+    "Jon Ortiz de Urbina"
+  ],
+  "year": 2003,
+  "mgl_volume": 26,
+  "title_lookup_ids": [],
+  "sha256_lookup_ids": [],
+  "library_record": "828edeef5713ab1b",
+  "library_action": "ingested embedded text"
+}

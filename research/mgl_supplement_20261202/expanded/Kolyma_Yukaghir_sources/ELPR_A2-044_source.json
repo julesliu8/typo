@@ -1,0 +1,13 @@
+{
+  "url": "https://tufs.repo.nii.ac.jp/records/7462",
+  "sha256": "09f9912d313abae6a65dc7bd3e1fa65d7cbad193fe468e9a1cdeeff2e5e77699",
+  "library_record": "09f9912d313abae6",
+  "pdf_pages": 129,
+  "ocr_pages_processed": 129,
+  "ocr_pages_with_text": 122,
+  "ocr_coverage": 0.9457364341085271,
+  "ocr_confidence_mean": 0.8263,
+  "ocr_engine": "rapidocr_onnxruntime 175 dpi",
+  "ocr_text": "ELPR_A2-044_ocr.txt",
+  "note": "用于检索；引用已经核对扫描原页。书库回读与本地文字的词序和页分隔相同，行末空格有规范化。"
+}
