@@ -2,7 +2,7 @@
 
 [第二章固定情景](#chapter-2) · [第三章谓词与构式](#chapter-3) · [原句、gloss 与出处](#corpus) · [破坏义施事对照](#agentive)
 
-主资料 José Ignacio Hualde & Jon Ortiz de Urbina (eds.). 2003. *A Grammar of Basque*. Mouton Grammar Library 26. Berlin/New York: Mouton de Gruyter。下文 p. 为印刷页，加 30 为 PDF 页。BivalTyp 采用 Natalia Zaika 的 Basque 样本与固定题号。X 为体验者，Y 为刺激或愿望对象。ABS 绝对格，ERG 作格，DAT 与格，INS 工具格，COM 共格，NMLZ 名词化，PRTT 部分标记。词法拆分参考出处，论元一致的展开和中文翻译由本次整理。
+主资料 José Ignacio Hualde & Jon Ortiz de Urbina (eds.). 2003. *A Grammar of Basque*. Mouton Grammar Library 26. Berlin/New York: Mouton de Gruyter。DOI `10.1515/9783110895285`。下文 p. 为印刷页，加 30 为 PDF 页。BivalTyp 采用 Natalia Zaika 的 Basque 样本与固定题号。X 为体验者，Y 为刺激或愿望对象。ABS 绝对格，ERG 作格，DAT 与格，INS 工具格，COM 共格，NMLZ 名词化，PRTT 部分标记。词法拆分参考出处，论元一致的展开和中文翻译由本次整理。
 
 X／EXP 是体验者，Y／STIM 是刺激或愿望对象。A 与 O 分别是典型及物句的施事论元和受事论元。ABS 绝对格，ERG 作格，DAT 与格，ACC 宾格，NOM 主格，GEN 属格，INS 工具格，COM 共格，NMLZ／MSD 名词化，PFV 完成体，IPFV／IMPF 未完成体。`*`、`%` 和原作者的方言标签随引文保留。
 
@@ -10,26 +10,26 @@ X／EXP 是体验者，Y／STIM 是刺激或愿望对象。A 与 O 分别是典�
 
 ## 第二章总表 · 固定情景
 
-**同题**指 BivalTyp 固定题原句。**平行**指语义条件可比的其他情景。**受限**指出构式或来源的具体限制。**待补**指尚未找到满足该项条件的独立句例。语义可比性与外层名词性论元的格分别记录。
+**同题**指 BivalTyp 固定题原句，**平行**指可比原例，**受限**指语义或论元有具体限制，**缺位**指当前材料没有符合口径的例句。 #119 的食饮偏好及同构 MGL 例见第三章。GLADNESS #83 和 (1518a) 为刺激作主语的词汇性 `poztu` 构式。
 
-四个实体例均与原论文的 BivalTyp 题号相同。四个事件例的 Y 均为 `-tze` 名词化，其中三个引自 MGL，一个引自诗人访谈。
+第二章事件侧只计作 Y 的事件名词或名词化，包括可确认为名词性且占相同格位的带格名词化。有限小句、引语、不定式、裸分词、副动词和单纯回指原因的形式均不占事件格位。其他构式保留在第三章，语义核心性与本项纳入资格分别判断。E／Y 格指矩阵外层，嵌入谓词的内部格和动词索引单记。
 
-| 情景 | 证据评定 | 例证和论元提示 | 分册内定位 |
-| --- | --- | --- | --- |
-| LIKE 实体 | 同题 | **Kepa-ri alkandora hau gusta-tzen zai-o.** `Kepa-DAT shirt this[ABS] like-IPFV AUX[3SG.ABS/3SG.DAT]`。凯帕喜欢这件衬衫；DAT / ABS；BivalTyp #58，同题。MGL p.182 (165) 的巧克力句独立支持。 | [看原句与注释](#bvt-basque-58) |
-| LIKE 事件 | 平行 | **Erre-tze-a gustatzen zait.** `smoke-NMLZ-DET[ABS] like.IPFV AUX[3SG.ABS/1SG.DAT]`。我喜欢抽烟；DAT（`zait` 索引）/ ABS；MGL p.120 (74)。以抽烟替换游泳等活动。MGL p.744 (1784) 另有和朋友喝酒的例句，p.880 (2243) 有喜欢购物的例句。 | [看原句与注释](#mgl-74) |
-| LOVE 实体 | 同题 | **Kepa-k Miren maite d-u.** `Kepa-ERG Miren[ABS] love AUX[3SG.ABS/3SG.ERG]`。凯帕爱米伦；ERG / ABS；BivalTyp #46，同题。MGL p.121 `Umeak maite ditut`“我爱孩子（们）”及 p.261 (241) 独立支持。 | [看原句与注释](#bvt-basque-46) |
-| LOVE 事件 | 平行 | **Poesia irakurtzea ere biziki maite dut.** `poetry read.NMLZ.DET[ABS] also greatly love AUX[3SG.ABS/1SG.ERG]`。我也非常爱读诗；ERG（`dut` 索引）/ ABS；Urtzi Urkizu 2000，*Euskonews* 84，Itxaro Borda 访谈。与论文芬兰语例同为读诗，`biziki`“很”与谈长期读写诗的语境支持活动热爱。整句来自访谈，MGL p.409 提供 `maite` 的 ERG / ABS 构式说明。 | [看原句与注释](#basque-interview) |
-| WANT 实体 | 同题 | **Kepa-k mugikor berri bat nahi d-u.** `Kepa-ERG mobile.phone new one[ABS] want AUX[3SG.ABS/3SG.ERG]`。凯帕想要一部新手机；ERG / ABS；BivalTyp #121，同题。MGL p.120 (69) 想要香烟、p.301 (393) 想要新车，均支持同框架。 | [看原句与注释](#bvt-basque-121) |
-| WANT 事件 | 平行 | **Zuk Bilbon etxe bat erostea nahi dut.** `you.ERG Bilbao.LOC house one buy.NMLZ.DET want AUX[3SG.ABS/1SG.ERG]`。我想让你在毕尔巴鄂买一栋房子；ERG（`dut` 索引）/ ABS（名词化外层）；MGL p.694 (1626b)。同为希望另一人做事，内容换为买房。`zuk` 为名词化内部的 ERG。MGL p.633 的补语表明确该型是 ABS。 | [看原句与注释](#mgl-1626) |
-| GLADNESS 实体 | 同题 | **Eskutitz-a-k poz-tu d-u Kepa.** `letter-DET-ERG gladden-PFV AUX[3SG.ABS/3SG.ERG] Kepa[ABS]`。那封信使凯帕高兴；ABS / ERG；BivalTyp #83，同为因信高兴。刺激是主语。 | [看原句与注释](#bvt-basque-83) |
-| GLADNESS 事件 | 平行 | **Haurrek liburuak sarri irakurtze-a-k poztu egiten gaitu.** `children.ERG books often read.NMLZ-DET-ERG gladden do.IPFV AUX[1PL.ABS/3SG.ERG]`。孩子们常读书让我们高兴；ABS（`gaitu` 索引）/ ERG（名词化外层）；MGL p.658 (1518a)。以孩子经常读书替换原稿的考试成功等事件。名词化内部的 `haurrek` 与整项外部的 `-k` 是两处不同的作格。 | [看原句与注释](#mgl-1518) |
+| 语义位置 | 判定 | 构式与外层标记 | 原句 | gloss | 中文翻译 | 出处及详注 |
+| --- | --- | --- | --- | --- | --- | --- |
+| LIKE 实体 | 同题 | `gustatu`，E.DAT／Y.ABS | `Kepa-ri alkandora hau gusta-tzen zai-o.` | `Kepa-DAT shirt this[ABS] like-IPFV AUX[3SG.ABS/3SG.DAT]` | 凯帕喜欢这件衬衫。 | [BivalTyp #58](#bvt-basque-58) |
+| LIKE 事件 | 平行 | `gustatu`，E.DAT（索引）／Y.ABS（`-tze-a`） | `Erre-tze-a gustatzen zait.` | `smoke-NMLZ-DET[ABS] like.IPFV AUX[3SG.ABS/1SG.DAT]` | 我喜欢抽烟。 | [MGL p.120 (74)](#mgl-74) |
+| LOVE 实体 | 同题 | `maite + edun`，E.ERG／Y.ABS | `Kepa-k Miren maite d-u.` | `Kepa-ERG Miren[ABS] love AUX[3SG.ABS/3SG.ERG]` | 凯帕爱米伦。 | [BivalTyp #46](#bvt-basque-46) |
+| LOVE 事件 | 平行 | `maite + edun`，E.ERG（索引）／Y.ABS（`-tze-a`） | `Poesia irakurtzea ere biziki maite dut.` | `poetry read.NMLZ.DET[ABS] also greatly love AUX[3SG.ABS/1SG.ERG]` | 我也非常爱读诗。 | [Urkizu 2000，Euskonews 84](#basque-interview) |
+| WANT 实体 | 同题 | `nahi + edun`，E.ERG／Y.ABS | `Kepa-k mugikor berri bat nahi d-u.` | `Kepa-ERG mobile.phone new one[ABS] want AUX[3SG.ABS/3SG.ERG]` | 凯帕想要一部新手机。 | [BivalTyp #121](#bvt-basque-121) |
+| WANT 事件 | 平行 | `nahi + edun`，E.ERG（索引）／Y.ABS（`-tze-a`）；`zuk` 是事件内部 ERG | `Zuk Bilbon etxe bat erostea nahi dut.` | `you.ERG Bilbao.LOC house one buy.NMLZ.DET[ABS] want AUX[3SG.ABS/1SG.ERG]` | 我想让你在毕尔巴鄂买一栋房子。 | [MGL p.694 (1626b)](#mgl-1626) |
+| GLADNESS 实体 | 同题 | `poztu`，E.ABS／Y.ERG；Y 作主语 | `Eskutitz-a-k poz-tu d-u Kepa.` | `letter-DET-ERG gladden-PFV AUX[3SG.ABS/3SG.ERG] Kepa[ABS]` | 那封信使凯帕高兴。 | [BivalTyp #83](#bvt-basque-83) |
+| GLADNESS 事件 | 平行 | `poztu`，E.ABS（索引）／Y.ERG（`-tze-a-k`）；Y 作主语 | `Haurrek liburuak sarri irakurtze-a-k poztu egiten gaitu.` | `children.ERG books often read.NMLZ-DET-ERG gladden do.IPFV AUX[1PL.ABS/3SG.ERG]` | 孩子们常读书让我们高兴。 | [MGL p.658 (1518a)](#mgl-1518) |
 
 <a id="chapter-3"></a>
 
 ## 第三章总表 · 谓词、构式与核心性
 
-时体和普通语序、省略合并。实体与事件名词化如共享论元分配则可同列。核心表示语义满足情景条件，有限句及裸分词仅在本章展示，第二章按名词形式编码。变体记录与核心义相关的降价、情感显现或次级谓词。外围记录比较偏好、感官享受、起始及一般评价。清点范围限于这里列出的书和样本。
+时体和普通语序、省略合并。实体与事件名词化如共享论元分配则可同列。核心表示语义满足情景条件。有限小句、裸分词及其他非名词性事件表达只作本章构式记录。变体记录与核心义相关的降价、情感显现或次级谓词。外围记录比较偏好、感官享受、起始及一般评价。清点范围限于这里列出的书和样本。
 
 | 编号 | 语义与构式 | 论元分配 | 证据 | 分册内句证 |
 | --- | --- | --- | --- | --- |

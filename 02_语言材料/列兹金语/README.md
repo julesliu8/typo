@@ -10,22 +10,26 @@ X／EXP 是体验者，Y／STIM 是刺激或愿望对象。A 与 O 分别是典�
 
 ## 第二章总表 · 固定情景
 
-**同题**指 BivalTyp 固定题原句。**平行**指语义条件可比的其他情景。**受限**指出构式或来源的具体限制。**待补**指尚未找到满足该项条件的独立句例。语义可比性与外层名词性论元的格分别记录。
+**同题**指 BivalTyp 固定题原句，**平行**指可比原例，**受限**指语义或论元有具体限制，**缺位**指当前材料没有符合口径的例句。 #119 的茶偏好按实体 LIKE 留在第三章。活动喜爱的语义的强弱依据具体上下文。
 
-| 情景 | 证据评定 | 例证和论元提示 | 分册内定位 |
-| --- | --- | --- | --- |
-| LIKE 实体 | 同题 | BivalTyp #58，`Mehamed-az i perem-∅ begenmiʃ ja`（PN-DAT this shirt-ABS pleasant be.PRS），穆罕默德喜欢这件衬衫。亦可对应原论文食饮组 #119，`Mehamed-az tʃʰaj-∅ kˀan-da`（PN-DAT tea-ABS love-FUT），穆罕默德爱喝茶。这一问卷场景按原论文归入 LIKE。 | [看原句与注释](#bvt-lezgian_standard-58) |
-| LIKE 事件 | 平行 | MGL 241／261，(627a) `Gzaf čka-jar aku-n-al zi rik’ ala-j.`（[many place-PL see-MSD]-SRESS I:GEN heart be.on-PST），我喜欢去看许多地方。另有否定例 153／173，(338) `Ida-z zun aku-n xuš tuš.` | [看原句与注释](#mgl-627) |
-| LOVE 实体 | 同题 | BivalTyp #46，`Mehamed-az Marijat-∅ kˀan-zawa`（PN-DAT PN-ABS love-IMPF），穆罕默德爱玛丽娅特。MGL 137／157，(292a–c) 对应该构式。 | [看原句与注释](#bvt-lezgian_standard-46) |
-| LOVE 事件 | 平行，很爱看书，*Лезги газет* 47 (2021), p. 8 | [《Лезги газет》47（2021），第 8 页](#lezgian-news)，穆罕默德萨拉姆很爱看书。他长期参与阅读及文学活动。构式是领属 GEN／事件名物化 SRESS，MGL (627a) 的同构式另见一般 LIKE。 | [看原句与注释](#lezgian-news) |
-| WANT 实体 | 同题，想要手机 | BivalTyp #121，`Mehamed-az tsˀiji telefon-∅ kˀan-zawa`（PN-DAT new telephone-ABS want-IMPF），穆罕默德想要一部新手机。MGL 111／131，(251a) 电视机例。 | [看原句与注释](#bvt-lezgian_standard-121) |
-| WANT 事件 | 平行 | MGL 96／116，(190b) 他想让大家分享他的喜悦。体验者 DAT，事件由作者标为 Masdar，属少见 WANT 补足。常见不定式与副动词另列于第三章。 | [看原句与注释](#mgl-190) |
-| GLADNESS 实体 | 同题，收到信很高兴 | BivalTyp #83，`Mehamed-∅ kʰaʁaz-diz ʃad xa-na`（PN-ABS letter-DAT glad become-AOR），穆罕默德收到信很高兴。保留问卷 DAT。 | [看原句与注释](#bvt-lezgian_standard-83) |
-| GLADNESS 事件 | 平行 | MGL 364／384，(1008a) `Zun i gada zi kümekči x̂u-n.a-l šad x̂a-na.`（I:ABS [this boy I:GEN helper be-MSD]-SRESS glad be-AOR），得知／想到这个男孩是自己的助手而高兴（M83:30）。 | [看原句与注释](#mgl-1008) |
+第二章事件侧只计作 Y 的事件名词或名词化，包括可确认为名词性且占相同格位的带格名词化。有限小句、引语、不定式、裸分词、副动词和单纯回指原因的形式均不占事件格位。其他构式保留在第三章，语义核心性与本项纳入资格分别判断。E／Y 格指矩阵外层，嵌入谓词的内部格和动词索引单记。
+
+| 语义位置 | 判定 | 构式与外层标记 | 原句 | gloss | 中文翻译 | 出处及详注 |
+| --- | --- | --- | --- | --- | --- | --- |
+| LIKE 实体 | 同题 | `begenmiʃ ja`，E.DAT／Y.ABS | `Mehamed-az i perem-∅ begenmiʃ ja.` | `PN-DAT this shirt-ABS pleasant be.PRS` | 穆罕默德喜欢这件衬衫。 | [BivalTyp #58](#bvt-lezgian_standard-58) |
+| LIKE 事件 | 平行 | `rik’ ala-`，E.GEN（心的领属）／Y.MSD-SRESS | `Gzaf čka-jar aku-n-al zi rik’ ala-j.` | `[many place-PL see-MSD]-SRESS I:GEN heart be.on-PST` | 我喜欢去看许多地方。 | [MGL 241／261 (627a)](#mgl-627) |
+| LOVE 实体 | 同题 | `kˀan-`，E.DAT／Y.ABS | `Mehamed-az Marijat-∅ kˀan-zawa.` | `PN-DAT PN-ABS love-IMPF` | 穆罕默德爱玛丽娅特。 | [BivalTyp #46](#bvt-lezgian_standard-46) |
+| LOVE 事件 | 平行 | `rik’ ala-`，E.GEN（心的领属）／Y.MSD-SRESS；语境与程度词支持强活动喜爱 | `Мегьамедсаламан рикI ктабар кIелунал гзаф ала.` | `PN-GEN heart.ABS book-PL.ABS read-MSD-SRESS much be.on.PRS` | 穆罕默德萨拉姆很爱看书。 | [Лезги газет 47（2021），p.8](#lezgian-news) |
+| WANT 实体 | 同题 | `kˀan-`，E.DAT／Y.ABS | `Mehamed-az tsˀiji telefon-∅ kˀan-zawa.` | `PN-DAT new telephone-ABS want-IMPF` | 穆罕默德想要一部新手机。 | [BivalTyp #121](#bvt-lezgian_standard-121) |
+| WANT 事件 | 平行 | `k’an-`，E.DAT／Y.MSD（无外层显性格）；`joy-SBESS` 属事件内部 | `Ada-z wiči-n šadwil.i-k wiri-bur šerik x̂u-nux̂ k’an-zawa-j.` | `he-DAT [self-GEN joy-SBESS all-SBST.PL participant become-MSD] want-IMPF-PST` | 他希望大家分享他的喜悦。 | [MGL 96／116 (190b)，X89:29](#lezgian-190b) |
+| GLADNESS 实体 | 同题 | `ʃad xa-`，E.ABS／Y.DAT | `Mehamed-∅ kʰaʁaz-diz ʃad xa-na.` | `PN-ABS letter-DAT glad become-AOR` | 穆罕默德收到信很高兴。 | [BivalTyp #83](#bvt-lezgian_standard-83) |
+| GLADNESS 事件 | 平行 | `šad x̂a-`，E.ABS／Y.MSD-SRESS | `Zun i gada zi kümekči x̂u-n.a-l šad x̂a-na.` | `I:ABS [this boy I:GEN helper be-MSD]-SRESS glad be-AOR` | 我为这个男孩是我的助手而高兴。 | [MGL 364／384 (1008a)](#mgl-1008) |
 
 <a id="chapter-3"></a>
 
 ## 第三章总表 · 谓词、构式与核心性
+
+语义核心性与第二章的形式准入分别判定。单独小句和副动词式保留为构式对照，只有名词化 Y 占用事件格位。
 
 | ID | 谓词及语义 | 构式 | 原书或问卷位置 | 分册内句证 |
 | --- | --- | --- | --- | --- |
@@ -42,7 +46,7 @@ X／EXP 是体验者，Y／STIM 是刺激或愿望对象。A 与 O 分别是典�
 | L11 | `k’an- / k’an ja` 核心 WANT | EXP.DAT + 实体.ABS，例中也有疑问代词、零形体验者和否定谓词 | BivalTyp #121。书例 91／111，(174b) 想从我们这里要什么。93／113，(184a) 想要给女儿的聘金。104／124，(226a) 所希望的售价。111／131，(251a) 想要何种电视机。152／172，(335c) 干吗想要他。186／206，(427b), (428b) 随你想说什么／想娶妻者。418／438，(1172b) 要不要炒蛋。 | [(174b)](#mgl-174)、[(184a)](#mgl-184)、[(226a)](#mgl-226)、[(251a)](#mgl-251)、[(335c)](#mgl-335)、[(427b)](#mgl-427)、[(428b)](#mgl-428)、[(1172b)](#mgl-1172)、[#121](#bvt-lezgian_standard-121) |
 | L12 | `k’an-` 核心 WANT | EXP.DAT + 同指主语不定式 | 7／27，(7) 想为墙报写短文（M83:55）。155／175，(346) 想拿走鼓。157／177，(355) 想起身到田地。225／245，(564b) 想交换住处。257／277，(674a) 想设局捉他。297–298／317–318，§16.1.3 (805–809)，列同指、异指及不合语法的对照例。356／376，(986a–c)，进城、写文章、见丈夫。(986b) 与 (7) 同源。369／389，(1029a)，Nabisat 想读书。413／433，(1158)，想使 Maxmudov 相信自己不能做。414／434，(1159) 想去阳台睡。416／436，(1168b) 想彼此拥抱。 | [(346)](#mgl-346)、[(355)](#mgl-355)、[(564b)](#mgl-564)、[(674a)](#mgl-674)、[(805)](#mgl-805)、[(986a)](#mgl-986)、[(986b)](#mgl-986)、[(1029a)](#mgl-1029)、[(1158)](#mgl-1158)、[(1159)](#mgl-1159)、[(1168b)](#mgl-1168) |
 | L13 | `k’an-` 核心 WANT | EXP.DAT + 异指主语 AOC；嵌入主语按嵌入谓词取格 | 98／118，(198b) 政府想使我们成为不信教的人。148／168，(323b) 想把女儿许给他（原句传闻式）。198／218，(467) 不愿再有战争。239／259，(616b) 想买头骡子，`q’wan-ni` 表愿望语气。297–298／317–318，§16.1.3 异指例，包括想让女儿念书、让儿子回家及被动改释。369／389，(1029b) 想让女儿读书。 | [(198b)](#mgl-198)、[(323b)](#mgl-323)、[(467)](#mgl-467)、[(616b)](#mgl-616)、[(1029b)](#mgl-1029) |
-| L14 | `k’an-` 核心 WANT | EXP.DAT + Masdar（少见） | 96／116，(190b)，见下。p. 369 原书特列为少见选项。 | [(190b)](#mgl-190) |
+| L14 | `k’an-` 核心 WANT | EXP.DAT + Masdar（少见） | 96／116，(190b)，见下。p. 369 原书特列为少见选项。 | [(190b)](#lezgian-190b) |
 | L15 | `k’an-da` 邻近 WANT | 无主语 + AOC，义务／祈愿；条件式 `k’an-t’a/k’an-da-t’a` 又可语法化为选择或祈愿 | 104／124，(226b) 应道谢。369／389，(1030) Nabisat 必须读书。249／269，(651a) 如果你愿意。397／417，(1105) 想要最小的就选它。若只表达义务或选择，保留旁证。 | [(226b)](#mgl-226)、[(1030)](#mgl-1030)、[(651a)](#mgl-651)、[(1105)](#mgl-1105) |
 | L16 | `gerek / lazim / k’an-` 邻近 WANT，需求 | EXP.DAT + 实体.ABS 或 AOC；可为需要／必须 | BivalTyp #59 `Mehamed-az pul-∅ gerek-zawa`，需要钱。书中 109／129，(247) 不需要其他媒人；118／138，(276) 需要小说细节；265／285，(702a) 集体农庄需要你；266／286 (714a) 必须给必要的价；353／373，(978c) 干燥山区需要某类专业人员；428／448，(1205a) 你需要什么。 | [(247)](#mgl-247)、[(276)](#mgl-276)、[(702a)](#mgl-702)、[(714a)](#mgl-714)、[(978c)](#mgl-978)、[(1205a)](#mgl-1205)、[#59](#bvt-lezgian_standard-59) |
 | L17 | `šad ja / šad x̂un` 核心 GLADNESS | EXP.ABS + STIM.DAT（问卷）或 SRESS（事由 NP／Masdar） | BivalTyp #83。300／320，(815c) 是否喜欢／高兴收到邀请。364／384，(1008a) 高兴某男孩是助手。368／388，(1027) `luhun` 战略，见下。 | [(815c)](#mgl-815)、[(1008a)](#mgl-1008)、[(1027)](#mgl-1027)、[#83](#bvt-lezgian_standard-83) |
@@ -78,6 +82,8 @@ X／EXP 是体验者，Y／STIM 是刺激或愿望对象。A 与 O 分别是典�
 - (195) `Ruxwa-jr.i-kaj Fejzallah.a-n rik’ illaki ğweč’i Dašdemir.a-l ala-j.` `son-PL-SBEL Fejzallah-GEN heart especially little Dašdemir-SRESS be.on-PST`。Fejzillah 特别疼爱几个儿子中年幼的 Dašdemir（HQ89:17）。
 - (292a–c) `Za-z wun k’an-zawa / k’an-da / k’an ja.` `I-DAT you:ABS love-IMPF / love-FUT / love COP`。三个均可表达现在“我爱你”。
 - (251a) `Hix̂tin televizor k’an-zawa wa-z?` `which television want-IMPF you-DAT`。你想要哪种电视机？（K86,2:7）。
+<a id="lezgian-190b"></a>
+
 - (190b) `Ada-z wiči-n šadwil.i-k wiri-bur šerik x̂u-nux̂ k’an-zawa-j.` `[he-DAT [self-GEN joy-SBESS all-SBST.PL participant become-MSD] want-IMPF-PST]`。他希望大家分享他的喜悦（X89:29）。名物化写作 `x̂u-nux̂`，已核原页。
 - (986a) `Dide.di-z šeher.di-z fi-z k’an-zawa.` `mother-DAT town-DAT go-INF want-IMPF`。妈妈想进城。印刷页 356／PDF 376。
 - (1029b) `Nabisat.a-z ruš.a ktab k’el-na k’an-zawa.` `Nabisat-DAT daughter(ERG) book read-AOC want-IMPF`。Nabisat 想让女儿读书。印刷页 369／PDF 389。

@@ -8,17 +8,19 @@
 
 ## MGL 五语补充
 
-每个语言目录的 `README.md` 是一份完整分册。开头是第二章固定情景总表和第三章谓词、构式与核心性总表，随后可沿表中的链接查看原句、gloss、译文和出处。每份还列一条 MGL 原书的典型破坏义施事句。跨语言比较见[五语对照总表](../research/mgl_supplement_20261202/expanded/README.md)。
+五种语言均有 Mouton Grammar Library（MGL）描写语法，均属非印欧语言。系列归属按[出版社 MGL 目录](https://www.degruyterbrill.com/serial/mgl-b/html?lang=en)和各卷核对，系属按 [Glottolog 数据](https://github.com/glottolog/glottolog-cldf/blob/master/cldf/languages.csv)复核。列兹金语和希努赫语同属东北高加索语系，为两个语言个案，共计一个语系。
 
-| 语言分册 | 破坏义施事对照 |
-| --- | --- |
-| [巴斯克语](巴斯克语/README.md) | 弄坏汽车 |
-| [白苗语](白苗语/README.md) | 劈竹子 |
-| [列兹金语](列兹金语/README.md) | 打破罐子 |
-| [科雷马尤卡吉尔语](科雷马尤卡吉尔语/README.md) | 折断棍子 |
-| [Slave/Dene](Slave_Dene/README.md) | 砍木头 |
+| 语言分册 | 系属 | MGL 卷 | 破坏义施事句 |
+| --- | --- | --- | --- |
+| [巴斯克语](巴斯克语/README.md) | [独立语言](https://glottolog.org/resource/languoid/id/basq1248) | [26 · Hualde & Ortiz de Urbina 2003](https://doi.org/10.1515/9783110895285) | 弄坏汽车 |
+| [列兹金语](列兹金语/README.md) | [东北高加索语系](https://glottolog.org/resource/languoid/id/lezg1247) | [9 · Haspelmath 1993](https://doi.org/10.1515/9783110884210) | 打破罐子 |
+| [希努赫语](希努赫语/README.md) | [东北高加索语系](https://glottolog.org/resource/languoid/id/hinu1240) | [63 · Forker 2013](https://doi.org/10.1515/9783110303971) | 打破蜂蜜罐 |
+| [卡卡泰博语](卡卡泰博语/README.md) | [帕诺语族（Glottolog 归入 Pano-Tacanan）](https://glottolog.org/resource/languoid/id/cash1251) | [75 · Zariquiey 2018](https://doi.org/10.1515/9783110765816) | 打破蜂巢 |
+| [苔原涅涅茨语](苔原涅涅茨语/README.md) | [乌拉尔语系](https://glottolog.org/resource/languoid/id/nene1249) | [65 · Nikolaeva 2014](https://doi.org/10.1515/9783110320640) | 弄坏汽车 |
 
-科雷马尤卡吉尔语的活动 LIKE 和 LOVE 仍缺严格例句。白苗语活动 LOVE 的苗文译稿未标译者方言。
+每份分册开头依次为第二章固定情景和第三章谓词、构式与核心性总表，后附原句、gloss、译文、出处和破坏义施事对照。第二章的事件 Y 限事件名词及名物化。有限小句、不定式和副动词留作第三章构式对照。**缺位**表示已查材料未找到合格句证。巴斯克语、列兹金语各有四个实体同题原句；三种补充语言采用 MGL 或公开语料的可比原例，注明受限和缺位。
+
+旧五语档案含[白苗语](白苗语/README.md)、[科雷马尤卡吉尔语](科雷马尤卡吉尔语/README.md)及 [Slave/Dene](Slave_Dene/README.md)，见[当时的对照表](../research/mgl_supplement_20261202/expanded/README.md)。
 
 ## 其余语言材料
 
